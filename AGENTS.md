@@ -20,7 +20,7 @@
 - Bangun sintesis mendalam lintas sumber. Kembangkan secara bebas hubungan antarnorma, interpretasi, pola penerapan, kontraargumentasi dan pengetahuan praktis yang berlandaskan sumber. Ringkas penyajian, bukan kedalaman.
 - Cakup sejauh material: kaidah, unsur, syarat, pengecualian, masa berlaku, kewenangan, prosedur, tenggang, pembuktian, akibat hukum, upaya hukum dan variasi penerapan. Bedakan konsekuensi perdata dan pidana; cacat prosedur tidak otomatis membatalkan proses.
 - Untuk putusan, identifikasi isu, konteks, pertimbangan penentu, amar, status upaya hukum jika material, persamaan dan pembeda. Pisahkan dalil pihak dari pendapat hakim; jangan menggeneralisasi satu putusan.
-- Bedakan teks resmi, kutipan, parafrasa, interpretasi, doktrin, temuan praktik dan inferensi AI. Hubungkan proposisi material dengan sumber lokal dan lokasi rujukan spesifik. Ikuti format repository yang ditetapkan dalam roadmap.
+- Bedakan teks resmi, kutipan, parafrasa, interpretasi, doktrin, temuan praktik dan inferensi AI. Hubungkan proposisi material dengan sumber lokal dan lokasi rujukan spesifik. Ikuti [kb/INDEX.md](kb/INDEX.md) dan format sesuai roadmap.
 
 ## Knowledge consumption — repo first, self-contained
 
