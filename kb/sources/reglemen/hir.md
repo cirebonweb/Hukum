@@ -2,7 +2,7 @@
 
 identity: Reglemen Indonesia yang Diperbarui; S. 1941-44, riwayat S. 1926-559. Hukum acara perdata Jawa/Madura; istilah historis tidak otomatis merepresentasikan struktur lembaga kini.
 origin: [JDIH MA, edisi bahasa Indonesia 27 halaman](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf); [sejarah resmi MA](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/mengenal-hir-dan-rbg-hukum-acara-perdata-peninggalan-092).
-coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),163–176,178–183,184–186,196–197,388–391 dari visual PDF hlm. 3–7,11,13–14,16–17,27 diperiksa 31 Desember 2026; ditambah ekstrak teks prioritas dan parafrasa biaya/pembuktian dari PDF lokal; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
+coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),163–176,178–183,184–186,196–197,388–391 dari visual PDF hlm. 3–7,11,13–14,16–17,27 diperiksa 31 Desember 2026; ditambah ekstrak teks prioritas dan parafrasa biaya/pembuktian dari PDF lokal; dilengkapi transkripsi material Pasal 118,121–129,133–136,163–176,388–391; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
 pdf: [salinan lokal](hir.pdf) — hash blob Git 51c5aa1d1bc52555a187cc036d4aa60dff37af36 cocok dengan unggahan pengguna; 27 halaman ditelaah melalui lapisan teks.
 related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
 
@@ -104,4 +104,194 @@ PDF 11–13. Parafrasa: 164 menyebut bukti tertulis, saksi, persangkaan, pengaku
 PDF 4,11,13–14. Parafrasa: 121(4) panjar ditaksir sementara dan diperhitungkan kemudian; 160 mengatur pendanaan tindakan selama pemeriksaan dan akibat bila kedua pihak tidak bersedia mendahului biaya, kecuali tindakan diwajibkan UU. 181(1) biaya dibebankan kepada pihak kalah dengan kemungkinan pembagian pada hubungan keluarga tertentu atau kalah sebagian; (2) biaya putusan sela dapat ditangguhkan sampai putusan akhir; (3) biaya verstek tetap dibayar pihak kalah meski kemudian menang dalam perlawanan/banding, kecuali terbukti panggilan tidak sah; (4) biaya panggilan ulang Pasal 127 dibebankan pada tergugat absen meski menang, kecuali panggilan pertama tidak sah. 182 merinci batas komponen biaya; 183 jumlah biaya harus disebut dalam putusan. Uji aturan khusus PA; bukan konsolidasi hukum biaya modern.
 
 ## batas-edisi
-Seluruh 27 halaman tersedia; telaah lapisan teks: PDF 1–3 ketentuan kepolisian historis dan awal acara perdata; 3–14 pemeriksaan, bukti, putusan; 14–16 sisipan UU 20/1947 (bukan pasal HIR); 16–22 eksekusi termasuk ketentuan penyanderaan historis; 22–25 perkara istimewa; 25–27 berbagai peraturan. Edisi secara eksplisit tidak memuat bagian pidana secara lengkap. Kontrol visual PDF 4,25–27 membuktikan kejanggalan memang tercetak pada edisi lokal: 125(3) berbunyi sebagian “terhadap keputusan pula kepadanya, usan tak hadir”; 374(1) diawali “Pada seorang hakim pun boleh memeriksa perkara” (bertentangan dengan kewajiban menarik diri pada ayat (2)); 390(1) berakhir “tetapi hal itu tak perlu dinyatakan dalam hukum”. Jangan diam-diam memperbaiki atau menafsirkan kejanggalan sebagai kaidah; untuk kutipan material gunakan edisi pembanding yang teridentifikasi terpisah. Pasal 124 juga mencetak “halri” dan “menyurub”, dipertahankan pada ekstrak. Ekstrak di atas berasal dari lapisan teks; Pasal 124 telah dibandingkan visual, ekstrak lainnya belum seluruhnya dikolasi karakter demi karakter. Bagian lain belum ditranskripsikan penuh.
+Seluruh 27 halaman tersedia; telaah lapisan teks: PDF 1–3 ketentuan kepolisian historis dan awal acara perdata; 3–14 pemeriksaan, bukti, putusan; 14–16 sisipan UU 20/1947 (bukan pasal HIR); 16–22 eksekusi termasuk ketentuan penyanderaan historis; 22–25 perkara istimewa; 25–27 berbagai peraturan. Edisi secara eksplisit tidak memuat bagian pidana secara lengkap. Kontrol visual PDF 4,25–27 membuktikan kejanggalan memang tercetak pada edisi lokal: 125(3) berbunyi sebagian “terhadap keputusan pula kepadanya, usan tak hadir”; 374(1) diawali “Pada seorang hakim pun boleh memeriksa perkara” (bertentangan dengan kewajiban menarik diri pada ayat (2)); 390(1) berakhir “tetapi hal itu tak perlu dinyatakan dalam hukum”. Jangan diam-diam memperbaiki atau menafsirkan kejanggalan sebagai kaidah; untuk kutipan material gunakan edisi pembanding yang teridentifikasi terpisah. Pasal 124 juga mencetak “halri” dan “menyurub”, dipertahankan pada ekstrak. Ekstrak prioritas dilengkapi dan dikolasi secara visual pada bagian transkripsi-pelengkap-batch-a; bagian lain belum ditranskripsikan penuh.
+
+## transkripsi-pelengkap-batch-a
+Teks edisi PDF lokal; halaman 1-based. Pemenggalan baris disederhanakan; kejanggalan cetak dipertahankan. Bukan konsolidasi hukum berlaku.
+
+### pasal-118-teks
+PDF 3.
+
+(1) Tuntutan (gugatan) perdata yang pada tingkat pertama termasuk lingkup wewenang pengadilan negeri, harus diajukan dengan surat permintaan (surat gugatan) yang ditandatangan oleh penggugat, atau oleh wakilnya menurut pasal 123, kepada ketua pengadilan negeri di tempat diam si tergugat, atau jika tempat diamnya tidak diketahui, kepada ketua pengadilan negeri di tempat tinggalnya yang sebenamya. (KUHPerd. 15; IR. 101 .)
+
+(2) Jika yang digugat lebih dari seorang, sedang mereka tidak tinggal di daerah hukum pengadilan negeri yang sama, maka tuntutan itu diajukan kepada ketua pengadilan negeri ditempat salah seorang tergugat yang dipilih oleh penggugat. Jika yang digugat itu adalah seorang debitur utama dan seorang penanggungnya maka tanpa mengurangi ketentuan pasal 6 ayat (2) "Reglemen Susunnan Kehakiman dan Kebijaksanaan mengadili di Indonesia", tuntutan itu diajukan kepada ketua pengadilan negeri di tempat tinggal debitur utama atau salah Seorang debitur utama.
+
+(3) Jika tidak diketahui tempat diam si tergugat dan tempat tinggalnya yang sebenarnya, atau jika tidak dikenal orangnya, maka tuntutan itu diajukan kepada ketua pengadilan negeri di tempat tinggal penggugat atau salah seorang penggugat, atau kalau tuntutan itu tentang barang tetap, diajukan kepada ketua pengadilan negeri yang dalam daerah hukumnya terletak barang tersebut.
+
+(4) Jika ada suatu tempat tinggal yang dipilih dengan surat akta, maka penggugat, kalau mau, boleh mengajukan tuntutannya kepada ketua pengadilan negeri yang dalam daerah hukumnya terletak tempat tinggal yang dipilih itu. (Ro. 95-11, 4', 5'; KUHPerd. 24; Rv. 1, 99; IR. 133, 238.)
+
+### pasal-121-teks
+PDF 3–4.
+
+(1) Sesudah surat tuntutan yang diajukan itu atau catatan yang dibuat itu didaftarkan oleh panitera pengadilan dalam daftar untuk itu, maka ketua itu akan menentukan hari dan jam perkara itu akan diperiksa di muka pengadilan negeri, dan memerintahkan pemanggilan kedua belah pihak, supaya hadir pada yang ditentukan itu disertai oleh saksi-saksi yang mereka kehendaki untuk diperiksa, dengan membawa segala surat keterangan yang hendak dipergunakan. (IR. 237 v.)
+
+(2) Ketika memanggil si tergugat, hendaklah diserahkan juga sehelai salinan surat tuntutan, dengan -emberitahukan bahwa ia, kalau mau, boleh menjawab tuntutan itu dengan surat. (IR. 123, 388 dst.)
+
+(3) Perintah yang disebut dalam ayat pertama itu dicatat dalam daftar yang disebut dalam ayat itu, demikian juga pada surat tuntutan asli.
+
+(4) (s.d.t. dg. S. 1927-248jo- 338.) Pencatatan dalam daftar termaksud dalam ayat (1), tidak boleh dilakukan, kalau kepada panitera pengadilan belum dibayar sejumlah uang, yang untuk sementara banyaknya ditaksir oleh ketua pengadilan negeri menurut keadaan untuk biaya kantor panitera pengadilan dan biaya panggilan serta pemberitahuan yang dilakukan kepada kedua belah pihak dan harga meterai yang akan dipakai; uang yang dibayar itu akan diperhitungkan kemudian.
+
+### pasal-122-teks
+PDF 4.
+
+Dalam menentukan hari persidangan, ketua hendaklah mengingat jauhnya tempat diam atau tempat tinggal kedua belah pihak dari tempat pengadilan negeri bersidang, dan waktu antara hari pemanggilan kedua belah pihak dan hari persidangan lamanya tidak boleh kurang dari tiga hari kerja, kecuali jika perkara itu perlu benar lekas diperiksa dan hal itu disebutkan dalam surat perintah itu. (IR. 118, 390, 391.)
+
+### pasal-123-teks
+PDF 4.
+
+(1) (s. d. t. dg. S. 1932-13.) Kedua belah pihak, kalau mau, masing-masing boleh dibantu atau diwakili oleh seseorang yang harus dikuasakannya untuk itu dengan surat kuasa khusus, kecuali kalau pemberi kuasa itu sendiri hadir. Penggugat dapat juga memberi kuasa itu dalam surat permintaan yang ditandatanganinya dan diajukan menurut pasal 118 ayat (1) atau pada tuntutan yang dikemukakan dengan lisan menurut pasal 120; dan dalam hal terakhir ini, itu harus disebutkan dalam catatan tentang tuntutan itu.
+
+(2) Pejabat yang karena peraturan umum dari pemerintah harus mewakih negara dalam perkara hukum, tidak perlu memakai surat kuasa khusus itu.
+
+(3) Pengadilan negeri berkuasa memberi perintah, supaya kedua belah pihak, yang diwakili oleh kuasanya pada persidangan, datang menghadap sendiri. Kekuasaan itu tidak berlaku bagi Pemerintah (Gubernur Jenderal). (KUHPerd. 1793; Rv. 107, 788; IR. 118, 254;S. 1922-522.)
+
+### pasal-125-teks
+PDF 4.
+
+(1) Jika tergugat, meskipun dipanggil dengan sah, tidak datang pada hari yang ditentukan, dan tidak menyuruh orang lain menghadap sebagai wakilnya, maka tuntutan itu diterima dengan keputusan tanpa kehadiran (verstek), kecuali kalau nyata bagi pengadilan negeri bahwa tuntutan itu melawan hak atau tiada beralasan. (RV. 78; IR. 102, 122 d,t.)
+
+(2) Akan tetapi jika si tergugat, dalam surat jawabannya tersebut pada pasal 121, mengemukakan eksepsi (tangkisan) bahwa pengadilan negeri tidak berkuasa memeriksa perkaranya, maka meskipun ia sendiri atau wakilnya tidak datang, wajiblah pengadilan negeri mengambil keputusan tentang eksepsi itu, sesudah mendengar penggugat itu; hanya jika eksepsi itu tidak dibenarkan, pengadilan negeri boleh memutuskan perkara itu.
+
+(3) Jika tuntutan diterima, maka keputusan pengadilan atas perintah ketua, harus diberitahukan kepada si terhukum, dan harus diterangkan bahwa ia berhak mengajukan perlawanan terhadap keputusan pula kepadanya, usan tak hadir di muka majelis pengadilan itu dalam waktu dan dengan cara yang ditentukan pada pasal 129.
+
+(4) Panitera pengadilan negeri akan mencatat dibawah keputusan tak hadir itu siapa yang diperintahkan menyampaikan pemberitahuan dan keterangan itu, baik dengan surat maupun dengan lisan.
+
+### pasal-126-teks
+PDF 4–5.
+
+Dalam hal tersebut pada kedua pasal di atas ini, pengadilan negeri, sebelum menjatuhkan keputusan, boleh memerintahkan supaya pihak yang tidak datang dipanggil sekali iagi untuk menghadap pada hari persidangan lain, yang diberitahukan oleh ketua dalam persidangan kepada pihak yang datang; bagi pihak yang datang itu, pemberitahuan itu sama dengan panggilan.
+
+### pasal-127-teks
+PDF 5.
+
+Jika seorang tergugat atau lebih tidak menghadap dan tidak menyuruh orang lain menghadap sebagai wakilnya, maka pemeriksaan perkara itu akan ditangguhkan sampai pada hari persidangan lain, yang tidak lama sesudah hari itu penangguhan itu diberitahukan dalam persidangan kepada pihak yang hadir, dan bagi mereka pemberitahu,, itu sama dengan panggilan; sedang si tergugat yang tidak datang, atas perintah ketua, harus dipanggil sekali lagi untuk menghadap pada hari persidangan yang lain. Pada hari itulah perkara itu diperiksa, dan kemudian diputuskan bagi sekalian pihak dengan satu keputusan, yang terhadapnya tak boleh diadakan perlawanan keputusan tanpa kehadiran. (RV. 81.)
+
+### pasal-128-teks
+PDF 5.
+
+(1) Keputusan hakim yang dijatuhkan dengan keputusan tanpa kehadiran, tidak boleh dijalankan sebelum lewat empat belas hari sesudah pemberitahuan tersebut pada pasal 125.
+
+(2) Jika sangat perlu, atas permintaan penggugat, entah permintaan lisan entah permintaan tertulis, ketua boleh memerintahkan supaya keputusan hakim itu dilaksanakan sebelum lewat jangka waktu itu, entah dalam keputusan itu, sentah sesudah keputusan itu dijatuhkan (RV. 82.)
+
+### pasal-133-teks
+PDF 6.
+
+Jika si tergugat dipanggil menghadap pengadilan negeri, sedang menurut peraturan pasal 118 ia tak usah menghadap pengadilan negeri itu, maka bolehlah ia meminta supaya hakim menyatakan diri tidak berwenang dalam hal itu, asal saja permintaan itu diajukan dengan segera pada permulaan persidangan hari pertama; permintaan itu tidak akan diperhatikan lagi, jika si tergugat telah mengadakan suatu perlawanan lain. (Rv. 131; IR. 136, 191.)
+
+### pasal-134-teks
+PDF 6.
+
+Jika perselisihan itu adalah suatu perkara yang tidak termasuk wewenang pengadilan negeri, maka pada sembarang waktu dalam pemeriksaan perkara itu, boleh diminta supaya hakim mengaku tidak berwenang, dan hakim itu pun, karena jabatannya, wajib pula mengaku tidak berwenang. (Rv. 132; IR. 136, 190.)
+
+### pasal-135-teks
+PDF 6.
+
+Jika tidak ada jawaban yang menyatakan hakim itu tidak berwenang, atau jika jawaban demikian ada tetapi ditimbang tidak benar, maka pengadilan negeri, sesudah mendengar kedua belah pihak, harus segeta memeriksa dengan seksama dan adil kebenaran tuntutan yang dibantah itu dan sahnya pembelaan terhadap tuntutan itu. (Rv. 47; IR. 131, 155 dst.)
+
+### pasal-164-teks
+PDF 11–12.
+
+Alat-alat bukti, Yaitu:
+
+bukti tertulis, (KUHPerd. 1867 dst.; IR. 165, 168; S. 1867-29.)
+
+bukti saksi, (KUHPerd. 1895; IR. 168 dst.)
+
+persangkaan, (KUHPerd. 1915; IR. 173.)
+
+pengakuan, (KUHPerd. 1923 dst.; IR. 174 dst.)
+
+sumpah, (KUHPerd. 1929 dst.; IR. 155 dst., 177, 381.)
+
+semuanya dengan memperhatikan peraturan yang diperintahkan dalam pasal-pasal berikut. (KUHPerd. 1866; JR. 295.)
+
+### pasal-165-teks
+PDF 12.
+
+Akta otentik, yaitu suatu surat yang dibuat oleh atau di hadapan pegawai umum yang berwenang untuk membuatnya, mewujudkan bukti yang cukup bagi kedua belah pihak dan ahli waris masing-masing serta sekalian orang yang mendapat hak darinya tentang segala hal yang disebut di dalam surat itu dan tentang hal yang tercantum dalam surat itu sebagai pemberitahuan; tetapi yang tersebut temkhir ini hanya sekedar yang diberitahukan itu langsung menyangkut pokok akta itu. (KUHPerd. 1868, 1870 dst.; Sv. 380 ; IR. 168, 304.)
+
+### pasal-166-teks
+PDF 12.
+
+166. Dicabut dg. S. 1927-146.
+
+### pasal-167-teks
+PDF 12.
+
+(s.d.u. dg. S- 1927-146; S. 1938-276.) Untuk keuntungan siapa saja, kepada pembukuannya dapat diberikan oleh pengadilan negeri sekian kekuatan bukti, yang dianggapnya patut dalam tiap-tiap hal yang istimewa. (KUHD 7; IR-304.)
+
+### pasal-168-teks
+PDF 12.
+
+Sampai diadakan penuturan lain tentang perkara-perkara yang membolehkan penggunaan bukti saksi, pengadilan negeri harus tetap menggunakan hukum yang berlaku bagi bangsa Indonesia dan bangsa Timur Asing tentang hal itu.
+
+### pasal-169-teks
+PDF 12.
+
+Keterangan dari seorang saksi saja, tanpa suatu alat bukti lain, tidak dapat dipercaya dalam hukum. (KUHPerd. 1905; Sv. 376; IR. 300.)
+
+### pasal-170-teks
+PDF 12.
+
+Jika kesaksian-kesaksian yang terpisah-pisah dan berdiri sendiri dari beberapa orang tentang beberapa kejadian dapat meneguhkan perkara tertentu karena kesaksian-kesaksian itu sesuai dan berhubungan satu sama lain, maka kekuatan bukti hukum sepanjang yang akan diberikan kepada kesaksian-kesaksian yang beraneka ragam itu, hal itu diserahkan kepada pertimbangan hakim, berhubung dengan keadaan. (KUPPerd. 1905; Sv. 3'6; JR. 300.)
+
+### pasal-171-teks
+PDF 12.
+
+(1) Tiap-tiap kesaksian harus disertai keterangan tentang bagaimana saksi mengetahui kesaksiannya.
+
+(2) Pendapat atau dugaan khusus yang timbul dari pemikiran, tidak dipandang sebagai kesaksian. (KUHPerd. 1907; Sv. 376; IR. 301.)
+
+### pasal-172-teks
+PDF 12.
+
+Dalam hal menimbang nilai kesaksian itu, hakim harus memperhatikan: cocoknya para saksi satu sama lain; kesesuaian kesaksian-kesaksian mereka dengan apa yang diketahui dari sumber lain tentang perkara yang bersangkutan; semua alasan para saksi untuk menerangkan duduk perkaranya dengan cara begini atau begitu; peri kehidupan, adat istiadat dan kedudukan para saksi; dan pada umumnya, segala hal yang dapat menyebabkan saksi itu dapat dipercayai atau kurang dipercayai. (KUHPerd. 1908; Sv. 378; IR. 302.)
+
+### pasal-173-teks
+PDF 12.
+
+Dugaan-dugaan yang tidak berdasarkan suatu peraturan undang-undang, hanya boleh diperhatikan oleh hakim dalam menjatuhkan keputusannya, jika dugan-dugaan itu penting, saksama, tertentu dan sesuai satu sama lain. (KUHPerd. 1916, 1921 dst.; Sv. 370; IR. 294.)
+
+### pasal-174-teks
+PDF 12.
+
+Pengakuan yang diucapkan di hadapan hakim, cukup menjadi bukti untuk memberatkan orang yang mengaku itu, entah pengakuan itu diucapkannya sendiri, entah dengan perantaraan orang lain, yang diberi kuasa kbusus. (KUHPerd. 1925; Rv. 256 dst., 383; IR. 176, 307.)
+
+### pasal-175-teks
+PDF 12–13.
+
+Menentukan gunanya suatu pengakuan lisan yang diberikan di luar hukum, itu diserahkan kepada pertimbangan dan kewaspadaan hakim. (KUHPerd. 1928; Sv. 387 dst.)
+
+### pasal-176-teks
+PDF 13.
+
+Tiap-tiap pengakuan harus diterima seluruhnya; hakim tidak berwenang untuk menerima sebagian dan menolak sebagian lagi, sehingga merugikan orang yang mengaku itu, kecuali jika seorang debitur dengan maksud melepaskan dirinya, menyebutkan hal yang terbukti tidak benar. (KUHPerd. 1924; IR. 174.)
+
+### pasal-388-teks
+PDF 27.
+
+(1) Semuajuru sita, pesuruh yang bertugas pada majelis pengadilan, dan pegawai kekuasaan umum sama-sama berhak dan wajib untuk menjalankan, pemberitahuan dan semua surat juru sita yang lain dan untuk melaksanakan perintah dan keputusan hakim.
+
+(2) Jika tidak ada orang-orang tersebut, maka ketua majelis pengadilan yang dalam daerah hukumnya akan dijalankan surat juru sita itu harus menunjuk seorang yang patut dan dapat dipercaya untuk itu. (RO. 193 edst., 205; Rv. 1; Sv. 422; IR. 165-31, 389; RBg. 716; S. 1895-204.)
+
+### pasal-389-teks
+PDF 27.
+
+Juru sita pengadilan negeri di Jakarta, Semarang dan Surabaya harus menyatakan surat juru sita yang telah dijalankannya dengan laporan tertulis. Juru sita pengadilan negeri yang lain dan semua orang lain, yang pada pengadilan negeri ditugaskan menjalankan surat juru sita, kalau perlu, cukuplah memberikan laporan lisan kepada hakim atau pegawai lain yang berwenang tentang segala pemberitahuan, panggilan dan surat juru sita lain yang mereka jalankan; hakim atau pegawai itu mencatat atau menyuruh mencatat itu. (RO. 198, 204; Sv. 423; IR. 388; RBg. 717.)
+
+### pasal-390-teks
+PDF 27.
+
+(1) Tiap-tiap surat juru sita, kecuali yang disebut di bawah ini, harus disampaikan kepada orang yang bersangkutan sendiri di tempat diam atau tempat tinggalnya, dan jika tidak bertemu dengan orang itu di situ, kepada kepala desanya atau beknya, yang wajib dengan segera memberitahukan surat juru sita itu kepada orang itu sendiri, tetapi hal itu tak perlu dinyatakan dalam hukum.
+
+(2) Dalam hal orang yang bersangkutan sudah meninggal, surat juru sita itu disampaikan kepada ahli warisnya; jika ahli waris itu tidak diketahui, maka disampaikan kepada kepala desa atau bek di tempat tinggal terakhir orang yang meninggal itu di Indonesia; kepala desa atau bek itu harus berbuat menurut ketentuan ayat di atas ini. Jika orang yang meninggal itu termasuk golongan Timur Asing, maka suratjuru sita itu diberitahukan dengan surat tercatat kepada balai harta peninggalan.
+
+(3) (s.d.u. dg. S. 1939-715.) Tentang orang yang tidak diketahui tempat diam atau tempat tinggalnya dan tentang orang yang tidak dikenal, maka surat juru sita itu disampaikan kepada bupati, yang dalam daerahnya terletak tempat tinggal orang yang mendakwa, dan dalam perkara pidana, yang dalam daerahnya berkedudukan hakim yang berhak; bupati itu memaklumkan surat juru sita itu dengan menempelkannya pada pintu utama di tempat persidangan hakim yang berhak itu. (RBg. 718.)
+
+### pasal-391-teks
+PDF 27.
+
+Untuk menghitung waktu yang ditentukan dalam reglemen ini, hari mulainya waktu itu tidak turut dihitung. (Rv. 15; Sv. 424; RBg. 719.)
+
+## catatan-kolasi-pelengkap
+Kontrol visual ulang PDF 3–6, 11–13, 27 terhadap ekstrak prioritas di atas dan Pasal 124,129,163; tidak ada halaman gagal dibaca. Kejanggalan tambahan yang memang tampak pada edisi: 121(2) "-emberitahukan", 127 "pemberitahu,,", 128(2) "sentah", 175 "di luar hukum". Jangan mengubahnya menjadi kutipan dari edisi lain. Parafrasa 175 di atas adalah interpretasi kontekstual, bukan redaksi literal. Tidak ada perubahan kaidah material terhadap sintesis Verstek/Verzet/eksepsi dari kolasi ini. Transkripsi tetap parsial terhadap keseluruhan PDF.
