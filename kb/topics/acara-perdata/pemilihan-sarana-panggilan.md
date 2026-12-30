@@ -70,7 +70,7 @@ Bedakan pengucapan elektronik (unggah salinan), publikasi umum, penyampaian doku
 | Replik bagi tergugat tidak setuju | [Pasal 22(1)c](../../sources/perma/perma-7-2022.md#pasal-22) merujuk Pasal 17(2),(4); [SK III.C.3k](../../sources/sk-kma/sk-kma-363-2022.md#iii-c-3) menjelaskan Surat Tercatat atau rogatori luar negeri. |
 | Permohonan banding, memori, kontra, pemberitahuan inzage dan salinan putusan banding | SIP; jika tanpa domisili elektronik, Pasal 28C(1),28G(6) merujuk Pasal 17(2),(4). [Pasal 28C](../../sources/perma/perma-7-2022.md#pasal-28c); [28G](../../sources/perma/perma-7-2022.md#pasal-28g); [SK VII.B.3](../../sources/sk-kma/sk-kma-363-2022.md#vii-b-3) memperinci pihak yang tidak mengikuti/setuju sidang. |
 
-SK VII.B.3c.1 mengaitkan permohonan banding pihak nonpeserta/tidak setuju dengan pemberitahuan pos-el/penerimaan Surat Tercatat. Uji terlebih dulu klasifikasi pihak, objek, pemicu sah dan aturan hukum acara banding. Jangan mengubah tenggang Verzet, kasasi atau seluruh tenggang banding menjadi satu kaidah berbasis Delivered. Rincian hukum upaya hukum berada pada 2.2/2.6.
+SK VII.B.3c.1 mengaitkan permohonan banding pihak nonpeserta/tidak setuju dengan pemberitahuan pos-el/penerimaan Surat Tercatat. Uji terlebih dulu klasifikasi pihak, objek, pemicu sah dan aturan hukum acara banding. Jangan mengubah tenggang Verzet, kasasi atau seluruh tenggang banding menjadi satu kaidah berbasis Delivered. Rincian [Verzet](verzet.md#time-and-notification) tersedia; banding/kasasi pada 2.6.
 
 ## application
 

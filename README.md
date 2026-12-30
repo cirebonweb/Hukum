@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.2.b.**
+**Tahap aktif: 2 — Poin 2.2.c.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -36,7 +36,7 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
   - [x] **2.1.c** [Integrasi hukum acara pemanggilan](kb/topics/acara-perdata/pemanggilan.md): forum, kediaman, panggilan umum, hierarki dan akibat prosedural. Ekstrak tematik sumber lokal; PDF tersedia kecuali RBg (pendalaman ditunda). Kontrol visual KHI masih diperlukan. Poin 2.1 selesai untuk cakupan sintesis prioritas; bukan transkripsi lengkap seluruh instrumen.
 - [ ] **2.2** Verstek, Verzet, pemeriksaan kembali, eksepsi dan akibat hukum acara.
   - [x] **2.2.a** [Verstek](kb/topics/acara-perdata/verstek.md): syarat, konfigurasi pihak, panggilan ulang, pembuktian, amar dan pemberitahuan. HIR/PP dilengkapi, SEMA 3/2015 dan PDF lokal tersedia; pendalaman RBg ditunda.
-  - [ ] **2.2.b** Verzet: pemicu dan tenggang, pelaksanaan, pemeriksaan kembali, posisi pihak dan amar; Buku II PA historis/2026 dan akibat cacat awal.
+  - [x] **2.2.b** [Verzet](kb/topics/acara-perdata/verzet.md): tenggang, pelaksanaan, pemeriksaan kembali, posisi pihak, amar, konflik pedoman dan banding. Ekstrak HIR/SK 363/UU PA dilengkapi; Buku II 2013/2026, SEMA 7/2012 dan UU 20/1947 ditambahkan. PDF baru melalui Pending.md; batas konflik dan sumber ditandai.
   - [ ] **2.2.c** Eksepsi, pencabutan gugatan, biaya perkara dan konsolidasi akibat hukum acara; pecah bila perlu.
 - [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.

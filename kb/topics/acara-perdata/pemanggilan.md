@@ -61,6 +61,8 @@ Syarat sah (kewenangan, sarana, alamat, kategori penerima dan dokumentasi) dan p
 
 [Verstek](verstek.md) mengembangkan syarat putusan tanpa hadir, pembuktian dan pemberitahuan dari dasar pemanggilan ini.
 
+Untuk akibat setelah perlawanan, tenggang dan pemeriksaan kembali lihat [Verzet](verzet.md#re-examination-and-defects).
+
 Pola analisis siap pakai:
 1. Tetapkan jenis perkara, periode, kompetensi, objek surat, dasar pemilihan sarana, tanggal dan alamat faktual.
 2. Rekonstruksi rantai perintah → relaas/dokumen → pengiriman resmi → penerima → bukti → agenda; cocokkan peristiwa dengan cabang norma, bukan sekadar label.
