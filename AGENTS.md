@@ -9,7 +9,7 @@ Repo Hukum mengolah informasi menjadi pengetahuan yang siap digunakan kembali ol
 - Kerjakan hanya satu poin aktif yang diizinkan Pengguna. Jika perlu dipecah, selesaikan satu subpoin mandiri; jangan mengerjakan poin berikutnya.
 - Gunakan perkara 4135 sebagai tolok ukur kebutuhan awal, bukan sebagai batas bidang hukum atau sumber fakta yang boleh dipublikasikan. Akses repo 4135 hanya dengan izin Pengguna.
 - Cakupan pengetahuan adalah hukum Indonesia: perdata, pidana, hukum acara, peradilan agama dan lintas bidang. Bedakan yurisdiksi, kompetensi, rezim hukum dan tahap pemeriksaan.
-- Prioritaskan keluaran substantif yang dapat langsung dipakai AI, bukan laporan untuk manusia, daftar tautan tanpa analisis, atau dokumentasi administratif.
+- **AI First.** Seluruh dokumentasi pengetahuan ditujukan terutama untuk konsumsi AI, bukan artikel edukasi, publikasi akademis atau bahan bacaan manusia. Ukur kualitas dari kepadatan informasi, ketepatan substansi, kelengkapan yang relevan, efisiensi konteks, serta kemudahan AI menemukan, memahami, menghubungkan dan menggunakan pengetahuan untuk pekerjaan hukum.
 
 ## 2. Cara berpikir hukum
 
@@ -29,15 +29,15 @@ Jangan menyamakan adanya cacat prosedur dengan batalnya seluruh proses. Teliti n
 
 ## 3. Riset dan kualitas sumber
 
-### 3.1. Urutan kerja
+### 3.1. Riset untuk membangun pengetahuan
+
+Bedakan peran AI pembangun pengetahuan dan AI pengguna pengetahuan. Pembangun melakukan penelitian mendalam saat membangun atau memperluas pengetahuan, lalu menyimpan hasil sintesis yang dapat digunakan kembali. Pengguna memanfaatkan hasil tersebut untuk analisis, strategi dan drafting sesuai bagian 5, tanpa mengulangi proses penelitian kecuali ada alasan material. Urutan berikut berlaku untuk pembangunan dan perluasan pengetahuan:
 
 1. Telusuri pengetahuan dan sumber yang telah tersedia di repo Hukum; gunakan bagian relevan, bukan seluruh repository.
 2. Identifikasi apa yang sudah terjawab dan celah material yang benar-benar menghalangi analisis.
-3. Jika perlu, cari sumber primer yang tepat. Baca konteks pasal, ayat, penjelasan, lampiran, perubahan dan ketentuan peralihan yang relevan; jangan hanya mengandalkan cuplikan pencarian.
+3. Teliti sumber primer yang relevan dengan materi baru atau celah yang ditemukan. Baca konteks pasal, ayat, penjelasan, lampiran, perubahan dan ketentuan peralihan yang relevan; jangan hanya mengandalkan cuplikan pencarian.
 4. Lengkapi dengan putusan, doktrin dan penelitian bermutu sesuai kebutuhan. Uji pengecualian, sumber yang bertentangan dan penafsiran alternatif.
-5. Olah hasil menjadi kaidah dan hubungan hukum yang dapat digunakan kembali. Hubungkan setiap kesimpulan penting dengan sumber pendukungnya.
-
-Jangan melakukan riset ulang hanya karena percakapan baru, perubahan redaksi atau perpindahan ke perkara lain dengan pertanyaan hukum yang sama dan cakupan yang masih sesuai.
+5. Sintesis temuan lintas sumber menjadi pengetahuan yang dapat digunakan kembali sesuai bagian 4.
 
 ### 3.2. Otoritas dan mutu
 
@@ -70,6 +70,8 @@ Jangan mencampur transkripsi dengan penafsiran tanpa label yang jelas. Bedakan k
 
 ### 4.2. Isi substantif sintesis
 
+Hasil penelitian harus berupa sintesis mendalam, bukan ringkasan peraturan atau kumpulan tautan. AI diberi keleluasaan mengembangkan hubungan antarnorma, interpretasi, pola penerapan, penalaran hukum, kontraargumentasi dan pengetahuan praktis berdasarkan sumber relevan. Bedakan temuan yang didukung sumber dari inferensi AI; jangan menyajikan interpretasi sebagai teks norma atau pola praktik yang belum terbukti sebagai fakta.
+
 Untuk setiap isu, sejauh relevan, hasil harus menjawab:
 
 - Apa kaidahnya dan kapan berlaku? Siapa subjeknya, apa unsur/syarat kumulatif atau alternatifnya, dan apa pengecualiannya?
@@ -79,7 +81,7 @@ Untuk setiap isu, sejauh relevan, hasil harus menjawab:
 - Bagaimana penerapannya pada variasi fakta yang material? Apa kontraargumentasi yang layak dan kondisi yang membedakan hasil?
 - Apa sumber dan batas kesimpulannya?
 
-Sesuaikan kedalaman dengan kebutuhan. Jangan memaksakan semua pertanyaan pada topik yang tidak relevan. Gunakan tabel atau contoh hipotetis bila membantu membedakan kondisi, bukan untuk menambah panjang dokumen.
+Padatkan penyajian tanpa menghilangkan substansi atau batas material. Gunakan struktur, istilah konsisten, rujukan silang, tabel atau contoh hipotetis jika mempercepat penelusuran dan penerapan oleh AI. Hindari pendahuluan, narasi pengantar, pengulangan, kesimpulan seremonial dan format akademis yang tidak menambah pengetahuan. Jangan mengorbankan kedalaman demi keringkasan atau mengoptimalkan format demi kenyamanan membaca manusia.
 
 Untuk putusan, baca pertimbangan dan amar bersama konteks proseduralnya. Identifikasi alasan yang menentukan hasil, bedakan dari uraian tambahan dan dalil pihak, serta periksa apakah putusan dikoreksi pada upaya hukum berikutnya jika informasi tersebut material. Jangan menyatakan satu putusan sebagai kaidah universal; jelaskan persamaan, perbedaan dan bobot otoritasnya.
 
@@ -93,18 +95,18 @@ Format file, struktur folder, navigasi dan skema artikel rinci mengikuti poin ro
 
 ## 5. Penggunaan kembali dan pembaruan
 
-Pengetahuan yang telah didukung sumber dan memiliki batas penerapan yang jelas dapat digunakan kembali tanpa membuka ulang seluruh sumber. Untuk pertanyaan baru, cocokkan terlebih dahulu isu, yurisdiksi, tahap proses, periode berlaku dan fakta pembeda. Gunakan sintesis untuk analisis; buka transkripsi atau dokumen primer yang sudah tersimpan ketika presisi redaksi diperlukan.
+AI pengguna pengetahuan mengutamakan sintesis yang sudah tersedia. Cocokkan isu, yurisdiksi, tahap proses, periode berlaku dan fakta pembeda; gunakan pengetahuan sesuai cakupannya. Buka transkripsi atau sumber primer yang tersimpan jika presisi redaksi diperlukan. Percakapan baru, revisi redaksi atau perpindahan perkara bukan alasan tersendiri untuk mengulang penelitian.
 
 Pemeriksaan tambahan dilakukan secara terarah jika:
 
 - terdapat perubahan atau indikasi perubahan norma, putusan pengujian, pedoman atau praktik yang material;
-- terdapat konflik sumber, kesalahan, rujukan tidak memadai atau kutipan persis yang belum tersedia;
+- terdapat konflik sumber, indikasi kesalahan atau kekurangan rujukan yang memengaruhi hasil, termasuk kebutuhan kutipan persis yang belum tersedia;
 - tanggal peristiwa, tahap prosedur, yurisdiksi atau fakta material berada di luar cakupan pengetahuan;
 - kebutuhan argumentasi baru tidak terjawab oleh hasil yang telah ada.
 
 Bedakan waktu publikasi, pengundangan, mulai berlaku, peristiwa yang dianalisis dan versi norma yang diterapkan. Norma yang tidak lagi berlaku dapat tetap relevan untuk peristiwa historis atau ketentuan peralihan. Jangan menimpa pengetahuan historis yang masih diperlukan dengan aturan baru tanpa menjelaskan periode dan hubungannya.
 
-Perbarui dokumen yang menjadi sumber pengetahuan utama dan tautan terkait; hindari membuat salinan paralel atau mewajibkan validasi seluruh repository. Jika perubahan memengaruhi kesimpulan yang telah tersimpan, revisi kesimpulan tersebut. Ketidakpastian yang material ditulis dekat dengan kaidah yang terpengaruh, bukan sebagai register keraguan terpisah.
+Perbarui dokumen yang menjadi sumber pengetahuan utama dan tautan terkait; hindari membuat salinan paralel atau mewajibkan validasi seluruh repository. Jika perubahan memengaruhi kesimpulan yang telah tersimpan, revisi kesimpulan tersebut. Jangan menjadikan ketidakpastian nonmaterial sebagai penghambat penggunaan pengetahuan atau pemicu riset ulang. Pertahankan batas penerapan dan ketidakpastian yang dapat mengubah kaidah, penerapan, argumentasi atau akibat hukum; tempatkan dekat dengan kaidah terkait, bukan sebagai register keraguan terpisah.
 
 ## 6. Privasi dan integritas
 
