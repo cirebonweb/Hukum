@@ -51,6 +51,8 @@ Penalaran per dalil: unsur norma → fakta yang harus terbukti → alat bukti da
 
 ## decision-and-notification
 
+Untuk penarikan gugatan sebelum atau setelah verstek, jangan menyamakan pencabutan, gugur dan NO; lihat [Pencabutan gugatan](pencabutan-gugatan.md#verzet-and-default).
+
 Bedakan mengabulkan seluruh/sebagian karena syarat formil dan materiil terpenuhi, menolak karena unsur materiil tidak terbukti, dan tidak dapat diterima karena cacat formil yang menghalangi pemeriksaan. Klasifikasi sesuai dasar dan pertimbangan, bukan label verstek. Gugur menurut HIR 124 cabang terpisah. [HIR 125](../../sources/reglemen/hir.md#pasal-123-125); [UU PA 62](../../sources/uu/uu-7-1989.md#pasal-62-65).
 HIR 125(3)–(4): pemberitahuan putusan yang menerima tuntutan atas perintah ketua, informasi hak perlawanan dan pencatatan petugas. PERMA Pasal 20(8): pemberitahuan putusan verstek kepada tergugat ayat (6) via surat tercatat. Unggah/publikasi SIP bukan otomatis pemberitahuan tersebut. [PERMA 20](../../sources/perma/perma-7-2022.md#pasal-20); [pemilihan sarana](pemilihan-sarana-panggilan.md#notification-and-remedies).
 Pemberitahuan diuji mandiri dari panggilan awal. Penerima pengganti tunduk pada SEMA 1/2023, tetapi angka 11 (6 kalender/3 kerja) adalah tenggang panggilan sidang, bukan pemberitahuan putusan. [surat tercatat](surat-tercatat.md#timing). HIR 128 membatasi pelaksanaan sebelum 14 hari setelah pemberitahuan dengan pengecualian. Jangan pakai sebagai satu-satunya rumus tenggang Verzet; Pasal 129 mengatur pemicu berbeda. Putusan status perkawinan berbeda dari eksekusi condemnatoir. Rincian pelaksanaan, pemicu Verzet, penangguhan, verstek kedua dan amar: [Verzet](verzet.md).

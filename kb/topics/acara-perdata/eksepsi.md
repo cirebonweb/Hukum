@@ -40,6 +40,8 @@ Jika sebelumnya verstek dan tergugat belum pernah menjawab, surat verzet berfung
 
 ## other-objections
 
+Bedakan hambatan formil/NO dari penarikan tuntutan dan akibat rekonvensi: [Pencabutan gugatan](pencabutan-gugatan.md).
+
 HIR 136 mengatur eksepsi di luar kewenangan diputus bersama pokok. Tidak melarang pengajuan dalam bagian Eksepsi pada surat jawaban. Buku II PA 2026 (8)j menghendaki pertimbangan dan diktum masing-masing. Waktu memutus berbeda dari kelayakan substansi keberatan. Jangan menyamakan seluruh eksepsi nonkompetensi dengan cacat formil yang mengharuskan NO; beberapa keberatan menyentuh unsur materiil.
 
 Kategori berikut adalah alat diagnosis, bukan kesimpulan otomatis atau definisi undang-undang:

@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.2.c.2.**
+**Tahap aktif: 2 — Poin 2.2.c.3.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -39,7 +39,7 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
   - [x] **2.2.b** [Verzet](kb/topics/acara-perdata/verzet.md): tenggang, pelaksanaan, pemeriksaan kembali, posisi pihak, amar, konflik pedoman dan banding. Ekstrak HIR/SK 363/UU PA dilengkapi; Buku II 2013/2026, SEMA 7/2012 dan UU 20/1947 ditambahkan. PDF baru melalui Pending.md; batas konflik dan sumber ditandai.
   - [ ] **2.2.c** Eksepsi, pencabutan gugatan, biaya perkara dan konsolidasi akibat hukum acara.
     - [x] **2.2.c.1** [Eksepsi](kb/topics/acara-perdata/eksepsi.md): kompetensi, keberatan nonkompetensi, relaas, Verstek/Verzet, putusan sela/akhir, amar dan pedoman historis/2026.
-    - [ ] **2.2.c.2** Pencabutan gugatan: Rv 271–272, Buku II PA historis/2026, jawaban, persetujuan, Verzet, akibat dan bentuk putusan.
+    - [x] **2.2.c.2** [Pencabutan gugatan](kb/topics/acara-perdata/pencabutan-gugatan.md): Rv 271–272, Buku II PA 2013/2026, jawaban, persetujuan, Verzet, rekonvensi, akibat dan bentuk penetapan. Batas pencabutan dalam Verzet ditandai; satu pembanding langsung, PDF Rv pending.
     - [ ] **2.2.c.3** Biaya perkara: HIR, UU PA, PNBP, SK 363, panjar vs beban akhir dan konsolidasi 2.2.
 - [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.
