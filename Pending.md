@@ -14,5 +14,6 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | PERMA Nomor 1 Tahun 2014 — Layanan hukum masyarakat tidak mampu | [PDF JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2014/download/dokumen) | `kb/sources/perma/perma-1-2014.pdf` |
 | UU Nomor 10 Tahun 2020 — Bea Meterai | [PDF BPK](https://peraturan.bpk.go.id/Download/141992/UU%20Nomor%2010%20Tahun%202020.pdf) | `kb/sources/uu/uu-10-2020.pdf` |
 | UU Nomor 48 Tahun 2009 — Kekuasaan Kehakiman | [PDF BPK](https://peraturan.bpk.go.id/Download/28122/UU%20Nomor%2048%20Tahun%202009.pdf) | `kb/sources/uu/uu-48-2009.pdf` |
+| KUHPerdata (Burgerlijk Wetboek voor Indonesie), khusus Buku IV Pembuktian dan Kedaluwarsa | [PDF JDIH MA 354 hlm.](https://jdih.mahkamahagung.go.id/download-file-satker/kitab-undang-undang-hukum-perdata-1) (utamakan edisi lengkap; Pasal 1922 edisi ini kehilangan frasa, cari pembanding jika tersedia) | `kb/sources/reglemen/kuhperdata.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.

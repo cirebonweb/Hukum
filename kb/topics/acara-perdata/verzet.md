@@ -49,6 +49,8 @@ Beban pembuktian tidak terbalik hanya karena tergugat mengajukan perlawanan. [HI
 
 ## re-examination-and-defects
 
+Untuk pembagian beban per dalil dan akibat gagal membuktikan gugatan asal, lihat [Beban pembuktian — Verzet](beban-pembuktian.md#verzet) dan [MA 2146 K/Pdt/1986](../../decisions/ma/2146-k-pdt-1986.md).
+
 HIR 129(3) dan pedoman PA mewajibkan pemeriksaan kembali pokok gugatan, bukan sidang semata-mata mencari alasan absen. [Buku II 2013 k.5–6,9](../../sources/pedoman/buku-ii-pa-2013.md#verzet-1-8), [2026 f–i](../../sources/sk-kma/sk-kma-159-2026.md#verzet-a-i). Ketentuan g 2026 membatasi perlawanan yang **hanya** mempermasalahkan alasan absen; tidak menyatakan semua keberatan relaas tidak relevan. Alasan absen subjektif, keabsahan pemanggilan objektif, pemberitahuan putusan, dan ketepatan pemeriksaan ulang adalah masalah berbeda.
 
 Gunakan model empat tahap:

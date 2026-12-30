@@ -89,6 +89,8 @@ Praktis: pertahankan dokumen asli dan versi, tangkapan layar error dengan waktu,
 
 ## evidence-and-conclusions
 
+Untuk penilaian kecukupan dan pembagian beban substantif, lihat [Beban pembuktian](beban-pembuktian.md#proof-object-and-stages). Bukti yang masuk SIP tidak otomatis membuktikan unsur hukum.
+
 PERMA 22(2) bukti surat dalam bentuk elektronik bersama jawaban; Pasal 24 dan SK III.C.4 memberi tahap unggah bukti sebelum sidang serta pencocokan asli surat. Pasal 25 tetap menjaga hukum acara pembuktian. [Sumber 2022](../../sources/perma/perma-7-2022.md#pasal-23-24), [SK III.C.4](../../sources/sk-kma/sk-kma-363-2022.md#iii-c-4), [HIR 137–138](../../sources/reglemen/hir.md#pasal-137-138).
 Pisahkan (1) diterima sebagai dokumen administrasi, (2) diajukan sebagai alat bukti pada agenda, (3) diperiksa/dicocokkan/saksi didengar dan lawan berkesempatan menanggapi, (4) dinilai bobotnya dalam pertimbangan. Bukti pindai surat bukan identik dengan bukti elektronik yang sejak awal dibuat elektronik. Jika bukti terlalu besar, SK memuat tautan penyimpanan yang tersedia dalam SIP; jangan anggap tautan luar yang dibuat sendiri cukup. Pemeriksaan saksi/ahli audiovisual harus menjaga partisipasi, sumpah dan prasarana sesuai ketentuan. Biaya sarana audiovisual khusus pada pengaju saksi/ahli menurut PERMA 24(5); bedakan dengan biaya akhir bidang perkawinan [Biaya perkara](biaya-perkara.md#allocation).
 

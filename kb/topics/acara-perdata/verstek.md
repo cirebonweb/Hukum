@@ -41,6 +41,8 @@ Lihat [pemilihan sarana](pemilihan-sarana-panggilan.md#consent-and-default).
 
 ## merits-and-proof
 
+Untuk beban per unsur, kecukupan bukti dan aturan khusus perceraian, lihat [Beban pembuktian](beban-pembuktian.md#default-and-family).
+
 Pisahkan standar prosedural (boleh memeriksa tanpa tergugat) dan materiil (boleh mengabulkan).
 - Perdata umum: [SEMA 3/2015 B.1.a](../../sources/sema/sema-3-2015.md#kamar-perdata-1) menuntut bukti permulaan cukup. Uji hubungan hukum, legitimasi, unsur tuntutan dan bukti. Bukan standar dua alat bukti pidana atau jumlah universal. Absensi tidak memberi izin mengabulkan tuntutan tanpa dasar.
 - Peradilan agama nonperceraian: [C.3](../../sources/sema/sema-3-2015.md#kamar-agama-3) menuntut alas hak dan tidak melawan hukum. Klaim utang, misalnya, tetap memerlukan dasar hubungan utang dan jumlah yang dapat dipertanggungjawabkan.

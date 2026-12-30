@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.4.**
+**Tahap aktif: 2 — Poin 2.4.b.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -43,6 +43,10 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
     - [x] **2.2.c.3** [Biaya perkara](kb/topics/acara-perdata/biaya-perkara.md): HIR, UU PA, PP 5/2019, PERMA, SK 363, panjar/PNBP/amar, konflik dan prodeo. Konsolidasi 2.2; koreksi rujukan PERMA 14(3).
 - [x] **2.3** [Persidangan elektronik](kb/topics/acara-perdata/persidangan-elektronik.md): SIP/SIPP, kalender, jalur campuran, jawab-menjawab, verifikasi/penerusan, gangguan teknis, BAS, pembuktian administratif, kesimpulan dan akibat; integrasi 2.1–2.2. UU 48/2009 ditambahkan, PDF pending; batas akses/putusan dan pembuktian substantif ditandai.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.
+  - [x] **2.4.a** [Beban pembuktian](kb/topics/acara-perdata/beban-pembuktian.md): HIR/BW, beban per unsur, kecukupan, persangkaan, Verstek/Verzet, penilaian dan amar; MA 2146 K/Pdt/1986; batas edisi BW 1922; PDF BW pending.
+  - [ ] **2.4.b** Kesaksian: kompetensi dan sumpah, sumber pengetahuan, testimonium de auditu, saksi tunggal, persesuaian, keluarga/orang dekat, persangkaan dan pembanding.
+  - [ ] **2.4.c** Bukti surat dan pengakuan: akta autentik/bawah tangan, kewenangan pejabat, asli/salinan, pembuktian lawan, pengakuan utuh dan batas dalam perkara status.
+  - [ ] **2.4.d** Bukti elektronik: UU ITE dan perubahan, MK, asal/integritas/perolehan, pencocokan, akses, bobot; konsolidasi 2.4.
 - [ ] **2.5** Hukum perkawinan dan perceraian, alasan perceraian, nafkah, mediasi, kesepakatan sebagian dan akibat terhadap anak.
 - [ ] **2.6** Banding dan kasasi: ruang pemeriksaan, alasan hukum, kewenangan, tenggang, prosedur, amar dan perbedaan antara pemeriksaan fakta dan hukum.
 - [ ] **2.7** Putusan pembanding dan praktik litigasi yang relevan, termasuk teknik menyerang pertimbangan hakim dan menyusun argumentasi; bedakan kekuatan otoritas dari nilai persuasif.
