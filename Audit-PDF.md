@@ -33,6 +33,8 @@ Tautan berikut dipatok pada baseline. Klik PDF untuk membaca/mengunduh, Markdown
 
 ### Batch A — Prioritas Verstek/Verzet
 
+**Status: parsial; tetap terbuka.** ZIP diterima 31 Desember 2026, baseline sesuai, tetapi hanya mengulang parafrasa baseline tanpa pemeriksaan PDF atau transkripsi baru. Usulan tidak diintegrasikan: HIR HEAD telah berkembang (129, 132a–138 terpilih, 163, 178–179, 184–186, 196–197); kedua usulan mengurangi provenance/tautan. Pemeriksaan ulang visual pengelola terhadap edisi JDIH MA (HIR PDF hlm. 5, 11; SEMA PDF hlm. 4, 6, 7) mendukung materi prioritas yang ada pada halaman tersebut; kesamaan byte dengan PDF lokal belum dibuktikan, audit seluruh halaman belum selesai. Laporan keliru mengaitkan anomali 138–140 dengan HIR; itu tugas KHI Batch B. Untuk menyelesaikan audit diperlukan PDF lokal asli atau gambar seluruh halaman (HIR 27; SEMA 13), bukan pengulangan Markdown. Pertahankan sumber kanonis dan roadmap.
+
 HIR: periksa identitas edisi, terutama Pasal 118,121–129,133–136,163–176,388–391; jangan menukar redaksi terjemahan dengan naskah Belanda. SEMA 3/2015: periksa B.1.a–b, C.3, C.7 beserta konteks penomoran.
 
 | PDF | Markdown pasangan |
@@ -94,4 +96,4 @@ Pengguna cukup mengirim ZIP/file hasil ke GPT pengelola Hukum melalui chat. Alte
 
 Saat hasil diterima: baca AUDIT.md dan usulan sumber, bandingkan baseline dengan HEAD aktual, pertahankan perubahan setelah baseline, periksa redaksi/locator/anchor dan kecocokan sumber secara terarah; jangan menganggap laporan AI lain sebagai otoritas primer atau menyebut verifikasi sendiri jika hanya menerima laporan. Gabungkan hasil yang layak ke sumber kanonis, sesuaikan sintesis/indeks bila ada dampak material, dan commit. Hapus keluaran staging setelah integrasi, hapus batch yang selesai dari dokumen sementara ini, hapus `Audit-PDF.md` ketika semua kebutuhan audit terpenuhi. Jangan menggandakan dokumen audit sebagai lapisan pengetahuan permanen. Jika menemukan PDF yang berbeda atau kurang, kelola kebutuhan unduh melalui Pending.md.
 
-Audit ini dapat berjalan paralel melalui sesi AI lain; tidak mengubah poin aktif 2.2.b dan bukan penghalang kelanjutan penelitian jika materi yang diperlukan telah memadai.
+Audit ini dapat berjalan paralel melalui sesi AI lain; tidak mengubah poin aktif pada README dan bukan penghalang kelanjutan penelitian jika materi yang diperlukan telah memadai.
