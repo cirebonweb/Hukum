@@ -50,6 +50,8 @@ Alamat elektronik bukan sekadar aplikasi: layanan pesan terverifikasi dapat menj
 
 ## consent-and-default
 
+Untuk klasifikasi putusan tanpa hadir, panggilan ulang dan pembuktian, lihat [Verstek](verstek.md).
+
 Pasal 20 versi 2019 mendasarkan persidangan elektronik pada persetujuan kedua pihak dengan pengecualian TUN; versi 2022 mengaitkan persidangan elektronik dengan pendaftaran elektronik, mediasi dan jalur partisipasi pihak yang tidak setuju. [Historis](../../sources/perma/perma-1-2019.md#pasal-20); [Pasal 20 baru](../../sources/perma/perma-7-2022.md#pasal-20).
 
 - Tergugat hadir, setuju: ikuti proses elektronik. SK III.C.1 j–k meminta persetujuan (kecuali advokat atau TUN) dan mencatatnya dalam BAS. Pasal 20(4) menggunakan kategori Pengguna Terdaftar, yang lebih luas dari advokat; Pasal 20(5) juga mencakup keberatan putusan KPPU. Jangan mengurangi pengecualian PERMA dengan redaksi SK.

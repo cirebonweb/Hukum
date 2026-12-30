@@ -18,5 +18,6 @@ Unduh PDF asli dan unggah ke path tujuan (atau kirim melalui chat). Jika tautan 
 | Kompilasi Hukum Islam edisi Kemenag 2018 (termasuk KMA 154/1991) | — | `kb/sources/khi/khi-buku-i.pdf` |
 | UU Nomor 12 Tahun 2011 — Pembentukan Peraturan Perundang-undangan | [PDF](https://www.peraturan.go.id/files/uu12-2011bt.pdf) | `kb/sources/uu/uu-12-2011.pdf` |
 | UU Nomor 14 Tahun 1985 — Mahkamah Agung | [PDF](https://peraturan.bpk.go.id/Home/Download/35770/UU%20Nomor%2014%20Tahun%201985.pdf) | `kb/sources/uu/uu-14-1985.pdf` |
+| SEMA Nomor 3 Tahun 2015 — Pemberlakuan Rumusan Hasil Rapat Pleno Kamar MA Tahun 2015 | [PDF, 13 hlm.](https://jdih.mahkamahagung.go.id/index.php/legal-product/sema-nomor-3-tahun-2015/download/dokumen) | `kb/sources/sema/sema-3-2015.pdf` |
 
 AI: verifikasi PDF yang diterima, hubungkan dengan sumber Markdown dan mutakhirkan referensi/status terkait. Hapus entri yang selesai; hapus file ini jika tidak ada entri tersisa. Antrean ini bukan penghambat riset substantif.

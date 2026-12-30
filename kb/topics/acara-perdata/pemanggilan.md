@@ -59,6 +59,8 @@ Panggilan umum adalah cabang khusus saat kediaman tidak jelas/tidak diketahui/ti
 
 Syarat sah (kewenangan, sarana, alamat, kategori penerima dan dokumentasi) dan patut (waktu yang cukup sesuai norma) saling terkait namun tidak saling menggantikan. [UU PA 55](../../sources/uu/uu-7-1989.md#pasal-54-55), [HIR 125](../../sources/reglemen/hir.md#pasal-123-125), [PERMA 20(6),(8)](../../sources/perma/perma-7-2022.md#pasal-20). Jangan membuktikan premis panggilan sah dengan fakta bahwa putusan verstek telah dijatuhkan. Untuk pemberitahuan putusan, tentukan objek, status hadir dan jalur wajib sebelum menghitung upaya hukum. Cacat awal tidak menjadi sah retroaktif hanya karena pihak mengetahui jadwal atau kemudian hadir; tetapi akibat terhadap hasil pemeriksaan kontradiktor kemudian harus dinilai mandiri, termasuk kesempatan membela diri, bukti, keberatan dan alasan putusan. Tidak otomatis batal maupun pulih.
 
+[Verstek](verstek.md) mengembangkan syarat putusan tanpa hadir, pembuktian dan pemberitahuan dari dasar pemanggilan ini.
+
 Pola analisis siap pakai:
 1. Tetapkan jenis perkara, periode, kompetensi, objek surat, dasar pemilihan sarana, tanggal dan alamat faktual.
 2. Rekonstruksi rantai perintah → relaas/dokumen → pengiriman resmi → penerima → bukti → agenda; cocokkan peristiwa dengan cabang norma, bukan sekadar label.
