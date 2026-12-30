@@ -17,7 +17,7 @@
 
 ## Legal reasoning & synthesis
 
-- Berangkat dari isu, bukan kesimpulan yang ingin dibenarkan. Bedakan rezim hukum, yurisdiksi, kompetensi, tahap proses, fakta, bukti, inferensi dan kesimpulan.
+- Berangkat dari isu, bukan kesimpulan yang ingin dibenarkan. Bedakan rezim hukum, yurisdiksi, kompetensi, tahap, fakta, bukti, inferensi dan kesimpulan. Prioritas acara perdata: HIR (Jawa/Madura); RBg ditunda kecuali yurisdiksi luar Jawa/Madura material. Jangan substitusi nomor pasal HIR/RBg.
 - Bangun sintesis mendalam lintas sumber. Kembangkan secara bebas hubungan antarnorma, interpretasi, pola penerapan, kontraargumentasi dan pengetahuan praktis yang berlandaskan sumber. Ringkas penyajian, bukan kedalaman.
 - Cakup sejauh material: kaidah, unsur, syarat, pengecualian, masa berlaku, kewenangan, prosedur, tenggang, pembuktian, akibat hukum, upaya hukum dan variasi penerapan. Bedakan konsekuensi perdata dan pidana; cacat prosedur tidak otomatis membatalkan proses.
 - Untuk putusan, identifikasi isu, konteks, pertimbangan penentu, amar, status upaya hukum jika material, persamaan dan pembeda. Pisahkan dalil pihak dari pendapat hakim; jangan menggeneralisasi satu putusan.

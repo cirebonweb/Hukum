@@ -2,7 +2,8 @@
 
 identity: Reglemen Indonesia yang Diperbarui; S. 1941-44, riwayat S. 1926-559. Hukum acara perdata Jawa/Madura; istilah historis tidak otomatis merepresentasikan struktur lembaga kini.
 origin: [JDIH MA, edisi bahasa Indonesia 27 halaman](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf); [sejarah resmi MA](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/mengenal-hir-dan-rbg-hukum-acara-perdata-peninggalan-092).
-coverage: ekstrak tematik/parafrasa Pasal 118,121–128,388–391 dari visual PDF hlm. 3–5,27 diperiksa 31 Desember 2026; bukan naskah Belanda atau transkripsi lengkap. PDF lokal pending.
+coverage: ekstrak tematik/parafrasa Pasal 118,121–128,388–391 dari visual PDF hlm. 3–5,27 diperiksa 31 Desember 2026; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
+pdf: [salinan lokal](hir.pdf) — unggahan pengguna; ukuran, identitas blob Git, header PDF dan penanda akhir berkas telah diperiksa. Pemeriksaan isi halaman unggahan belum dilakukan; cakupan Markdown tetap sebagaimana tercantum.
 related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
 
 ## pasal-118

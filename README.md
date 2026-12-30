@@ -1,6 +1,6 @@
 # Hukum — AI Only
 
-Basis pengetahuan hukum Indonesia mandiri, dibangun, digunakan dan dipelihara AI. Repo Hukum mengolah informasi menjadi pengetahuan; repo perkara mengolah pengetahuan menjadi argumentasi dan drafting. Cakupan awal 4135, berkembang ke perdata, pidana, peradilan agama, hukum acara dan lintas bidang.
+Basis pengetahuan hukum Indonesia mandiri, dibangun, digunakan dan dipelihara AI. Repo Hukum mengolah informasi menjadi pengetahuan; repo perkara mengolah pengetahuan menjadi argumentasi dan drafting. Cakupan awal 4135, berkembang ke perdata, pidana, peradilan agama, hukum acara dan lintas bidang. Prioritas acara perdata tahap 2: HIR (Jawa/Madura); pendalaman RBg ditunda sampai yurisdiksi luar Jawa/Madura material.
 
 Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset eksternal rutin untuk materi tercakup. AI pembangun melakukan riset mendalam saat membangun, memperluas atau memperbarui pengetahuan; simpan hasilnya agar dapat digunakan kembali. Keterbacaan manusia bukan kriteria; pengguna cukup berdiskusi dengan GPT.
 
@@ -31,11 +31,11 @@ Kerjakan satu poin terkecil yang diizinkan per permintaan (pecah menjadi subpoin
 Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog pengetahuan aktual. Setiap poin tematik dikerjakan parsial. Dalam satu tema, dahulukan hasil penelitian yang telah tersedia; tambahkan riset hanya untuk kekurangan material. Simpan sumber resmi dan sintesis secara terhubung. Jangan sekadar mengganti nama Bank Hukum atau membuat ringkasan dangkal.
 
 - [x] **2.1** Pemanggilan/pemberitahuan, relaas surat tercatat dan penerima pengganti; tema uji pertama kemandirian basis pengetahuan.
-  - [x] **2.1.a** SEMA 1/2023: [transkripsi lokal](kb/sources/sema/sema-1-2023.md) dan [sintesis surat tercatat](kb/topics/acara-perdata/surat-tercatat.md). PDF asli belum tersimpan karena kendala unduh; teks lengkap tersedia. Lengkapi PDF apabila akses byte asli tersedia, tanpa riset ulang substansi.
-  - [x] **2.1.b** PERMA 1/2019 jo. 7/2022 dan SK KMA 363/2022: [sintesis pemilihan sarana](kb/topics/acara-perdata/pemilihan-sarana-panggilan.md) dan sumber lokal tematik [2019](kb/sources/perma/perma-1-2019.md), [2022](kb/sources/perma/perma-7-2022.md), [SK 363](kb/sources/sk-kma/sk-kma-363-2022.md). Ekstrak terpilih, bukan transkripsi penuh; PDF belum tersimpan karena kendala unduh.
-  - [x] **2.1.c** [Integrasi hukum acara pemanggilan](kb/topics/acara-perdata/pemanggilan.md): forum, kediaman, panggilan umum, hierarki dan akibat prosedural. Ekstrak tematik sumber lokal; RBg dan KHI terbatas (sumber primer/visual), pelengkapan PDF melalui Pending.md. Poin 2.1 selesai untuk cakupan sintesis prioritas; bukan transkripsi lengkap seluruh instrumen.
+  - [x] **2.1.a** SEMA 1/2023: [transkripsi lokal](kb/sources/sema/sema-1-2023.md) dan [sintesis surat tercatat](kb/topics/acara-perdata/surat-tercatat.md). Teks lengkap dan PDF lokal tersedia.
+  - [x] **2.1.b** PERMA 1/2019 jo. 7/2022 dan SK KMA 363/2022: [sintesis pemilihan sarana](kb/topics/acara-perdata/pemilihan-sarana-panggilan.md) dan sumber lokal tematik [2019](kb/sources/perma/perma-1-2019.md), [2022](kb/sources/perma/perma-7-2022.md), [SK 363](kb/sources/sk-kma/sk-kma-363-2022.md). Ekstrak terpilih, bukan transkripsi penuh; ketiga PDF lokal tersedia.
+  - [x] **2.1.c** [Integrasi hukum acara pemanggilan](kb/topics/acara-perdata/pemanggilan.md): forum, kediaman, panggilan umum, hierarki dan akibat prosedural. Ekstrak tematik sumber lokal; PDF tersedia kecuali RBg (pendalaman ditunda). Kontrol visual KHI masih diperlukan. Poin 2.1 selesai untuk cakupan sintesis prioritas; bukan transkripsi lengkap seluruh instrumen.
 - [ ] **2.2** Verstek, Verzet, pemeriksaan kembali, eksepsi dan akibat hukum acara.
-  - [x] **2.2.a** [Verstek](kb/topics/acara-perdata/verstek.md): syarat, konfigurasi pihak, panggilan ulang, pembuktian, amar dan pemberitahuan. HIR/PP dilengkapi, SEMA 3/2015 ditambahkan; RBg terbatas.
+  - [x] **2.2.a** [Verstek](kb/topics/acara-perdata/verstek.md): syarat, konfigurasi pihak, panggilan ulang, pembuktian, amar dan pemberitahuan. HIR/PP dilengkapi, SEMA 3/2015 dan PDF lokal tersedia; pendalaman RBg ditunda.
   - [ ] **2.2.b** Verzet: pemicu dan tenggang, pelaksanaan, pemeriksaan kembali, posisi pihak dan amar; Buku II PA historis/2026 dan akibat cacat awal.
   - [ ] **2.2.c** Eksepsi, pencabutan gugatan, biaya perkara dan konsolidasi akibat hukum acara; pecah bila perlu.
 - [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.

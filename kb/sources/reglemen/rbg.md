@@ -2,7 +2,7 @@
 
 identity: Staatsblad 1927 No. 227, Reglemen Daerah Seberang; hukum acara perdata luar Jawa/Madura.
 origin: [JDIH MA — sejarah HIR dan RBg](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/mengenal-hir-dan-rbg-hukum-acara-perdata-peninggalan-092); [PN Pulang Pisau — sosialisasi panggilan surat tercatat](https://pn-pulangpisau.go.id/index.php/page/berita/SDVa8efch3Q92xiSgP5X7IGEAHqdUyOksLpNvCtl4oYjTnm6rK0bMwzFRZJ1uBW).
-coverage: peta rujukan berdasarkan publikasi institusi pengadilan, bukan teks primer RBg. Naskah primer belum diperoleh pada 31 Desember 2026; Pending.md mencatat kebutuhan. Jangan mengutip bunyi pasal secara verbatim dari file ini.
+coverage: peta rujukan berdasarkan publikasi institusi pengadilan, bukan teks primer RBg. Naskah primer belum diperoleh pada 31 Desember 2026; Pengembangan primer RBg ditunda untuk cakupan prioritas Jawa/Madura; bukan kebutuhan PDF aktif. Lengkapi jika yurisdiksi luar Jawa/Madura material. Jangan mengutip bunyi pasal secara verbatim dari file ini.
 
 ## mapping
 Publikasi PN Pulang Pisau secara eksplisit menghubungkan Pasal 716 RBg dengan HIR 388 (pejabat pelaksana); 718(1) dengan 390(1) (pribadi di kediaman, jika tidak bertemu melalui kepala desa); 718(2) dengan 390(2) (ahli waris, bila tidak diketahui melalui kepala desa); 718(3) dengan 390(3) (alamat tidak diketahui, bupati/pengumuman); 146 dengan 122 (kepatutan tenggang). Publikasi itu menjelaskan perbedaan jalur surat tercatat, kategori penerima dan tenggang 6 hari kirim/3 hari kerja penerimaan dalam SEMA 1/2023. Ini penjelasan praktik institusional, bukan autentikasi teks RBg, pengujian norma atau putusan mengikat.
