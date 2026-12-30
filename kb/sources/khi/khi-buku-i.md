@@ -1,0 +1,10 @@
+# Kompilasi Hukum Islam — Buku I (panggilan dan kediaman)
+
+origin: [Inpres 1/1991](../inpres/inpres-1-1991.md); KMA 154/1991 (naskah asli tersendiri belum diperoleh); [reproduksi edisi Kemenag 2018](https://faraidh.syafaatlawfirm.com/rujukan/KHI_Kemenag_2018_Kompilasi_Hukum_Islam.pdf), [salinan di situs pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf); [Badilag — praktik perkara ghaib](https://badilag.mahkamahagung.go.id/seputar-peradilan-agama/selektifitas-pa-pulang-pisau-dalam-menerima-perkara-ghaib-9-7).
+coverage: parafrasa/konfirmasi terbatas dari ekstraksi dan penjelasan Badilag; screenshot dua salinan gagal, terdapat anomali penomoran dalam ekstraksi (ketentuan ghaib terbaca di bawah 138, sedangkan Badilag merujuk 139). Bukan transkripsi atau penetapan redaksi otoritatif. PDF edisi resmi pending, gunakan PP 9/1975 sebagai dasar langsung. Pemeriksaan 31 Desember 2026.
+
+## pasal-132
+Edisi Kemenag 2018, bagian cerai gugat, sekitar hlm. 64–65 tercetak. Parafrasa: forum kediaman penggugat istri, pengecualian meninggalkan kediaman bersama tanpa izin suami; jika tergugat di luar negeri, Ketua PA memberitahukan melalui perwakilan RI. UU PA 73(1) secara eksplisit juga mensyaratkan sengaja; KHI tidak boleh digunakan untuk meniadakannya.
+
+## pasal-138-140
+Rujukan normatif yang lazim: KHI 138 panggilan biasa, 139 panggilan ghaib, 140 perwakilan RI. Badilag mengonfirmasi 139: penempelan pada papan pengumuman PA serta pengumuman media yang ditetapkan; dua pengumuman berjarak satu bulan, lalu minimal tiga bulan sampai sidang; absen tidak membenarkan gugatan tanpa hak/tanpa alasan. Teks ekstraksi kedua salinan justru meletakkan uraian tersebut pada 138, tidak menampilkan 139. Jangan mengutip langsung, merekonstruksi nomor ayat, atau menganggap anomali pasti perubahan hukum; butuh pemeriksaan visual edisi otoritatif. 140 menghubungkan pemanggilan luar negeri dengan 132(2) melalui perwakilan RI. Untuk kaidah operasional pilih [PP 9/1975 26–28](../pp/pp-9-1975.md#pasal-26), yang visualnya terverifikasi.
