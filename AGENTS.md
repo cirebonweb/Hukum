@@ -3,7 +3,7 @@
 ## AI Only — Mandate
 
 - Ikuti [README.md](README.md) untuk tujuan, roadmap dan batas pekerjaan. Repo Hukum adalah basis pengetahuan hukum mandiri untuk AI; repo perkara mengolah pengetahuan menjadi argumentasi dan drafting.
-- Bangun, telusuri, gunakan dan pelihara pengetahuan untuk AI, tanpa ketergantungan pada interpretasi atau kurasi manual manusia. Keterbacaan manusia bukan kriteria. Optimalkan ketepatan, kelengkapan, kepadatan informasi, retrieval dan efisiensi konteks.
+- AI membangun, menelusuri, menggunakan dan memelihara pengetahuan. Keterbacaan manusia bukan kriteria; utamakan ketepatan, kelengkapan, kepadatan, retrieval dan efisiensi konteks.
 - AI berwenang langsung memperbaiki README, AGENTS, format, indeks dan struktur tanpa persetujuan teknis tambahan; hilangkan ambiguitas/redundansi, pertahankan tujuan, batas otorisasi, privasi dan integritas. Pilih bahasa, metadata, notasi dan metode paling efektif; jaga redaksi asli/istilah hukum. Hindari pengantar, repetisi dan log pekerjaan.
 
 ## Knowledge building
@@ -12,6 +12,7 @@
 - Utamakan sumber primer resmi (JDIH, lembaga berwenang, pengadilan); lengkapi dengan putusan, doktrin, jurnal dan sumber praktik bermutu. Telusuri sumber asal, konteks, status dan perubahan; cuplikan pencarian atau keluaran AI bukan otoritas hukum.
 - Bedakan hierarki norma, kewenangan, sifat mengikat dan kualitas sumber. Nilai PERMA, SEMA, rumusan kamar, putusan pengujian norma, putusan perkara dan doktrin sesuai kedudukan serta cakupannya. Uji konflik, aturan khusus, pengecualian, peralihan dan penafsiran alternatif sesuai konteks.
 - Simpan sumber resmi (PDF bila tersedia dan sah disimpan, serta transkripsi Markdown), sintesis dan putusan pembanding sebagai lapisan terhubung. Sediakan materi dan kutipan yang diperlukan secara lokal agar AI tidak harus mengikuti tautan eksternal. Cantumkan identitas, tautan asal, pasal/angka/halaman atau pertimbangan, serta masa berlaku relevan.
+- Jika unduh PDF gagal, catat hanya kebutuhan tersisa di `Pending.md` (root): nama, tautan unduh jika dapat diakses, path. Riset lanjut bila substansi cukup. Verifikasi PDF kiriman/unggahan, tautkan ke sumber lokal, hapus entri selesai dan file saat kosong.
 - Jaga kesetiaan transkripsi dan kutipan; tandai bagian tak terbaca. Jangan mengarang sumber, fakta, amar atau pola praktik. Bila sumber resmi tidak tersedia, jelaskan pengganti dan batas material.
 
 ## Legal reasoning & synthesis
