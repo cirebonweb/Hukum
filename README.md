@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.3.**
+**Tahap aktif: 2 — Poin 2.4.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -41,7 +41,7 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
     - [x] **2.2.c.1** [Eksepsi](kb/topics/acara-perdata/eksepsi.md): kompetensi, keberatan nonkompetensi, relaas, Verstek/Verzet, putusan sela/akhir, amar dan pedoman historis/2026.
     - [x] **2.2.c.2** [Pencabutan gugatan](kb/topics/acara-perdata/pencabutan-gugatan.md): Rv 271–272, Buku II PA 2013/2026, jawaban, persetujuan, Verzet, rekonvensi, akibat dan bentuk penetapan. Batas pencabutan dalam Verzet ditandai; satu pembanding langsung, PDF Rv pending.
     - [x] **2.2.c.3** [Biaya perkara](kb/topics/acara-perdata/biaya-perkara.md): HIR, UU PA, PP 5/2019, PERMA, SK 363, panjar/PNBP/amar, konflik dan prodeo. Konsolidasi 2.2; koreksi rujukan PERMA 14(3).
-- [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.
+- [x] **2.3** [Persidangan elektronik](kb/topics/acara-perdata/persidangan-elektronik.md): SIP/SIPP, kalender, jalur campuran, jawab-menjawab, verifikasi/penerusan, gangguan teknis, BAS, pembuktian administratif, kesimpulan dan akibat; integrasi 2.1–2.2. UU 48/2009 ditambahkan, PDF pending; batas akses/putusan dan pembuktian substantif ditandai.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.
 - [ ] **2.5** Hukum perkawinan dan perceraian, alasan perceraian, nafkah, mediasi, kesepakatan sebagian dan akibat terhadap anak.
 - [ ] **2.6** Banding dan kasasi: ruang pemeriksaan, alasan hukum, kewenangan, tenggang, prosedur, amar dan perbedaan antara pemeriksaan fakta dan hukum.
