@@ -21,17 +21,17 @@ Cakupan jangka panjang: hukum perdata, pidana, hukum acara, peradilan agama dan 
 
 ## Cara mengerjakan roadmap
 
-**Tahap aktif: 1 — Poin 1.1.**
+**Tahap aktif: 1 — Poin 1.2.**
 
 Setiap permintaan lanjutan seperti “lanjutkan” berarti kerjakan **satu poin terkecil yang belum selesai pada tahap aktif**, bukan seluruh tahap atau seluruh roadmap. Jika satu poin terlalu besar, pecah menjadi subpoin yang dapat diselesaikan secara mandiri (misalnya 2.1.a, 2.1.b); kerjakan satu subpoin per permintaan. Jangan mulai poin berikutnya tanpa instruksi lanjutan Pengguna.
 
-Baca README dan AGENTS.md (setelah tersedia), periksa hasil yang sudah ada, kerjakan sampai menghasilkan dokumen yang dapat digunakan, lalu periksa integritas hasil. Commit perubahan untuk poin tersebut beserta penanda penyelesaian dan tahap/poin aktif berikutnya. Jangan menandai selesai jika hasil belum tersimpan. Tidak perlu laporan proses terpisah. Tampilkan ringkas hasil, kendala material dan satu pekerjaan berikutnya. Perubahan arsitektur teknis boleh diusulkan berdasarkan kebutuhan nyata.
+Baca README dan [AGENTS.md](AGENTS.md), periksa hasil yang sudah ada, kerjakan sampai menghasilkan dokumen yang dapat digunakan, lalu periksa integritas hasil. Commit perubahan untuk poin tersebut beserta penanda penyelesaian dan tahap/poin aktif berikutnya. Jangan menandai selesai jika hasil belum tersimpan. Tidak perlu laporan proses terpisah. Tampilkan ringkas hasil, kendala material dan satu pekerjaan berikutnya. Perubahan arsitektur teknis boleh diusulkan berdasarkan kebutuhan nyata.
 
 ## Roadmap
 
 ### Tahap 1 — Fondasi dan pemetaan pengetahuan
 
-- [ ] **1.1** Susun AGENTS.md: mandat GPT Hukum, prinsip riset, hierarki dan kualitas sumber, penyusunan sintesis, penggunaan kembali pengetahuan, pembaruan hukum, privasi dan integritas dokumentasi.
+- [x] **1.1** Susun [AGENTS.md](AGENTS.md): mandat GPT Hukum, prinsip riset, hierarki dan kualitas sumber, penyusunan sintesis, penggunaan kembali pengetahuan, pembaruan hukum, privasi dan integritas dokumentasi.
 - [ ] **1.2** Rancang struktur repository dan navigasi yang mudah ditelusuri AI, dapat berkembang dari perdata ke pidana/lintas bidang, tanpa membuat banyak folder atau dokumen kosong.
 - [ ] **1.3** Tetapkan format artikel tematik, transkripsi sumber resmi dan putusan pembanding. Gunakan contoh minimal untuk menguji format, bukan mulai meneliti seluruh bidang hukum.
 - [ ] **1.4** Petakan pengetahuan umum yang dapat dimigrasikan dari repository [4135](https://github.com/cirebonweb/4135): Bank-Hukum.md, Hukum/Validasi.md, Hukum/Sumber/README.md dan hasil penelitian pembanding. Akses repo tersebut hanya dengan izin Pengguna; jangan menyalin data perkara. Hasilnya berupa daftar topik dan prioritas, bukan salinan dokumen penelitian lama. Jangan mengubah repo 4135.
@@ -69,4 +69,4 @@ Keberhasilan bukan jumlah file, PDF atau artikel. Ukur dari kemudahan menemukan 
 
 ## Mulai
 
-GPT pengelola repository Hukum: kerjakan poin aktif **1.1** saja. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
+GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **1.2** saja. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
