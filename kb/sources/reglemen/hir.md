@@ -2,8 +2,8 @@
 
 identity: Reglemen Indonesia yang Diperbarui; S. 1941-44, riwayat S. 1926-559. Hukum acara perdata Jawa/Madura; istilah historis tidak otomatis merepresentasikan struktur lembaga kini.
 origin: [JDIH MA, edisi bahasa Indonesia 27 halaman](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf); [sejarah resmi MA](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/mengenal-hir-dan-rbg-hukum-acara-perdata-peninggalan-092).
-coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),163,178–179,184–186,196–197,388–391 dari visual PDF hlm. 3–7,11,13–14,16–17,27 diperiksa 31 Desember 2026; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
-pdf: [salinan lokal](hir.pdf) — unggahan pengguna; ukuran, identitas blob Git, header PDF dan penanda akhir berkas telah diperiksa. Pemeriksaan isi halaman unggahan belum dilakukan; cakupan Markdown tetap sebagaimana tercantum.
+coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),163–176,178–183,184–186,196–197,388–391 dari visual PDF hlm. 3–7,11,13–14,16–17,27 diperiksa 31 Desember 2026; ditambah ekstrak teks prioritas dan parafrasa biaya/pembuktian dari PDF lokal; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
+pdf: [salinan lokal](hir.pdf) — hash blob Git 51c5aa1d1bc52555a187cc036d4aa60dff37af36 cocok dengan unggahan pengguna; 27 halaman ditelaah melalui lapisan teks.
 related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
 
 ## pasal-118
@@ -13,13 +13,13 @@ Hlm. 3. Parafrasa: (1) forum umum gugatan di PN tempat diam tergugat, jika tidak
 Hlm. 3–4. Parafrasa 121(1)–(3): setelah registrasi, ketua menetapkan hari/jam, memerintahkan panggilan para pihak; panggilan tergugat disertai salinan gugatan dan informasi dapat menjawab tertulis; perintah dicatat pada register dan gugatan. Pasal 122: pertimbangkan jarak tempat diam/tinggal; minimum tiga hari kerja antara panggilan dan persidangan, kecuali perkara benar-benar perlu segera diperiksa dan disebut dalam surat perintah. Petikan inti: “tidak boleh kurang dari tiga hari kerja”. Bukan dasar untuk mengabaikan tenggang khusus perkara atau jalur modern.
 
 ## pasal-123-125
-Hlm. 4. Parafrasa: 123(1) pihak dapat diwakili berdasarkan kuasa khusus; (3) pengadilan dapat memerintahkan hadir pribadi. 124: ketidakhadiran penggugat/wakil setelah panggilan sah dapat berakibat gugur dengan biaya dan kemungkinan mengajukan kembali. 125(1): ketidakhadiran tergugat/wakil setelah panggilan sah memungkinkan verstek, kecuali gugatan nyata melawan hak atau tanpa alasan; (2) jika ada eksepsi kompetensi dalam jawaban, putus eksepsi dahulu setelah mendengar penggugat; (3) putusan yang menerima tuntutan diberitahukan atas perintah ketua kepada terhukum beserta hak perlawanan menurut 129; (4) panitera mencatat petugas pemberitahuan. Rincian verzet pada 2.2.
+Hlm. 4. Parafrasa: 123(1) pihak dapat diwakili berdasarkan kuasa khusus; (3) pengadilan dapat memerintahkan hadir pribadi. 124: ketidakhadiran penggugat/wakil setelah panggilan sah dapat berakibat gugur dengan biaya dan hak mengajukan kembali setelah membayar biaya tersebut. 125(1): ketidakhadiran tergugat/wakil setelah panggilan sah memungkinkan verstek, kecuali gugatan nyata melawan hak atau tanpa alasan; (2) jika ada eksepsi kompetensi dalam jawaban, putus eksepsi dahulu setelah mendengar penggugat; (3) putusan yang menerima tuntutan diberitahukan atas perintah ketua kepada terhukum beserta hak perlawanan menurut 129; (4) panitera mencatat petugas pemberitahuan. Rincian verzet pada 2.2.
 
 ## pasal-126
 Hlm. PDF 4–5 (indeks 3–4), visual diperiksa 31 Desember 2026. Parafrasa: dalam keadaan Pasal 124 atau 125, sebelum memutus, pengadilan boleh memerintahkan panggilan ulang pihak absen ke sidang lain. Pemberitahuan jadwal dalam sidang kepada pihak hadir berfungsi sebagai panggilan baginya. Diskresi ini bukan kewajiban dua panggilan pada setiap perkara.
 
 ## pasal-127
-Hlm. PDF 5. Parafrasa: jika satu atau beberapa tergugat tidak hadir atau diwakili, pemeriksaan ditunda ke hari lain dalam waktu tidak lama; pihak hadir diberitahu dalam sidang, pihak absen dipanggil ulang atas perintah ketua. Pada sidang berikutnya perkara diperiksa dan diputus bersama dengan satu putusan bagi semua pihak, tanpa perlawanan terhadap putusan tanpa hadir. Baca dalam konfigurasi sebagian tergugat hadir; jangan menerapkannya secara mekanis pada tergugat tunggal.
+Hlm. PDF 5. Parafrasa: jika satu atau beberapa tergugat tidak hadir dan tidak diwakili, pemeriksaan ditunda ke hari lain dalam waktu tidak lama; pihak hadir diberitahu dalam sidang, pihak absen dipanggil ulang atas perintah ketua. Pada sidang berikutnya perkara diperiksa dan diputus bersama dengan satu putusan bagi semua pihak, tanpa perlawanan terhadap putusan tanpa hadir. Baca dalam konfigurasi sebagian tergugat hadir; jangan menerapkannya secara mekanis pada tergugat tunggal.
 
 ## pasal-128
 Hlm. PDF 5. Parafrasa: pelaksanaan putusan tanpa hadir pada umumnya menunggu empat belas hari setelah pemberitahuan Pasal 125. Jika sangat perlu, atas permintaan lisan/tertulis penggugat, ketua dapat memerintahkan pelaksanaan lebih awal dalam atau setelah putusan. Tenggang pelaksanaan tidak sama dengan tenggang perlawanan Pasal 129.
@@ -29,7 +29,7 @@ Hlm. PDF 5 (indeks 4); visual edisi JDIH MA diperiksa 31 Desember 2026. Parafras
 - (1) tergugat yang dihukum tanpa hadir dan tidak menerima putusan dapat melawan.
 - (2) pemberitahuan kepada pihak yang kalah sendiri: empat belas hari sesudah pemberitahuan; bila bukan pribadi: sampai hari kedelapan sesudah teguran Pasal 196, atau bila absen setelah dipanggil patut, sampai hari kedelapan sesudah surat perintah Pasal 197 dijalankan.
 - (3) perlawanan diajukan dan diperiksa melalui acara perdata biasa.
-- (4) pengajuan perlawanan kepada PN menangguhkan pelaksanaan putusan sementara, kecuali ada perintah pelaksanaan meski dilawan.
+- (4) pengajuan perlawanan kepada PN untuk sementara menangguhkan pelaksanaan putusan, kecuali ada perintah pelaksanaan meski dilawan.
 - (5) perlawanan kedua terhadap verstek kedua tidak diterima.
 Petikan ayat (3): “Tuntutan perlawanan itu diajukan dan diperiksa dengan cara biasa bagi perkara perdata.”
 
@@ -69,3 +69,39 @@ Petikan inti ayat (1): “kepada orang yang bersangkutan sendiri di tempat diam 
 
 ## pasal-391
 Hlm. 27. Parafrasa: hari awal tidak ikut dihitung untuk jangka waktu yang ditentukan reglemen. Uji aturan khusus untuk setiap jenis tenggang; tidak otomatis berlaku pada seluruh tenggang elektronik.
+
+## teks-prioritas
+Transkripsi terpilih dari edisi lokal (halaman PDF 1-based); bukan naskah Belanda. Parafrasa dan analisis di atas tetap terpisah.
+
+### pasal-124-teks
+PDF 4.
+Jika penggugat tidak datang menghadap pengadilan negeri pada halri yang ditentukan itu, meskipun ia dipanggil dengan sah, pula tidak menyurub orang lain menghadap sebagai wakilnya, maka tuntutannya dianggap gugur dan ia dihukum membayar biaya perkara; tetapi ia berhak mengajukan gugatannya sekali lagi, sesudah membayar biaya tersebut. (RV. 77; IR. 85, 102, 122 dst,, 126.)
+
+### pasal-129-teks
+PDF 5.
+(1) Tergugat yang dihukum dengan keputusan tanpa kehadiran dan tidak menerima keputusan itu, boleh mengajukan perlawanan.
+
+(2) Jika keputusan hakim itu diberitahukan kepada orang yang kalah itu sendiri, maka perlawanan itu hanya boleh diterima dalam empat belas hari sesudah pemberitahuan itu. Jika keputusan hakim itu diberitahukan bukan kepada orang yang kalah itu sendiri, maka perlawanan itu boleh diterima sampai pada hari kedelapan sesudah teguran tersebut pada pasal 196, atau dalam hal ia tidak menghadap sesudah dipanggil dengan patut, sampai pada hari kedelapan sesudah dijalankan surat perintah ketua tersebut pada pasal 197. (RV. 83.)
+
+(3) Tuntutan perlawanan itu diajukan dan diperiksa dengan cara biasa bagi perkara perdata.
+
+(4) Jika tuntutan perlawanan itu telah diajukan kepada pengadilan negeri, maka keputusan hakim itu tak boleh dilaksanakan untuk sementara waktu, kecuali jika diperintahkan menjalankannya walaupun ada perlawanan. .
+
+(5) Jika kepada tergugat dijatuhkan keputusan tanpa kehadiran untuk kedua kalinya, maka kalau ia memajukan pula perlawanan terhadap keputusan tanpa kehadiran, perlawanannya itu tidak akan diterima.
+
+### pasal-136-teks
+PDF 7.
+Eksepsi (tangkisan) yang dikemukakan oleh si tergugat, kecuali tentang hal hakim tidak berwenang, tidak boleh dikemukakan dan ditimbang sendirisendiri, melainkan harus dibicarakan dan diputuskan bersama-sama dengan pokok perkara. (Rv. 135 dst.; IR. 133 dst.)
+
+### pasal-163-teks
+PDF 11.
+Barangsiapa mengaku mempunyai suatu hak, atau menyebutkan suatu kejadian untuk meneguhkan hak itu atau untuk membantah hak orang lain, harus membuktikan adanya hak itu atau adanya kejadian itu. (KUHPerd. 1865.)
+
+## pasal-164-176
+PDF 11–13. Parafrasa: 164 menyebut bukti tertulis, saksi, persangkaan, pengakuan dan sumpah. 165: akta otentik memberi bukti cukup bagi pihak, ahli waris dan penerima hak; pemberitahuan dalam akta terbatas pada yang langsung menyangkut pokok akta. 166 dicabut dalam edisi ini. 167 nilai pembukuan menurut penilaian hakim dalam keadaan khusus; 168 rujukan historis hukum saksi. 169 satu saksi tanpa bukti lain tidak cukup; 170 kesaksian terpisah yang sesuai dan saling berhubungan dinilai hakim. 171 saksi harus menjelaskan sumber pengetahuan; pendapat/dugaan sendiri bukan kesaksian. 172 nilai saksi dinilai dari konsistensi, sumber lain, alasan, keadaan dan kredibilitas. 173 persangkaan hakim harus penting, saksama, tertentu dan bersesuaian. 174 pengakuan di depan hakim mengikat pihak yang mengaku, langsung atau melalui kuasa khusus; 175 pengakuan lisan di luar pengadilan dinilai hakim; 176 pengakuan diterima utuh, kecuali tambahan pembebasan oleh debitur terbukti tidak benar. Uji aturan khusus dan perkembangan hukum pembuktian.
+
+## pasal-121-4-160-181-183
+PDF 4,11,13–14. Parafrasa: 121(4) panjar ditaksir sementara dan diperhitungkan kemudian; 160 mengatur pendanaan tindakan selama pemeriksaan dan akibat bila kedua pihak tidak bersedia mendahului biaya, kecuali tindakan diwajibkan UU. 181(1) biaya dibebankan kepada pihak kalah dengan kemungkinan pembagian pada hubungan keluarga tertentu atau kalah sebagian; (2) biaya putusan sela dapat ditangguhkan sampai putusan akhir; (3) biaya verstek tetap dibayar pihak kalah meski kemudian menang dalam perlawanan/banding, kecuali terbukti panggilan tidak sah; (4) biaya panggilan ulang Pasal 127 dibebankan pada tergugat absen meski menang, kecuali panggilan pertama tidak sah. 182 merinci batas komponen biaya; 183 jumlah biaya harus disebut dalam putusan. Uji aturan khusus PA; bukan konsolidasi hukum biaya modern.
+
+## batas-edisi
+Seluruh 27 halaman tersedia; telaah lapisan teks: PDF 1–3 ketentuan kepolisian historis dan awal acara perdata; 3–14 pemeriksaan, bukti, putusan; 14–16 sisipan UU 20/1947 (bukan pasal HIR); 16–22 eksekusi termasuk ketentuan penyanderaan historis; 22–25 perkara istimewa; 25–27 berbagai peraturan. Edisi secara eksplisit tidak memuat bagian pidana secara lengkap. Lapisan teks mengandung kejanggalan, termasuk 125(3), 374(1) dan 390(1); jangan gunakan sebagai kutipan persis tanpa pemeriksaan visual bagian tersebut. Transkripsi di atas berasal dari lapisan teks dan belum seluruhnya dikolasi visual karakter demi karakter. Bagian lain belum ditranskripsikan penuh.
