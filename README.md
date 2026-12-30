@@ -23,11 +23,11 @@ Cakupan jangka panjang: hukum perdata, pidana, hukum acara, peradilan agama dan 
 
 ## Navigasi pengetahuan
 
-[**kb/INDEX.md**](kb/INDEX.md) — entry point retrieval AI: layout, katalog cakupan aktual dan jalur topik → sumber/putusan lokal. Direktori materi dibuat sesuai kebutuhan nyata; tidak ada placeholder.
+[**kb/INDEX.md**](kb/INDEX.md) — entry point retrieval AI: layout, katalog cakupan aktual dan jalur topik → sumber/putusan lokal. Direktori materi dibuat sesuai kebutuhan nyata; tidak ada placeholder. [kb/FORMAT.md](kb/FORMAT.md) — kontrak isi untuk sintesis, transkripsi dan putusan pembanding.
 
 ## Cara mengerjakan roadmap
 
-**Tahap aktif: 1 — Poin 1.3.**
+**Tahap aktif: 1 — Poin 1.4.**
 
 Setiap permintaan lanjutan seperti “lanjutkan” berarti kerjakan **satu poin terkecil yang belum selesai pada tahap aktif**, bukan seluruh tahap atau seluruh roadmap. Jika satu poin terlalu besar, pecah menjadi subpoin yang dapat diselesaikan secara mandiri (misalnya 2.1.a, 2.1.b); kerjakan satu subpoin per permintaan. Jangan mulai poin berikutnya tanpa instruksi lanjutan Pengguna.
 
@@ -39,7 +39,7 @@ Baca README dan [AGENTS.md](AGENTS.md), periksa hasil yang sudah ada, kerjakan s
 
 - [x] **1.1** Susun [AGENTS.md](AGENTS.md): mandat GPT Hukum, prinsip riset, hierarki dan kualitas sumber, penyusunan sintesis, penggunaan kembali pengetahuan, pembaruan hukum, privasi dan integritas dokumentasi.
 - [x] **1.2** Rancang struktur repository dan navigasi yang mudah ditelusuri AI, dapat berkembang dari perdata ke pidana/lintas bidang, tanpa membuat banyak folder atau dokumen kosong. Hasil: [kb/INDEX.md](kb/INDEX.md).
-- [ ] **1.3** Tetapkan format artikel tematik, transkripsi sumber resmi dan putusan pembanding. Gunakan contoh minimal untuk menguji format, bukan mulai meneliti seluruh bidang hukum.
+- [x] **1.3** Tetapkan format artikel tematik, transkripsi sumber resmi dan putusan pembanding. Gunakan contoh minimal untuk menguji format, bukan mulai meneliti seluruh bidang hukum. Hasil: [kb/FORMAT.md](kb/FORMAT.md).
 - [ ] **1.4** Petakan pengetahuan umum yang dapat dimigrasikan dari repository [4135](https://github.com/cirebonweb/4135): Bank-Hukum.md, Hukum/Validasi.md, Hukum/Sumber/README.md dan hasil penelitian pembanding. Akses repo tersebut hanya dengan izin Pengguna; jangan menyalin data perkara. Hasilnya berupa daftar topik dan prioritas, bukan salinan dokumen penelitian lama. Jangan mengubah repo 4135.
 
 ### Tahap 2 — Pengisian pengetahuan prioritas
@@ -75,4 +75,4 @@ Keberhasilan utama: AI dapat menyelesaikan pekerjaan hukum untuk cakupan yang te
 
 ## Mulai
 
-GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **1.3** saja. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
+GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **1.4** saja setelah izin akses repo 4135 diberikan. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.

@@ -37,4 +37,4 @@ Belum ada materi hukum substantif. Katalog ini hanya mencatat file pengetahuan y
 
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
 
-Skema isi artikel tematik, transkripsi dan putusan pembanding ditetapkan pada poin 1.3; layout ini tidak menetapkan template atau skema metadata wajib.
+Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.md](FORMAT.md). Baca saat membangun atau memperbarui pengetahuan; contoh sintetis di sana bukan cakupan hukum aktual.
