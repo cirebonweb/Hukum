@@ -9,5 +9,9 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | SK KMA 159/KMA/SK.HK2/VIII/2026 — Pemberlakuan Buku II (gabungan keputusan dan lampiran) | [PDF gabungan 1244 hlm.](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-159kmaskhk2viil2026/download/dokumen) | `kb/sources/sk-kma/sk-kma-159-2026.pdf` |
 | UU Nomor 20 Tahun 1947 — Peraturan Peradilan Ulangan di Jawa dan Madura | [PDF BPK](https://peraturan.bpk.go.id/Download/14072/UU%20Nomor%2020%20Tahun%201947.pdf) | `kb/sources/uu/uu-20-1947.pdf` |
 | Rv — Reglement op de Rechtsvordering, S. 1847-52 jo. 1849-63 (terjemahan Indonesia; edisi Kepaniteraan MA) | [PDF 166 hlm.](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf) | `kb/sources/reglemen/rv.pdf` |
+| PP Nomor 5 Tahun 2019 — PNBP MA | [PDF BPK](https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf) | `kb/sources/pp/pp-5-2019.pdf` |
+| PERMA Nomor 3 Tahun 2012 — Biaya proses penyelesaian perkara | [PDF BPK](https://peraturan.bpk.go.id/Download/258589/Perma%20Nomor%203%20Tahun%202012.PDF) | `kb/sources/perma/perma-3-2012.pdf` |
+| PERMA Nomor 1 Tahun 2014 — Layanan hukum masyarakat tidak mampu | [PDF JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2014/download/dokumen) | `kb/sources/perma/perma-1-2014.pdf` |
+| UU Nomor 10 Tahun 2020 — Bea Meterai | [PDF BPK](https://peraturan.bpk.go.id/Download/141992/UU%20Nomor%2010%20Tahun%202020.pdf) | `kb/sources/uu/uu-10-2020.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.

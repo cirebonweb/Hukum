@@ -84,7 +84,7 @@ Fakta historis dalam berkas lama masih dapat relevan, tetapi nilai pembuktiannya
 
 ## costs-and-drafting
 
-Rv 272 mengaitkan biaya dengan pihak yang mencabut. Buku II PA 2013 i.6–7 dan 2026 (5) mengatur biaya pada penetapan, termasuk contoh prodeo lama dan penundaan biaya ketika permintaan ditolak. UU PA 89(1) mengatur perkara perkawinan. [Sumber UU PA](../../sources/uu/uu-7-1989.md#pasal-89). Bedakan panjar dibayar, biaya terpakai, sisa dikembalikan dan amar penanggung biaya; tidak ada tarif seragam dari pencabutan. Rincian biaya pada 2.2.c.3.
+Rv 272 mengaitkan biaya dengan pihak yang mencabut. Buku II PA 2013 i.6–7 dan 2026 (5) mengatur biaya pada penetapan, termasuk contoh prodeo lama dan penundaan biaya ketika permintaan ditolak. UU PA 89(1) mengatur perkara perkawinan. [Sumber UU PA](../../sources/uu/uu-7-1989.md#pasal-89). Bedakan panjar dibayar, biaya terpakai, sisa dikembalikan dan amar penanggung biaya; tidak ada tarif seragam dari pencabutan. Rincian [Biaya perkara](biaya-perkara.md#allocation), termasuk PNBP pencabutan dan pengembalian panjar.
 
 Pola AI: tetapkan objek dan tahap → identifikasi pihak pemilik tuntutan → periksa jawaban dan persetujuan → verifikasi formal/versi pedoman → tentukan hasil penetapan dan status perkara → analisis akibat terpisah terhadap verzet, rekonvensi, biaya, materi dan bukti historis. Untuk jawaban/drafting setelah jawaban, jelaskan alasan setuju/menolak dan cakupannya, termasuk kepentingan tuntutan balik; jangan menyisipkan persetujuan yang tidak pernah diberikan. Untuk uji putusan, bedakan penolakan prosedural dan pokok, jangan mengatribusi dasar Rv kepada hakim jika hanya pihak mengutipnya.
 

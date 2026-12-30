@@ -68,3 +68,5 @@ Pemberitahuan diuji mandiri dari panggilan awal. Penerima pengganti tunduk pada 
 Contoh hipotetis: A, surat diterima perantara tanpa dokumentasi dan tanpa jalur aparat: uji SEMA sebelum verstek, bukan jumlah panggilan. B, dua tergugat, satu hadir dengan kuasa dan satu absen: HIR 127, bukan verstek universal. C, cerai karena perselisihan, bukti hanya menunjukkan perkawinan: pintu prosedural mungkin terbuka, unsur alasan cerai belum terbukti. D, pihak pernah menjawab lalu absen pada kesimpulan: uji klasifikasi kontradiktor dan Pasal 22. E, putusan diunggah tanpa bukti penerimaan surat tercatat: uji pemberitahuan mandiri.
 
 coverage: syarat verstek, konfigurasi pihak, diskresi vs mekanisme wajib panggilan ulang, pembuktian dan pemberitahuan. RBg belum primer dan pendalaman ditunda; prosedur gugatan sederhana, seluruh mediasi, dalil materiil perceraian, eksekusi umum di luar cakupan; tenggang perlawanan tersedia pada [Verzet](verzet.md). Tidak memakai data privat atau preseden yang ratio primernya belum diperoleh.
+
+Untuk biaya verstek awal, pengecualian panggilan tidak sah HIR 181(3)–(4), dan aturan khusus perkawinan: [Biaya perkara](biaya-perkara.md#allocation).

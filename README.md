@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.2.c.3.**
+**Tahap aktif: 2 — Poin 2.3.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -34,13 +34,13 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
   - [x] **2.1.a** SEMA 1/2023: [transkripsi lokal](kb/sources/sema/sema-1-2023.md) dan [sintesis surat tercatat](kb/topics/acara-perdata/surat-tercatat.md). Teks lengkap dan PDF lokal tersedia.
   - [x] **2.1.b** PERMA 1/2019 jo. 7/2022 dan SK KMA 363/2022: [sintesis pemilihan sarana](kb/topics/acara-perdata/pemilihan-sarana-panggilan.md) dan sumber lokal tematik [2019](kb/sources/perma/perma-1-2019.md), [2022](kb/sources/perma/perma-7-2022.md), [SK 363](kb/sources/sk-kma/sk-kma-363-2022.md). Ekstrak terpilih, bukan transkripsi penuh; ketiga PDF lokal tersedia.
   - [x] **2.1.c** [Integrasi hukum acara pemanggilan](kb/topics/acara-perdata/pemanggilan.md): forum, kediaman, panggilan umum, hierarki dan akibat prosedural. Ekstrak tematik sumber lokal; PDF tersedia kecuali RBg (pendalaman ditunda). Kontrol visual KHI masih diperlukan. Poin 2.1 selesai untuk cakupan sintesis prioritas; bukan transkripsi lengkap seluruh instrumen.
-- [ ] **2.2** Verstek, Verzet, pemeriksaan kembali, eksepsi dan akibat hukum acara.
+- [x] **2.2** [Verstek–Verzet dan akibat hukum acara](kb/topics/acara-perdata/verstek-verzet.md): peta keputusan dan konsolidasi lima topik; batas sumber/konflik tercatat.
   - [x] **2.2.a** [Verstek](kb/topics/acara-perdata/verstek.md): syarat, konfigurasi pihak, panggilan ulang, pembuktian, amar dan pemberitahuan. HIR/PP dilengkapi, SEMA 3/2015 dan PDF lokal tersedia; pendalaman RBg ditunda.
   - [x] **2.2.b** [Verzet](kb/topics/acara-perdata/verzet.md): tenggang, pelaksanaan, pemeriksaan kembali, posisi pihak, amar, konflik pedoman dan banding. Ekstrak HIR/SK 363/UU PA dilengkapi; Buku II 2013/2026, SEMA 7/2012 dan UU 20/1947 ditambahkan. PDF baru melalui Pending.md; batas konflik dan sumber ditandai.
-  - [ ] **2.2.c** Eksepsi, pencabutan gugatan, biaya perkara dan konsolidasi akibat hukum acara.
+  - [x] **2.2.c** Eksepsi, pencabutan gugatan, biaya perkara dan konsolidasi akibat hukum acara.
     - [x] **2.2.c.1** [Eksepsi](kb/topics/acara-perdata/eksepsi.md): kompetensi, keberatan nonkompetensi, relaas, Verstek/Verzet, putusan sela/akhir, amar dan pedoman historis/2026.
     - [x] **2.2.c.2** [Pencabutan gugatan](kb/topics/acara-perdata/pencabutan-gugatan.md): Rv 271–272, Buku II PA 2013/2026, jawaban, persetujuan, Verzet, rekonvensi, akibat dan bentuk penetapan. Batas pencabutan dalam Verzet ditandai; satu pembanding langsung, PDF Rv pending.
-    - [ ] **2.2.c.3** Biaya perkara: HIR, UU PA, PNBP, SK 363, panjar vs beban akhir dan konsolidasi 2.2.
+    - [x] **2.2.c.3** [Biaya perkara](kb/topics/acara-perdata/biaya-perkara.md): HIR, UU PA, PP 5/2019, PERMA, SK 363, panjar/PNBP/amar, konflik dan prodeo. Konsolidasi 2.2; koreksi rujukan PERMA 14(3).
 - [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.
 - [ ] **2.5** Hukum perkawinan dan perceraian, alasan perceraian, nafkah, mediasi, kesepakatan sebagian dan akibat terhadap anak.

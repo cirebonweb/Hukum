@@ -295,3 +295,6 @@ Untuk menghitung waktu yang ditentukan dalam reglemen ini, hari mulainya waktu i
 
 ## catatan-kolasi-pelengkap
 Kontrol visual ulang PDF 3–6, 11–13, 27 terhadap ekstrak prioritas di atas dan Pasal 124,129,163; tidak ada halaman gagal dibaca. Kejanggalan tambahan yang memang tampak pada edisi: 121(2) "-emberitahukan", 127 "pemberitahu,,", 128(2) "sentah", 175 "di luar hukum". Jangan mengubahnya menjadi kutipan dari edisi lain. Parafrasa 175 di atas adalah interpretasi kontekstual, bukan redaksi literal. Tidak ada perubahan kaidah material terhadap sintesis Verstek/Verzet/eksepsi dari kolasi ini. Transkripsi tetap parsial terhadap keseluruhan PDF.
+
+## biaya-locator
+Kontrol visual edisi JDIH MA hlm. PDF 13–14 pada 31 Desember 2026 menegaskan ringkasan [121(4),160,181–183](#pasal-121-4-160-181-183). Pasal 181(3) memisahkan biaya putusan tanpa hadir dari hasil perlawanan/banding kemudian; pengecualian jika diketahui panggilan awal tidak sah. Ayat (4) khusus biaya panggilan ulang menurut 127, bukan setiap panggilan ulang. Pasal 182 membatasi komponen, termasuk pembatasan menagihkan ongkos lebih dari lima saksi mengenai satu kejadian kepada lawan (bukan larangan menghadirkan saksi tambahan); Pasal 183 mewajibkan nominal biaya dalam putusan. Uji lex specialis UU PA 89–91 sebelum menerapkan 181. [Biaya perkara](../../topics/acara-perdata/biaya-perkara.md).

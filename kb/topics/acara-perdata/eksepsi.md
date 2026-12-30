@@ -98,3 +98,5 @@ Uji hipotetis:
 - Kompetensi ditolak melalui sela; pihak tidak menemukan PDF sela publik: periksa BAS/salinan autentik, bukan menyimpulkan tidak ada putusan.
 
 coverage: norma eksepsi HIR, hubungan dengan kewenangan PA, prosedur, verzet/verstek, bentuk amar dan dasar banding sela. Kategori eksepsi lainnya adalah peta analitis, belum riset lengkap yurisprudensi dan norma materiil masing-masing. Rujukan MA 935 K/Sip/K/Pdt yang beredar belum diperoleh primer; tidak diperlukan untuk kaidah langsung HIR 136 dan tidak dikutip sebagai ratio. Pencabutan dan biaya perkara subpoin berikutnya. PDF sumber sudah tersedia atau tercatat Pending.md; tidak ada permintaan PDF baru. Audit isi PDF unggahan tetap terpisah.
+
+Untuk biaya putusan sela/akhir dan eksepsi: [Biaya perkara](biaya-perkara.md#allocation).
