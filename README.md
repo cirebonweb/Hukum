@@ -11,7 +11,7 @@ Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset
 
 ## Scope & autonomy
 
-**Tahap aktif: 2 — Poin 2.1.**
+**Tahap aktif: 2 — Poin 2.1.b.**
 
 Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
@@ -30,7 +30,10 @@ Kerjakan satu poin terkecil yang diizinkan per permintaan (pecah menjadi subpoin
 
 Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog pengetahuan aktual. Setiap poin tematik dikerjakan parsial. Dalam satu tema, dahulukan hasil penelitian yang telah tersedia; tambahkan riset hanya untuk kekurangan material. Simpan sumber resmi dan sintesis secara terhubung. Jangan sekadar mengganti nama Bank Hukum atau membuat ringkasan dangkal.
 
-- [ ] **2.1** Pemanggilan/pemberitahuan, relaas surat tercatat dan penerima pengganti; mulai dari SEMA 1/2023 beserta hubungan aturan terkait. Ini tema uji pertama bagi kemandirian basis pengetahuan.
+- [ ] **2.1** Pemanggilan/pemberitahuan, relaas surat tercatat dan penerima pengganti; tema uji pertama kemandirian basis pengetahuan.
+  - [x] **2.1.a** SEMA 1/2023: [transkripsi lokal](kb/sources/sema/sema-1-2023.md) dan [sintesis surat tercatat](kb/topics/acara-perdata/surat-tercatat.md). PDF asli belum tersimpan karena kendala unduh; teks lengkap tersedia. Lengkapi PDF apabila akses byte asli tersedia, tanpa riset ulang substansi.
+  - [ ] **2.1.b** PERMA 1/2019 jo. 7/2022 dan SK KMA 363/2022: materi penghubung untuk pemilihan sarana, domisili elektronik, panggilan/pemberitahuan dan administrasi surat tercatat.
+  - [ ] **2.1.c** Hubungan dengan HIR/RBg, PP 9/1975, UU PA, KHI dan aturan terkait: kediaman, forum, panggilan umum, hierarki dan batas penerapan; konsolidasikan cakupan 2.1.
 - [ ] **2.2** Verstek, Verzet, pemeriksaan kembali, eksepsi dan akibat hukum acara.
 - [ ] **2.3** Persidangan elektronik, penyampaian dokumen, kesimpulan dan administrasi berkas.
 - [ ] **2.4** Beban pembuktian, bukti surat, bukti elektronik, pengakuan dan kesaksian.

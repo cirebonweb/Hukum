@@ -33,7 +33,11 @@ Alur utama: **isu → topik → sumber/putusan lokal → penerapan**. Untuk penc
 
 ## Catalog — actual coverage
 
-Belum ada materi hukum substantif. Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan daftar target roadmap. Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
+Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan daftar target roadmap.
+
+| Topik kanonis | Alias / retrieval | Cakupan lokal |
+| --- | --- | --- |
+| [Surat tercatat](topics/acara-perdata/surat-tercatat.md) | relaas; panggilan sah dan patut; pemberitahuan; penerima pengganti; serumah; kartu identitas; retur; alamat; aparat desa; panggilan umum; geotag; tenggang | SEMA 1/2023 angka 1–13: cabang penyerahan, bukti, alamat, tenggang, batas akibat hukum. [Sumber lokal](sources/sema/sema-1-2023.md) lengkap secara tekstual; PDF asli belum tersimpan. Hubungan norma lain masih dalam pengembangan. | Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
 
