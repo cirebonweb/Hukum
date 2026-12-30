@@ -7,6 +7,8 @@ status: sintesis AI berdasarkan ekstrak sumber lokal berlocator; HIR/PP/SEMA 3/2
 
 ## classification-and-gates
 
+Untuk kompetensi, eksepsi tertulis saat tergugat absen dan bentuk putusan, lihat [Eksepsi](eksepsi.md#service-and-default).
+
 Verstek adalah cara pemeriksaan/putusan ketika tergugat tidak hadir, bukan jenis tuntutan, bukan pengakuan eksplisit, dan bukan hasil otomatis setiap absensi. Uji berurutan:
 1. Kompetensi dan prosedur: pengadilan berwenang, gugatan dapat diperiksa, pihak/wakil sah teridentifikasi. HIR 125(2) mengharuskan eksepsi kompetensi yang disampaikan tertulis diputus terlebih dahulu setelah mendengar penggugat walau tergugat absen. [HIR 123–125](../../sources/reglemen/hir.md#pasal-123-125).
 2. Panggilan: uji perintah, alamat, sarana, penerima, dokumen, bukti dan tenggang setiap pihak/agenda. Jika panggilan belum terbukti sah/patut, jangan menjadikan absensi dasar verstek; perbaiki pemanggilan. [HIR 121–122](../../sources/reglemen/hir.md#pasal-121-122); [pemanggilan](pemanggilan.md).

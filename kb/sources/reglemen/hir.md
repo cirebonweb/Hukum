@@ -2,7 +2,7 @@
 
 identity: Reglemen Indonesia yang Diperbarui; S. 1941-44, riwayat S. 1926-559. Hukum acara perdata Jawa/Madura; istilah historis tidak otomatis merepresentasikan struktur lembaga kini.
 origin: [JDIH MA, edisi bahasa Indonesia 27 halaman](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf); [sejarah resmi MA](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/mengenal-hir-dan-rbg-hukum-acara-perdata-peninggalan-092).
-coverage: ekstrak tematik/parafrasa Pasal 118,121–129,163,196–197,388–391 dari visual PDF hlm. 3–5,11,16–17,27 diperiksa 31 Desember 2026; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
+coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),163,178–179,184–186,196–197,388–391 dari visual PDF hlm. 3–7,11,13–14,16–17,27 diperiksa 31 Desember 2026; bukan naskah Belanda atau transkripsi lengkap. PDF lokal tersedia.
 pdf: [salinan lokal](hir.pdf) — unggahan pengguna; ukuran, identitas blob Git, header PDF dan penanda akhir berkas telah diperiksa. Pemeriksaan isi halaman unggahan belum dilakukan; cakupan Markdown tetap sebagaimana tercantum.
 related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
 
@@ -33,8 +33,26 @@ Hlm. PDF 5 (indeks 4); visual edisi JDIH MA diperiksa 31 Desember 2026. Parafras
 - (5) perlawanan kedua terhadap verstek kedua tidak diterima.
 Petikan ayat (3): “Tuntutan perlawanan itu diajukan dan diperiksa dengan cara biasa bagi perkara perdata.”
 
+## pasal-132a-132b
+Hlm. PDF 6, visual diperiksa 31 Desember 2026. Parafrasa: 132a(1) tergugat boleh mengajukan tuntutan balik kecuali perbedaan kapasitas pihak, pengadilan tidak berwenang atas pokok tuntutan balik, atau sengketa pelaksanaan putusan; (2) tidak boleh pertama kali diajukan di banding. 132b(1) diajukan bersama jawaban tertulis/lisan; (2) hukum acara biasa berlaku; (3) diperiksa dan diputus bersama gugatan asal kecuali hakim menilai satu perkara dapat diputus dahulu; perkara tersisa tetap diperiksa hakim yang sama. Rekonvensi adalah tuntutan mandiri, bukan eksepsi atau sekadar permintaan menolak gugatan.
+
+## pasal-133-135
+Hlm. PDF 6, visual diperiksa 31 Desember 2026. Parafrasa: Pasal 133 mengatur keberatan forum relatif menurut Pasal 118, segera pada awal persidangan pertama, tidak diperhatikan lagi setelah tergugat mengajukan perlawanan/tangkisan lain (istilah dalam edisi ini bukan otomatis verzet sebagai upaya hukum). Pasal 134: ketidakwenangan berdasarkan jenis perkara dapat dipersoalkan kapan saja dalam pemeriksaan; hakim wajib menyatakan tidak berwenang karena jabatan. Pasal 135: tanpa keberatan kompetensi, atau jika keberatan itu tidak benar, setelah mendengar para pihak pengadilan memeriksa secara cermat dan adil tuntutan serta pembelaannya. Pasal 135a adalah aturan historis hakim desa, bukan dasar umum eksepsi modern.
+
+## pasal-136
+Hlm. PDF 7 (indeks 6), visual diperiksa. Parafrasa: eksepsi tergugat selain tentang ketidakwenangan hakim tidak diperiksa/ditimbang secara terpisah, tetapi dibahas dan diputus bersama pokok perkara. Kaidah ini mengatur urutan pemeriksaan dan putusan, tidak menyatakan semua keberatan di luar kompetensi harus dikabulkan atau otomatis tidak relevan.
+
+## pasal-137-138
+Hlm. PDF 7, visual diperiksa. Parafrasa terpilih: 137 memberi kesempatan melihat dokumen lawan melalui hakim; 138(1) mengatur pemeriksaan atas kebenaran dokumen yang dibantah sebelum menentukan dapat dipakai atau tidak. Keberatan terhadap kualitas/keaslian bukti tidak dengan sendirinya eksepsi kompetensi atau bukti pidana.
+
 ## pasal-163
 Hlm. PDF 11. Parafrasa: orang yang mendalilkan hak atau kejadian untuk meneguhkan hak atau membantah hak orang lain harus membuktikannya. Posisi pelawan tidak otomatis memindahkan seluruh beban pembuktian gugatan asal.
+
+## pasal-178-179
+Hlm. PDF 13, visual diperiksa. Parafrasa: 178(1) hakim melengkapi dasar hukum karena jabatan; (2) mengadili seluruh bagian tuntutan; (3) tidak memutus hal yang tidak dituntut atau melebihi tuntutan (uji pengecualian khusus). 179 mengatur pengucapan dan pemberitahuan putusan kepada pihak yang absen. Melengkapi hukum tidak berarti menciptakan fakta atau gugatan baru.
+
+## pasal-184-186
+Hlm. PDF 14, visual diperiksa. Parafrasa: 184 mencakup ringkasan tuntutan/jawaban, alasan, dasar aturan, pokok putusan, biaya, kehadiran dan tanda tangan. 185: putusan bukan akhir diucapkan di sidang dan dicatat dalam BAS, bukan dibuat tersendiri; pihak dapat meminta salinan autentik catatan atas biaya masing-masing. 186 mengatur pembuatan dan tanda tangan BAS. Tidak adanya file putusan sela tersendiri di katalog publik bukan bukti bahwa putusan sela tidak pernah diucapkan.
 
 ## pasal-196-197
 Hlm. PDF 16–17. Parafrasa: 196: jika pihak kalah tidak memenuhi putusan, pihak menang meminta pelaksanaan; ketua memanggil dan menegur pihak kalah agar memenuhi dalam tenggang yang ditentukan (maksimum delapan hari). 197(1): bila tidak memenuhi setelah tenggang atau tidak menghadap setelah panggilan sah, ketua memerintahkan penyitaan barang guna memenuhi jumlah dalam putusan dan biaya eksekusi. 197(5)–(6) mengatur berita acara dan saksi penyitaan. Rujukan Pasal 129(2) adalah peristiwa pelaksanaan perintah, bukan hanya permintaan eksekusi atau tanggal penetapan.
