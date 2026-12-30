@@ -27,7 +27,7 @@ Cakupan jangka panjang: hukum perdata, pidana, hukum acara, peradilan agama dan 
 
 ## Cara mengerjakan roadmap
 
-**Tahap aktif: 1 — Poin 1.4.**
+**Tahap aktif: 2 — Poin 2.1.**
 
 Setiap permintaan lanjutan seperti “lanjutkan” berarti kerjakan **satu poin terkecil yang belum selesai pada tahap aktif**, bukan seluruh tahap atau seluruh roadmap. Jika satu poin terlalu besar, pecah menjadi subpoin yang dapat diselesaikan secara mandiri (misalnya 2.1.a, 2.1.b); kerjakan satu subpoin per permintaan. Jangan mulai poin berikutnya tanpa instruksi lanjutan Pengguna.
 
@@ -40,11 +40,11 @@ Baca README dan [AGENTS.md](AGENTS.md), periksa hasil yang sudah ada, kerjakan s
 - [x] **1.1** Susun [AGENTS.md](AGENTS.md): mandat GPT Hukum, prinsip riset, hierarki dan kualitas sumber, penyusunan sintesis, penggunaan kembali pengetahuan, pembaruan hukum, privasi dan integritas dokumentasi.
 - [x] **1.2** Rancang struktur repository dan navigasi yang mudah ditelusuri AI, dapat berkembang dari perdata ke pidana/lintas bidang, tanpa membuat banyak folder atau dokumen kosong. Hasil: [kb/INDEX.md](kb/INDEX.md).
 - [x] **1.3** Tetapkan format artikel tematik, transkripsi sumber resmi dan putusan pembanding. Gunakan contoh minimal untuk menguji format, bukan mulai meneliti seluruh bidang hukum. Hasil: [kb/FORMAT.md](kb/FORMAT.md).
-- [ ] **1.4** Petakan pengetahuan umum yang dapat dimigrasikan dari repository [4135](https://github.com/cirebonweb/4135): Bank-Hukum.md, Hukum/Validasi.md, Hukum/Sumber/README.md dan hasil penelitian pembanding. Akses repo tersebut hanya dengan izin Pengguna; jangan menyalin data perkara. Hasilnya berupa daftar topik dan prioritas, bukan salinan dokumen penelitian lama. Jangan mengubah repo 4135.
+- [x] **1.4** Petakan pengetahuan umum yang dapat dimigrasikan dari repository [4135](https://github.com/cirebonweb/4135): Bank-Hukum.md, Hukum/Validasi.md, Hukum/Sumber/README.md dan hasil penelitian pembanding. Akses repo tersebut hanya dengan izin Pengguna; jangan menyalin data perkara. Hasil: [kb/BACKLOG.md](kb/BACKLOG.md), peta topik dan prioritas, bukan salinan dokumen penelitian lama. Jangan mengubah repo 4135.
 
 ### Tahap 2 — Pengisian pengetahuan prioritas
 
-Setiap poin tematik dikerjakan parsial. Dalam satu tema, dahulukan hasil penelitian yang telah tersedia; tambahkan riset hanya untuk kekurangan material. Simpan sumber resmi dan sintesis secara terhubung. Jangan sekadar mengganti nama Bank Hukum atau membuat ringkasan dangkal.
+Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog pengetahuan aktual. Setiap poin tematik dikerjakan parsial. Dalam satu tema, dahulukan hasil penelitian yang telah tersedia; tambahkan riset hanya untuk kekurangan material. Simpan sumber resmi dan sintesis secara terhubung. Jangan sekadar mengganti nama Bank Hukum atau membuat ringkasan dangkal.
 
 - [ ] **2.1** Pemanggilan/pemberitahuan, relaas surat tercatat dan penerima pengganti; mulai dari SEMA 1/2023 beserta hubungan aturan terkait. Ini tema uji pertama bagi kemandirian basis pengetahuan.
 - [ ] **2.2** Verstek, Verzet, pemeriksaan kembali, eksepsi dan akibat hukum acara.
@@ -75,4 +75,4 @@ Keberhasilan utama: AI dapat menyelesaikan pekerjaan hukum untuk cakupan yang te
 
 ## Mulai
 
-GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **1.4** saja setelah izin akses repo 4135 diberikan. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
+GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **2.1** saja (atau satu subpoin mandiri jika perlu dipecah), mulai dari SEMA 1/2023. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
