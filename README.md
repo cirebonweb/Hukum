@@ -1,37 +1,21 @@
-# Hukum
+# Hukum — AI Only
 
-AI Only — basis pengetahuan hukum Indonesia mandiri untuk analisis, strategi dan drafting hukum oleh AI. Mencakup sumber resmi, sintesis lintas sumber, yurisprudensi, doktrin dan praktik litigasi.
+Basis pengetahuan hukum Indonesia mandiri, dibangun, digunakan dan dipelihara AI. Repo Hukum mengolah informasi menjadi pengetahuan; repo perkara mengolah pengetahuan menjadi argumentasi dan drafting. Cakupan awal 4135, berkembang ke perdata, pidana, peradilan agama, hukum acara dan lintas bidang.
 
-## Tujuan
+Target: AI penyusun dokumen menggunakan pengetahuan dan sumber lokal tanpa riset eksternal rutin untuk materi tercakup. AI pembangun melakukan riset mendalam saat membangun, memperluas atau memperbarui pengetahuan; simpan hasilnya agar dapat digunakan kembali. Keterbacaan manusia bukan kriteria; pengguna cukup berdiskusi dengan GPT.
 
-Repository ini adalah knowledge base, bukan direktori referensi eksternal atau bahan bacaan manusia. Seluruh pengetahuan dirancang, dikembangkan, ditelusuri dan digunakan oleh AI tanpa memerlukan kurasi atau interpretasi manual manusia. Keterbacaan manusia bukan tolok ukur.
+## Entry points
 
-Target: AI penyusun dokumen hukum cukup menggunakan pengetahuan dan sumber lokal dalam Repo Hukum, tanpa kembali mencari ke JDIH, Hukumonline, Direktori Putusan atau situs lain untuk materi yang telah tercakup. AI pembangun pengetahuan melakukan riset eksternal ketika membangun, memperluas atau memperbarui materi; hasilnya disimpan agar dapat dipakai lintas perkara. Jika ada celah material, lengkapi basis pengetahuan melalui alur pengembangan yang diizinkan.
+- Knowledge consumer: [kb/INDEX.md](kb/INDEX.md) → topik relevan → sumber/putusan lokal seperlunya. Jangan membaca roadmap, backlog atau kontrak format secara rutin saat drafting.
+- Knowledge builder: README (roadmap), [AGENTS.md](AGENTS.md) (mandat), [kb/INDEX.md](kb/INDEX.md) (retrieval), [kb/FORMAT.md](kb/FORMAT.md) (content contract), [kb/BACKLOG.md](kb/BACKLOG.md) (prioritas tahap 2).
 
-**Repo Hukum mengolah informasi menjadi pengetahuan. Repo perkara mengolah pengetahuan menjadi argumentasi.**
-
-Cakupan jangka panjang: hukum perdata, pidana, hukum acara, peradilan agama dan lintas bidang dalam yurisdiksi Indonesia. Perkara 4135 menjadi kebutuhan awal dan tolok ukur pertama, bukan batas cakupan. Satu peristiwa dapat memiliki konsekuensi perdata maupun pidana sesuai unsur dan prosedur masing-masing; jangan menyamakan keduanya.
-
-## Prinsip hasil
-
-- Utamakan sintesis mendalam dan siap pakai: kaidah, unsur, syarat, pengecualian material, hubungan antarnorma, akibat hukum, penalaran dan pola penerapan. AI bebas mengembangkan pengetahuan berdasarkan sumber yang relevan.
-- Gunakan sumber primer resmi sebagai landasan; lengkapi dengan putusan, doktrin, artikel dan hasil riset lintas sumber yang bermutu. Bedakan teks resmi, kutipan, interpretasi, pendapat dan temuan praktik.
-- Simpan materi sumber yang dibutuhkan secara lokal: PDF resmi bila tersedia dan boleh disimpan, transkripsi Markdown yang setia, serta sintesis yang terhubung. Cantumkan identitas, tautan asal, pasal/angka/halaman dan masa berlaku. Tautan eksternal berfungsi sebagai provenance, bukan prasyarat rutin penggunaan pengetahuan.
-- Gunakan pengetahuan lokal terlebih dahulu. Riset eksternal hanya untuk perubahan hukum material, konflik sumber, indikasi kesalahan, kebutuhan kutipan yang belum tersedia atau penerapan di luar cakupan. Revisi redaksi bukan alasan riset ulang.
-- Optimalkan kepadatan informasi, retrieval, hubungan antartopik dan efisiensi konteks. Bahasa dan format bebas sepanjang efektif bagi AI serta menjaga integritas sumber. Hindari log penelitian, pengulangan, register keraguan, laporan serah terima dan validasi berulang.
-- Karena repository ini publik, jangan memindahkan identitas, fakta keluarga, bukti, komunikasi privat, strategi atau dokumen pribadi dari repo perkara. Generalisasikan persoalan hukum dan gunakan contoh hipotetis atau putusan publik yang layak dirujuk.
-
-## Navigasi pengetahuan
-
-[**kb/INDEX.md**](kb/INDEX.md) — entry point retrieval AI: layout, katalog cakupan aktual dan jalur topik → sumber/putusan lokal. Direktori materi dibuat sesuai kebutuhan nyata; tidak ada placeholder. [kb/FORMAT.md](kb/FORMAT.md) — kontrak isi untuk sintesis, transkripsi dan putusan pembanding.
-
-## Cara mengerjakan roadmap
+## Scope & autonomy
 
 **Tahap aktif: 2 — Poin 2.1.**
 
-Setiap permintaan lanjutan seperti “lanjutkan” berarti kerjakan **satu poin terkecil yang belum selesai pada tahap aktif**, bukan seluruh tahap atau seluruh roadmap. Jika satu poin terlalu besar, pecah menjadi subpoin yang dapat diselesaikan secara mandiri (misalnya 2.1.a, 2.1.b); kerjakan satu subpoin per permintaan. Jangan mulai poin berikutnya tanpa instruksi lanjutan Pengguna.
+Pengguna menentukan tujuan dan otorisasi lingkup pekerjaan; AI menentukan metode, arsitektur, bahasa, format, navigasi, kedalaman riset dan pemeliharaan. README, AGENTS, indeks, format dan struktur bersifat dinamis: AI langsung memperbaiki redundansi, ambiguitas dan hambatan retrieval tanpa persetujuan teknis tambahan, dengan menjaga integritas sumber, privasi, tujuan dan status roadmap.
 
-Baca README dan [AGENTS.md](AGENTS.md), periksa hasil yang sudah ada, kerjakan sampai menghasilkan dokumen yang dapat digunakan, lalu periksa integritas hasil. Commit perubahan untuk poin tersebut beserta penanda penyelesaian dan tahap/poin aktif berikutnya. Jangan menandai selesai jika hasil belum tersimpan. Tidak perlu laporan proses terpisah. Tampilkan ringkas hasil, kendala material dan satu pekerjaan berikutnya. Perubahan arsitektur teknis boleh diusulkan berdasarkan kebutuhan nyata.
+Kerjakan satu poin terkecil yang diizinkan per permintaan (pecah menjadi subpoin mandiri bila perlu). Perbaikan teknis yang mendukung pekerjaan aktif tidak memerlukan instruksi terpisah; jangan menggunakannya untuk memulai poin berikutnya. Simpan hasil substantif, perbarui status saat benar-benar selesai, verifikasi commit, lalu berhenti. Tidak perlu laporan proses. Repo perkara hanya diakses sesuai izin, tidak diubah dari sesi pengembangan Hukum.
 
 ## Roadmap
 
@@ -69,10 +53,6 @@ Gunakan [kb/BACKLOG.md](kb/BACKLOG.md) sebagai peta awal tahap 2, bukan katalog 
 - [ ] **4.2** Kembangkan pengetahuan lintas bidang, termasuk hubungan perdata-pidana, alat bukti, dokumen elektronik, unsur dan akibat hukum yang berbeda.
 - [ ] **4.3** Perluas topik berdasarkan kebutuhan nyata; pelihara pengetahuan yang sudah ada melalui pembaruan terarah jika terdapat perubahan material.
 
-## Tolok ukur
+## Acceptance
 
-Keberhasilan utama: AI dapat menyelesaikan pekerjaan hukum untuk cakupan yang telah dibangun dengan pengetahuan dan sumber lokal saja, tanpa riset eksternal rutin atau bantuan manusia dalam menafsirkan dokumentasi. Ukur ketepatan substansi dan rujukan, kelengkapan materi, efektivitas retrieval, efisiensi konteks dan penggunaan lintas perkara; bukan jumlah file atau keterbacaan manusia. Kemandirian berkembang seiring cakupan pengetahuan, bukan klaim bahwa seluruh hukum telah tercakup, pemeriksaan eksternal tidak pernah diperlukan atau hasil perkara terjamin.
-
-## Mulai
-
-GPT pengelola repository Hukum: baca [AGENTS.md](AGENTS.md). Setelah ada instruksi lanjutan Pengguna, kerjakan poin aktif **2.1** saja (atau satu subpoin mandiri jika perlu dipecah), mulai dari SEMA 1/2023. Setelah hasil tersimpan, berhenti; tunggu instruksi Pengguna untuk poin berikutnya.
+Tahap 3 harus membuktikan bahwa AI dapat menemukan dan menggunakan pengetahuan lokal yang tepat untuk skenario hukum dalam cakupan, tanpa riset eksternal rutin atau interpretasi manual manusia. Utamakan akurasi norma/kutipan, kualitas argumentasi, batas penerapan, retrieval dan efisiensi konteks; perbaiki kegagalan material sebelum integrasi. Waktu pembangunan bukan alasan mengorbankan kedalaman. Kemandirian terbatas pada cakupan aktual dan tidak menjamin hasil perkara; cek eksternal bila ada kekurangan atau perubahan material.

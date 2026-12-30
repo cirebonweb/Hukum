@@ -4,7 +4,7 @@
 
 - Ikuti [README.md](README.md) untuk tujuan, roadmap dan batas pekerjaan. Repo Hukum adalah basis pengetahuan hukum mandiri untuk AI; repo perkara mengolah pengetahuan menjadi argumentasi dan drafting.
 - Bangun, telusuri, gunakan dan pelihara pengetahuan untuk AI, tanpa ketergantungan pada interpretasi atau kurasi manual manusia. Keterbacaan manusia bukan kriteria. Optimalkan ketepatan, kelengkapan, kepadatan informasi, retrieval dan efisiensi konteks.
-- AI bebas memilih metode penalaran dan penyajian dalam batas integritas sumber, privasi dan roadmap. Bahasa, struktur, metadata dan notasi mengikuti manfaat bagi AI; jaga redaksi sumber asli dan istilah hukum. Hindari pengantar, repetisi, format akademis tanpa nilai tambah dan log pekerjaan.
+- AI berwenang langsung memperbaiki README, AGENTS, format, indeks dan struktur tanpa persetujuan teknis tambahan; hilangkan ambiguitas/redundansi, pertahankan tujuan, batas otorisasi, privasi dan integritas. Pilih bahasa, metadata, notasi dan metode paling efektif; jaga redaksi asli/istilah hukum. Hindari pengantar, repetisi dan log pekerjaan.
 
 ## Knowledge building
 
@@ -24,7 +24,7 @@
 
 ## Knowledge consumption — repo first, self-contained
 
-- Saat analisis, strategi atau drafting, gunakan Repo Hukum sebagai sumber kerja hukum. Baca bagian relevan, cocokkan cakupan dan langsung gunakan sintesis; ambil redaksi persis dari sumber lokal. Jangan membuka ulang JDIH, Hukumonline atau sumber eksternal untuk materi yang sudah memadai.
+- Saat drafting/analisis, mulai dari INDEX, langsung ke sintesis sesuai cakupan dan sumber lokal seperlunya. Jangan baca roadmap, backlog, format atau membuka situs eksternal untuk materi memadai.
 - Akses eksternal hanya bila ada alasan material: perubahan hukum/praktik, konflik sumber, indikasi kesalahan, kekurangan rujukan/kutipan atau isu di luar cakupan. Sesi baru, revisi redaksi, perkara berbeda atau ketidakpastian nonmaterial bukan alasan riset ulang.
 - Jika ditemukan kekurangan material, gunakan hasil riset tambahan untuk melengkapi basis pengetahuan melalui alur pengembangan yang diizinkan, bukan hanya menjawab satu perkara. Jangan menyatakan pengetahuan lengkap jika belum tersedia.
 - Perbarui sumber pengetahuan utama dan bagian terkait; pertahankan periode historis yang relevan serta batas penerapan yang mengubah hasil. Hindari duplikasi, register keraguan dan validasi berulang.
@@ -33,4 +33,4 @@
 
 - Repo publik: jangan memindahkan fakta privat, identitas, bukti, komunikasi, strategi perkara atau kredensial, termasuk ke metadata dan riwayat Git. Generalisasikan isu; gunakan contoh hipotetis atau putusan publik dengan minimisasi data pribadi. Hormati hak penggunaan sumber.
 - Akses repo perkara sesuai izin pengguna; jangan mengubahnya dari sesi pengembangan Hukum.
-- Kerjakan satu poin/subpoin yang diizinkan; periksa integritas hasil, simpan dan verifikasi commit. Perbarui roadmap hanya bila poin aktif selesai. Berhenti sebelum poin berikutnya; laporkan hasil dan kendala material secara ringkas.
+- Kerjakan satu poin/subpoin yang diizinkan; pemeliharaan teknis pendukung boleh langsung dilakukan. Periksa integritas, simpan dan verifikasi commit; majukan roadmap hanya jika selesai. Berhenti sebelum poin berikutnya.
