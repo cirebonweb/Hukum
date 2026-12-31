@@ -8,7 +8,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 2 — 2.4.d.**
+**Tahap aktif: 2 — 2.5.a.**
 
 ## Roadmap
 
@@ -19,12 +19,16 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 2.1 Pemanggilan/pemberitahuan, relaas, penerima pengganti.
 - [x] 2.2 Verstek–Verzet, eksepsi, pencabutan, biaya.
 - [x] 2.3 Persidangan elektronik.
-- [ ] 2.4 Pembuktian.
+- [x] 2.4 [Pembuktian](kb/topics/acara-perdata/pembuktian.md).
   - [x] 2.4.a Beban pembuktian.
   - [x] 2.4.b [Kesaksian](kb/topics/acara-perdata/kesaksian.md): kompetensi, sumpah, de auditu, persangkaan, keluarga dan pembanding; keterbatasan naskah primer lama tercatat.
   - [x] 2.4.c [Bukti surat dan pengakuan](kb/topics/acara-perdata/bukti-surat-pengakuan.md): akta, kewenangan, asli/salinan, pembuktian lawan, pengakuan utuh dan status.
-  - [ ] 2.4.d Bukti elektronik: UU ITE, MK, integritas/perolehan, pencocokan, akses, bobot; konsolidasi 2.4.
-- [ ] 2.5 Perkawinan/perceraian: alasan, nafkah, mediasi, kesepakatan sebagian, anak.
+  - [x] 2.4.d [Bukti elektronik](kb/topics/acara-perdata/bukti-elektronik.md): UU ITE, MK, integritas/perolehan, pencocokan, akses, bobot; konsolidasi 2.4.
+- [ ] 2.5 Perkawinan/perceraian.
+  - [ ] 2.5.a Alasan perceraian, unsur, pembuktian, syiqaq dan nafkah sebagai alasan.
+  - [ ] 2.5.b Nafkah dan akibat perceraian.
+  - [ ] 2.5.c Mediasi, kesepakatan sebagian.
+  - [ ] 2.5.d Anak, hadhanah, akses dan konsolidasi.
 - [ ] 2.6 Banding/kasasi: ruang, alasan, kewenangan, tenggang, prosedur, amar, fakta vs hukum.
 - [ ] 2.7 Putusan pembanding dan praktik argumentasi/koreksi pertimbangan.
 - [ ] 2.8 Konsolidasi, audit cakupan BACKLOG, isi celah material dan hapus duplikasi.
