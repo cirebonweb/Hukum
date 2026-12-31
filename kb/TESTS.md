@@ -143,3 +143,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-verstek-verzet
 2026-12-31; snapshot 19d8c1b4cef2a7f3b59645eeaa851c5f7169fcd5. Baca empat topik verstek/verzet dan akta cerai, cek 124 tautan lokal awal dan 96 rujukan ber-anchor (28 dokumen tujuan), seluruh path dan anchor awal tersedia. Perbaiki locator HIR125/126/129/390, PP26/27, UU PA81/84, SEMA penerima pengganti, mediasi dan Buku II. Tambahkan routing akta cerai dan iktikad baik pada konsolidasi; pisahkan absensi awal dari absensi verzet; ganti rujukan tahap dan Pending historis dengan jalur kanonis. Pertahankan konflik tenggang nonpribadi/status dan banding bersamaan sebagai batas pengetahuan, tidak menetapkan resolusi baru. Tidak mengulang validasi primer. Checkpoint README.
+
+
+## ai-only-audit-pembuktian
+2026-12-31; snapshot 7fd34b9747d12bee2a9f7150055018289bfbf3fb. Baca lengkap lima topik pembuktian; cek 97 tautan lokal awal dan 62 anchor awal pada 20 dokumen tujuan, seluruh path dan anchor tersedia. Tambahkan router isu ke konsolidasi; perbaiki locator HIR, BW, UU PA, PP9/1975, SEMA3/2015, UU ITE dan PERMA; ganti rujukan tahap historis dan status arsip usang dengan jalur aktual. Kontrol semantik: alokasi per proposisi dan pengakuan utuh; saksi tunggal vs akta tunggal; de auditu vs fakta langsung/persangkaan; autentisitas vs bobot dan legalitas perolehan; pembuktian khusus perceraian dan posisi asli verzet. Batas MA2146 dan PA Ruteng tetap dipertahankan. Tidak mengulang validasi primer atau mengklaim benchmark independen. Checkpoint README.
