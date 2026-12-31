@@ -1,15 +1,15 @@
 # Knowledge backlog — peta pemanfaatan riset terdahulu
 
-scope: hukum Indonesia; tahap 2; bukan katalog pengetahuan siap pakai
+scope: peta riset historis tahap 2 dan kandidat pemeliharaan material; bukan katalog pengetahuan siap pakai atau antrean wajib
 input: Bank-Hukum.md (HK-001–026), Hukum/Validasi.md, Hukum/Sumber/README.md, Referensi-Relaas, Referensi-Persidangan-Elektronik, Referensi-Pembuktian dan dua penelitian putusan banding.
 coverage: seluruh 26 HK dipetakan; status penelitian sebelumnya 16 siap pakai / 10 terbatas hanya berlaku pada cakupan dan pemeriksaan terdahulu, bukan validasi isi Repo Hukum. Arsip yang diperiksa berisi rujukan dan petikan, bukan koleksi PDF lokal.
-route: [INDEX](INDEX.md) → [FORMAT](FORMAT.md) → roadmap [README](../README.md#roadmap). Dokumen ini adalah backlog pengisian, bukan sumber hukum atau daftar file yang sudah ada.
+route: [INDEX](INDEX.md) → [FORMAT](FORMAT.md) → [cakupan README](../README.md#cakupan-dan-pemeliharaan). Dokumen ini peta historis dan kandidat pemeliharaan, bukan sumber hukum atau daftar file yang sudah ada.
 
 ## Prioritas dan cakupan
 
-P1 = kebutuhan inti tahap 2; P2 = pengayaan/pembanding setelah dasar norma; P3 = konsolidasi/isu tambahan. Nomor roadmap menentukan urutan otorisasi pekerjaan; prioritas tidak mengizinkan melompati poin aktif. Nama topik berikut adalah kandidat, dapat dipecah/digabung sesuai [INDEX](INDEX.md).
+P1 = kebutuhan inti tahap 2; P2 = pengayaan/pembanding setelah dasar norma; P3 = konsolidasi/isu tambahan. Nomor tahap dan prioritas merupakan konteks historis; pengembangan selesai dalam cakupan yang ditetapkan. Tindak lanjuti hanya celah material atau mandat baru. Nama topik berikut adalah kandidat, dapat dipecah/digabung sesuai [INDEX](INDEX.md).
 
-| Roadmap / prioritas | HK utama | Topik dan cakupan yang harus dibangun | Sumber awal yang teridentifikasi |
+| Tahap historis / prioritas | HK utama | Topik dan cakupan yang pernah direncanakan | Sumber awal yang teridentifikasi |
 |---|---|---|---|
 | 2.1 / P1 | 010, 011 | `acara-perdata/pemanggilan`: kediaman faktual vs alamat administrasi vs kompetensi; jenis panggilan/pemberitahuan, pribadi/penerima pengganti, surat tercatat, jalur aparat, alamat tidak ditemukan/tidak ditinggali, rumah kosong, panggilan umum, dokumentasi, tenggang dan pembuktian kepatutan. | SEMA 1/2023; HIR 390; PP 9/1975 26–27; PERMA 1/2019 jo. 7/2022; UU PA 73; KHI 139; SK KMA 363/2022 |
 | 2.2 / P1 | 006, 013–015, 020, 024 | `acara-perdata/verstek-verzet`: syarat verstek, pemberitahuan, pemicu/tenggang perlawanan, pelaksanaan, posisi pihak, eksepsi, pemeriksaan kembali, jenis amar, akibat cacat prosedur; `pencabutan-gugatan`: tahap dan akibat pencabutan; `biaya-perkara`: penanggung vs tarif/komponen. | HIR 125, 128–129, 133–136; RBg sesuai yurisdiksi; Rv 271–272 sebagai pengisi kekosongan; UU PA 89; Buku II PA 2013/2026; PP 5/2019; SK KMA 363 |
@@ -56,7 +56,7 @@ Tidak memigrasikan naskah gugatan/perlawanan/banding, putusan perkara privat, bu
 ## Arsip tambahan — kandidat pemeliharaan terarah
 Inventaris warisan audit 31 Desember 2026 dipertahankan hanya sebagai petunjuk lokasi untuk kebutuhan material; Batch B–E sudah ditutup. Tidak menjadi antrean wajib dan bukan klaim pemeriksaan identitas/hash. Sebelum penggunaan jika diperlukan, cek biner dan locator sesuai AGENTS; jangan mengulang audit yang sudah sah.
 
-Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (empat sumber kasasi telah diintegrasikan pada 3.7.a, dikeluarkan dari inventaris ini) (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. Untuk kandidat yang masih tercantum, AI memeriksa biner jika material, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Kerjakan hanya ketika diperlukan untuk cakupan roadmap aktif atau pemeliharaan material.
+Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (empat sumber kasasi telah diintegrasikan pada 3.7.a, dikeluarkan dari inventaris ini) (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. Untuk kandidat yang masih tercantum, AI memeriksa biner jika material, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Kerjakan hanya ketika diperlukan untuk cakupan aktif atau pemeliharaan material.
 
 - `sema-7-2012.pdf` — SEMA Nomor 7 Tahun 2012 — Rumusan hukum hasil rapat pleno kamar
 - `buku-ii-pa-2013.pdf` — Buku II PA edisi revisi 2013 — Pedoman Pelaksanaan Tugas dan Administrasi Peradilan Agama

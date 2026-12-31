@@ -1,6 +1,6 @@
 # KB Index — AI retrieval
 
-Entry point untuk seluruh pengetahuan hukum. [README](../README.md) = tujuan dan roadmap; [AGENTS](../AGENTS.md) = mandat operasional. Gunakan katalog ini untuk pencarian selektif, bukan membaca seluruh repository.
+Entry point untuk seluruh pengetahuan hukum. [README](../README.md) = tujuan dan batas cakupan; [AGENTS](../AGENTS.md) = mandat operasional. Gunakan katalog ini untuk pencarian selektif, bukan membaca seluruh repository.
 
 ## Kontrak penggunaan lintas sesi/model
 
@@ -45,7 +45,7 @@ Alur utama: **isu → topik → sumber/putusan lokal → penerapan**. Untuk penc
 
 ## Catalog — actual coverage
 
-Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan daftar target roadmap.
+Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan daftar kandidat pengembangan.
 
 | Topik kanonis | Alias / retrieval | Cakupan lokal |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding; inzage; bundel; tanggapan kontra memori | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi; [audit banding](topics/acara-perdata/penalaran-putusan.md#audit-banding): inzage, bundel, bukti tambahan, kontra memori dan batas kanal SIP; empat uji hipotetis; [kontrol pembanding](topics/acara-perdata/penalaran-putusan.md#practice-controls). |
 | [Surat kuasa khusus](topics/acara-perdata/surat-kuasa.md) | kuasa banding; kasasi; insidentil; penggantian kuasa; kewenangan wakil | HIR 123, [SEMA 6/1994](sources/sema/sema-6-1994.md), rumusan kamar perdata SEMA 7/2012; batas kuasa dan audit formil. |
 
-Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
+Batas pemeliharaan ada di [README — Cakupan dan pemeliharaan](../README.md#cakupan-dan-pemeliharaan); [BACKLOG.md](BACKLOG.md) adalah peta riset terdahulu dan kandidat material, bukan otoritas hukum, cakupan aktual, atau antrean wajib.
 
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
 
