@@ -167,3 +167,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-uu-keluarga-perlindungan
 2026-12-31; snapshot 4fe03b1e0dec3b9274238028ff6ba952efff9cad. Audit enam sumber, peta retrieval dan kontrol temporal/hierarki, pemisahan pidana/perdata, hak anak dan keselamatan, pajak dokumen vs kekuatan bukti, batas pengujian norma. Pertahankan heading lama, ekstrak norma dan provenance; hanya rujukan historis tahap pada UU10/2020 diganti link aktif. Tidak mengulang kolasi PDF atau memverifikasi status eksternal. Checkpoint README.
+
+
+## ai-only-audit-sources-uu-pidana-ite
+2026-12-31; snapshot 77deac0d48c387aea4465ba28381c15b16db44cc. Audit enam sumber terakhir UU; peta retrieval/editorial dan kontrol temporal terpisah KUHP, KUHAP, LPSK, ITE, norma khusus. Seluruh heading dan bagian ekstrak lama identik; 6 tautan lokal awal, 66 setelah perubahan, 59 anchor, path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer atau pemeriksaan status eksternal. Seluruh 20 dokumen sources/uu melewati audit terarah; integrasi akhir tetap diperlukan. Checkpoint README.
