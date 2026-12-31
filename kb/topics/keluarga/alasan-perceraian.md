@@ -28,3 +28,6 @@ coverage: alasan, unsur, periode, syiqaq dan bukti; sumber SEMA berupa publikasi
 
 ## doctrinal-attribution
 Atribusi kutipan Al-Muhadzab jilid II hlm. 82 yang beredar dalam putusan belum terverifikasi terhadap edisi dan teks asli pada penelitian terdahulu. Jangan mengganti dengan teks lain, menebak terjemahan atau menyebutnya ratio mengikat. Doktrin tidak menggantikan pembuktian unsur UU Perkawinan 39(2), PP 9/1975 19 dan 22 serta pedoman kamar menurut periode. Cukup uji norma langsung dan fakta yang ditetapkan; penelusuran edisi hanya bila kutipan persis material.
+
+## kdrt-lintas-pidana
+Untuk norma khusus, pembuktian KDRT tanpa prasyarat pidana bagi alasan d/f, pengecualian enam bulan dan pembanding berlawanan, lihat [KDRT dan perceraian](../lintas/kdrt-perceraian.md). Dasar c membutuhkan salinan pidana inkracht sesuai PP23/UU PA74. Ancaman PKDRT berubah 2 Januari2026; jangan gunakan tanggal prosedural sebagai tempus delik.

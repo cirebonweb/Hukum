@@ -60,7 +60,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 4.2 Batas sengketa, pemeriksaan paralel dan prejudicial geschil; akibat putusan pidana terhadap pembuktian/perkara perdata.
 - [x] 4.3 PK perdata/PA karena kebohongan, tipu muslihat atau bukti palsu; pembeda novum, syarat, tenggang dan prosedur.
 - [x] 4.4 Pelaporan, kebutuhan pembuktian, daluwarsa dan perlindungan saksi/korban; KUHAP lama/baru menurut peralihan.
-- [ ] 4.5 KDRT dan pembuktian perceraian; norma khusus, akibat dan batas penerapan.
+- [x] 4.5 KDRT dan pembuktian perceraian; norma khusus, akibat dan batas penerapan.
 - [ ] 4.6 Integrasi lintas topik, putusan pembanding material, uji retrieval/drafting lokal dan penutupan. Pengayaan di luar cakupan ditunda.
 
 Kriteria: norma, sumber lokal, batas penerapan dan penalaran cukup untuk tujuan cakupan; bukan kelengkapan PDF atau transkripsi seluruh hukum. Uji mandiri sebelum integrasi. Katalog hasil aktual hanya di INDEX; riwayat perubahan di Git.
