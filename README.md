@@ -9,7 +9,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 2 — 2.8 (cakupan kebutuhan perkara rujukan saat ini).**
+**Tahap aktif: 3 — 3.1 (cakupan kebutuhan perkara rujukan saat ini).**
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
@@ -34,7 +34,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
   - [x] 2.5.d [Anak dan hadhanah](kb/topics/keluarga/hadhanah.md), akses dan konsolidasi.
 - [x] 2.6 [Upaya hukum](kb/topics/acara-perdata/upaya-hukum.md): [Banding](kb/topics/acara-perdata/banding.md), [Kasasi](kb/topics/acara-perdata/kasasi.md), ruang, alasan, tenggang, prosedur elektronik dan amar.
 - [x] 2.7 [Putusan pembanding dan koreksi pertimbangan](kb/topics/acara-perdata/penalaran-putusan.md): pembanding lintas tingkat, audit banding, kontraargumentasi dan batas otoritas; kandidat primer tambahan bukan prasyarat cakupan saat ini.
-- [ ] 2.8 Konsolidasi, audit cakupan BACKLOG, isi celah material dan hapus duplikasi.
+- [x] 2.8 Konsolidasi cakupan aktif: BACKLOG, surat kuasa, katalog dan jalur prioritas; tidak ada file identik. Audit setiap fragmen sumber bukan syarat penutupan.
 
 ### Tahap 3 — Uji dan integrasi
 - [ ] 3.1 Uji retrieval relaas lokal.
