@@ -62,6 +62,9 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Upaya hukum — konsolidasi](topics/acara-perdata/upaya-hukum.md) | verzet; banding; kasasi; 2.6 | Peta pemilihan jalur dan kontrol tenggang/argumentasi. |
 | [PTA Palangka Raya 12/2025](decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md) | banding verzet; perselisihan; pisah enam bulan; de auditu; nafkah | Pembanding primer RBg, koreksi fakta dan unsur, pembatalan dua putusan, penolakan pokok; batas generalisasi. |
 
+| [PA Probolinggo 94/2025](decisions/pa-probolinggo/94-pdt-g-2025-pa-prob.md) | verstek ditolak; HIR; pisah rumah; saksi | Primer tingkat pertama, perpisahan terbukti tetapi alasan cerai tidak; batas generalisasi. |
+| [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi. |
+
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.

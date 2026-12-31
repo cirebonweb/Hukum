@@ -1,0 +1,15 @@
+# Penalaran putusan — audit dan koreksi pertimbangan
+scope: perdata PA/HIR; verstek, verzet, banding; kasasi sebatas kesalahan hukum. Sintesis analitis, bukan rumusan norma baru.
+## method
+Dasar kewajiban alasan dan dasar hukum: [UU PA 62](../../sources/uu/uu-7-1989.md#pasal-62-65), [UU 48/2009 50,53](../../sources/uu/uu-48-2009.md#pasal-50-53). [Banding](banding.md) memeriksa ulang fakta dan hukum; [kasasi](kasasi.md) tidak menjadi pemeriksaan fakta ketiga.
+Untuk setiap dalil: identifikasi unsur hukum → siapa menanggung risiko tidak terbukti → locator dalil dan bantahan → sumber pengetahuan tiap saksi/dokumen → proposisi yang benar-benar didukung → temuan hakim → inferensi dan norma → dampak pada amar. Pisahkan kekeliruan menentukan fakta, salah alokasi beban, lompatan inferensi, salah norma, dan cacat prosedur. Keberatan material adalah yang bila dibenarkan dapat mengubah hasil atau kesempatan pembelaan; tidak setiap kekurangan redaksi mengubah amar. Uji alasan alternatif yang tetap dapat menopang amar.
+## comparison
+| Isu | Pembanding dan batas |
+|---|---|
+| Verzet diterima formil, pokok diperiksa kembali | [MA 2146 K/Pdt/1986](../../decisions/ma/2146-k-pdt-1986.md#ratio-and-limits): beban awal penggugat asal, perbaikan amar; RBg, sengketa tanah, bukan penilaian ulang fakta oleh MA. |
+| Koreksi banding atas alasan cerai | [PTA Plk 12/2025](../../decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md#ratio-and-limits): unsur dan bukti lawan, pembatalan dua putusan; RBg, fakta berbeda. |
+| Pisah rumah tidak identik dengan perselisihan terbukti | [PA Prob 94/2025](../../decisions/pa-probolinggo/94-pdt-g-2025-pa-prob.md#ratio-and-limits): HIR, penolakan verstek meski pisah lama; bukan banding atau preseden mengikat. |
+## counter-analysis
+Uji bantahan terkuat: perselisihan dapat terbukti melalui rangkaian fakta dan persangkaan, bukan hanya saksi mata setiap kejadian; bukti transfer tidak otomatis meniadakan konflik; absennya jawaban bukan pengakuan tegas; kegagalan damai dan pisah tempat tinggal dapat mendukung unsur tetapi tidak menggantikan seluruh unsur. Lihat [pembuktian](pembuktian.md), [alasan perceraian](../keluarga/alasan-perceraian.md). Jangan mengubah alasan f menjadi alasan b atau nafkah tanpa uji posita dan syarat berbeda. Jangan menganggap cacat relaas selalu pulih atau selalu membatalkan setelah pemeriksaan kontradiktor: [Verzet](verzet.md), [pemanggilan](pemanggilan.md). Belum ada pembanding primer yang cukup identik untuk akibat cacat surat tercatat setelah verzet; gunakan norma dan analisis konkret.
+## relief
+Banding: minta koreksi temuan/unsur dan hasil yang konsisten; bedakan penerimaan formil upaya hukum, kebenaran perlawanan, pembatalan verstek, penolakan pokok versus NO. Kasasi: rumuskan salah penerapan norma atau acara secara spesifik, bukan hanya meminta penimbangan bukti ulang. Pengambilalihan alasan tingkat pertama tidak otomatis cacat; uji apakah alasan material benar-benar terjawab. Bukti tambahan dan kontra: [Banding](banding.md#records-and-evidence); nilai penerimaan, penyampaian lawan, relevansi dan kebutuhan pemeriksaan tambahan secara terpisah.
