@@ -127,3 +127,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 - Pelapor tanpa identitas lengkap tapi materi logis/memadai: Pasal 11(3)e/16(1)b; nomor register, konfirmasi, bukti. Lulus.
 - Laporan lama lebih tiga tahun tanpa aduan terdahulu; pihak terlapor advokat atau pidana telah ditangani: periksa Pasal 16(2); bukan daluwarsa upaya hukum umum. Lulus.
 - Pelapor bertanya kapan selesai: bedakan Hari kerja, tenggang per tahap dan pemicu internal, hak akses status/BAP sendiri, tidak menjanjikan SLA total. Lulus.
+
+
+## ai-only-audit-keluarga
+2026-12-31; snapshot ad4c4a6011b61cc52c775cba919ef8e00e7e1665. Audit dokumentasi 5/5 topik keluarga: baca isi lengkap, cek struktur isu/unsur/pengecualian/akibat, perbaiki locator terarah pada KHI, UU Perkawinan, UU PA dan SEMA 3/2015, serta redaksi Pasal 31(4) PERMA 1/2016 sesuai dokumen sumber lokal. Uji penelusuran lokal terarah: hak asuh (KHI 105 vs 156; UU 41 vs 45–49), nafkah (KHI 80–84,149–155), syiqaq (SEMA C.7), kesepakatan sebagian (objek akibat Pasal 31(4)), ikrar (UU PA 70 vs 71–72). Tidak mengulang pemeriksaan sumber primer, tidak menyatakan seluruh anchor lintas repo tervalidasi, tidak menaikkan status validasi hukum. Checkpoint aktif di README.
