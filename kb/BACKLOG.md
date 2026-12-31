@@ -90,3 +90,23 @@ Delapan PDF terakhir ditemukan di Drive pada 31 Desember 2026 berdasarkan nama, 
 
 ## Kontrol tahap4 — selesai dalam batas mandat
 Sumber normatif dan pembanding material sudah terintegrasi melalui [INDEX lintas](INDEX.md#irisan-perdatapidana-cakupan-terbatas-tahap-4) dan uji. Batas spesifik yang dipertahankan: konflik administratif Buku II PA2026 tentang putusan pidana pada kebohongan/tipu dan kontra PK14/30 hari; efek putusan pidana terbatas ratio/identitas; beberapa sumber kompilasi/putus pembanding tidak lengkap atau arsip biner tak dapat diunduh (substansi sumber resmi cukup pada lingkup). Jangan mengejar PDF atau preseden baru tanpa dampak material. Tidak ada perluasan pidana umum, PK pidana, atau akses kasus privat.
+
+
+## family-law-extension-low-priority
+
+status: deferred; mandat susulan pengguna 2026-12-31; prioritas rendah setelah audit integrasi AI Only selesai. README mengendalikan urutan aktif. Ini bukan daftar norma yang sudah tervalidasi, bukan antrean intervensi manusia, dan bukan syarat penerimaan/penutupan Tahap 4. Inventaris awal berdasarkan tabel cakupan yang diberikan pengguna; verifikasi kembali celah aktual dari INDEX/REGISTER dan sumber lokal sebelum riset. Jangan menduplikasi materi yang cukup, atau menunda perbaikan integrasi demi perluasan ini.
+
+| Materi susulan | Cakupan awal menurut inventaris pengguna |
+|---|---|
+| Harta bersama (gono-gini) | Norma dasar tersedia, belum didalami |
+| Harta bawaan | Belum didalami |
+| Utang dalam perkawinan | Belum didalami |
+| Perjanjian perkawinan | Belum didalami |
+| Keabsahan dan pembatalan perkawinan | Norma dasar tersedia, belum didalami |
+| Isbat nikah | Norma dasar tersedia, belum didalami |
+| Status dan asal-usul anak | Belum didalami |
+| Nasab dan wali nikah | Norma dasar tersedia, belum didalami |
+| Kewarisan Islam | Belum dikembangkan secara khusus |
+| Hibah dan wasiat | Belum dikembangkan secara khusus |
+
+Metode susulan: petakan celah dasar hukum dahulu, teliti sumber material yang belum tersedia (identitas, pasal, versi, hierarki, kewenangan PA, perubahan/putusan pengujian yang relevan), integrasikan ekstrak dan provenance pada dokumen kanonis. Buat atau perdalam sintesis hanya jika bermanfaat bagi retrieval; sinkronkan INDEX/REGISTER/TESTS sesuai FORMAT, commit dan verifikasi per unit. Materi cerai talak/gugat, alasan perceraian, iddah/mut'ah, madhiyah, nafkah anak, hadhanah dan akses anak telah tercakup menurut inventaris pengguna; jangan jadikan perluasan sebagai audit ulang otomatis. Tidak ada klaim bahwa dasar hukum sepuluh rumpun tersebut seluruhnya belum ada.

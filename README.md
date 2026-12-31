@@ -2,7 +2,7 @@
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI.
 state: maintenance; pengembangan awal dan irisan perdata–pidana selesai dalam batas cakupan.
-active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; Tahap 1 topics selesai (33/33), Tahap 2A–2J sources selesai (61/61), Tahap 3A–3D decisions selesai (14/14); total 108/108 dokumen. Tahap 3: 14 commit terverifikasi readback identik, ekstrak/anchor lama utuh (0 penghapusan), 34 tautan/locator tambahan valid; snapshot awal a8be96908d601c8f626366282fe84844f568bac2, akhir decisions 6f969cb5026bb8935d797706d511c3e87e054a7a. Tahap aktif: Tahap 4 integrasi dan regresi akhir; uji routing README/AGENTS/INDEX/REGISTER/USAGE, hubungan topics–sources–decisions, locator, hierarki, temporalitas, batas validasi, pertanyaan representatif dan konsistensi TESTS. Bukan audit ulang seluruh sumber primer. Setelah integrasi selesai dan terverifikasi kembali ke maintenance tanpa antrean wajib.
+active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; Tahap 1 topics selesai (33/33), Tahap 2A–2J sources selesai (61/61), Tahap 3A–3D decisions selesai (14/14); total 108/108 dokumen. Tahap 3: 14 commit terverifikasi readback identik, ekstrak/anchor lama utuh (0 penghapusan), 34 tautan/locator tambahan valid; snapshot awal a8be96908d601c8f626366282fe84844f568bac2, akhir decisions 6f969cb5026bb8935d797706d511c3e87e054a7a. Tahap aktif: Tahap 4 integrasi dan regresi akhir; uji routing README/AGENTS/INDEX/REGISTER/USAGE, hubungan topics–sources–decisions, locator, hierarki, temporalitas, batas validasi, pertanyaan representatif dan konsistensi TESTS. Bukan audit ulang seluruh sumber primer. Prioritas utama: selesaikan integrasi pengetahuan yang ada, termasuk pemeriksaan seluruh tautan/anchor lintas dokumen, ketepatan semantik locator, regresi retrieval representatif, sinkronisasi TESTS dan perbaikan material; commit dan readback sebelum menutup audit. Setelah itu kembali ke maintenance tanpa antrean audit wajib. Mandat susulan pengguna (prioritas rendah): [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority), mulai hanya setelah integrasi utama cukup dan terverifikasi; bukan cakupan aktual atau penghalang penutupan audit.
 audience: AI; manusia berinteraksi melalui percakapan.
 
 ## Navigasi
@@ -14,7 +14,7 @@ audience: AI; manusia berinteraksi melalui percakapan.
 | Integrasi repo perkara | [USAGE](kb/USAGE.md) | jika integrasi |
 | Bangun/ubah KB | [AGENTS](AGENTS.md) → [FORMAT](kb/FORMAT.md) | sesuai tugas |
 | Uji/regresi | [TESTS](kb/TESTS.md) | jika validasi material |
-| Riset historis/kandidat | [BACKLOG](kb/BACKLOG.md) | jika relevan |
+| Riset historis/kandidat/susulan | [BACKLOG](kb/BACKLOG.md) | jika relevan |
 | PDF asli | [Arsip Drive](AGENTS.md#pdf-archive) | jika material |
 | Intervensi teknis manusia | `Pending.md` (jika ada) | jika terhambat |
 
