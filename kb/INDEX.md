@@ -53,6 +53,10 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Bukti elektronik](topics/acara-perdata/bukti-elektronik.md) | chat; screenshot; intersepsi; autentisitas; integritas; TTE; akses | UU ITE 5–7,11–15,30–31; MK 20/2016; PERMA dan SK 363. |
 | [Pembuktian — konsolidasi](topics/acara-perdata/pembuktian.md) | alokasi; kecukupan; matriks; 2.4 | Navigasi empat sintesis dan uji hipotetis. |
 | [Alasan perceraian](topics/keluarga/alasan-perceraian.md) | pisah rumah; meninggalkan; nafkah; KDRT; syiqaq; taklik; murtad | UU 1/1974 39; PP 9/1975 19–23; KHI 116,133–135; SEMA 1/2022 dan 3/2023; unsur, periode dan bukti. |
+| [Nafkah dan akibat perceraian](topics/keluarga/nafkah-akibat-perceraian.md) | iddah; mut'ah; madhiyah; nusyuz; mahar; ikrar; akta | UU Perkawinan, KHI, SEMA 1/2017,3/2018,2/2019; hak, jumlah, pemicu dan pelaksanaan. |
+| [Mediasi](topics/keluarga/mediasi.md) | iktikad baik; perdamaian sebagian; elektronik; akta; kerahasiaan | PERMA 1/2016,3/2022; prosedur, kesepakatan terkait perceraian, sanksi dan batas upaya hukum. |
+| [Hadhanah](topics/keluarga/hadhanah.md) | asuh; mumayyiz; akses; penyerahan; nafkah; ex officio | KHI, UU 35/2014, SEMA 1/2017,1/2025; kepentingan terbaik, hak akses, perubahan rumusan. |
+| [Perceraian — konsolidasi](topics/keluarga/perceraian.md) | navigasi 2.5; status; nafkah; mediasi; anak | Integrasi empat sintesis dan uji lintas topik. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
