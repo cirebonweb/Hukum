@@ -9,7 +9,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Status: Pengembangan pertama selesai (tahap 1–3.6), dalam cakupan dasar hukum putusan verzet, memori banding dan kebutuhan lanjutannya. Tahap 4 ditunda.**
+**Tahap aktif: 3.7 — Pendalaman kasasi perdata/PA.** Pengembangan pertama (1–3.6) tetap selesai. PK, pidana dan pengayaan di luar lingkup ditunda.
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
@@ -47,6 +47,11 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.6.b Lengkapi kekurangan material: syiqaq, BW 1320/1337–1338 dan mediasi; perluasan profesi advokat dan aturan lokal spesifik ditunda.
 - [x] 3.6.c Pembanding material dan batas MA 935/938 serta doktrin Al-Muhadzab; tidak mensyaratkan seluruh kandidat primer.
 - [x] 3.6.d [Uji kecukupan pengembangan pertama](kb/TESTS.md#first-development-acceptance): cukup untuk hukum umum dalam cakupan aktif; bukan kesetaraan semua penelitian lama. Integrasi dan pembersihan konsumen dilakukan terpisah dengan otorisasi pengguna.
+
+- [ ] 3.7.a Lengkapi sumber prosedur kasasi elektronik, formil, inzage dan biaya.
+- [ ] 3.7.b Sintesis kesalahan hukum, audit putusan banding, drafting memori/kontra dan amar.
+- [ ] 3.7.c Putusan pembanding kasasi yang material dan batas penerapan.
+- [ ] 3.7.d Uji retrieval/drafting, INDEX dan penutupan.
 
 ### Tahap 4 — Pengembangan
 - [ ] 4.1 Pidana/acara pidana menurut kebutuhan.
