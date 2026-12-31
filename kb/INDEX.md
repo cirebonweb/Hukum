@@ -60,6 +60,7 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Banding](topics/acara-perdata/banding.md) | judex facti; memori; kontra; inzage; bukti tambahan; bundel A/B; tenggang | UU 20/1947 7–15, MK 22/2022, PERMA 7/2022 28A–G, SK 363; batas kanal setelah pengiriman. |
 | [Kasasi](topics/acara-perdata/kasasi.md) | judex juris; alasan hukum; 30; 45A; memori; tenggang; amar | UU MA 14/1985 jo.5/2004 jo.3/2009, PERMA 6/2022, SK 207/2023; syarat, alasan, elektronik, batas fakta. |
 | [Upaya hukum — konsolidasi](topics/acara-perdata/upaya-hukum.md) | verzet; banding; kasasi; 2.6 | Peta pemilihan jalur dan kontrol tenggang/argumentasi. |
+| [PTA Palangka Raya 12/2025](decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md) | banding verzet; perselisihan; pisah enam bulan; de auditu; nafkah | Pembanding primer RBg, koreksi fakta dan unsur, pembatalan dua putusan, penolakan pokok; batas generalisasi. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
