@@ -175,3 +175,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-perma-elektronik-mediasi
 2026-12-31; snapshot 46a398a4339cda7dc40dda5a06b43a4bdba4482a. Audit lima sumber PERMA; peta retrieval, versi induk/perubahan, persetujuan media vs kewajiban mediasi, waktu normatif vs jadwal teknis, konflik hierarki tetap terbuka, provenance dan coverage. Semua heading lama dan ekstrak dipertahankan (satu rujukan historis tahap diganti tautan aktif). 17 tautan lokal awal; 94 setelah perubahan, 80 anchor. Path dan anchor internal diperiksa sebelum commit; tidak mengulang kolasi primer/status eksternal. Checkpoint README.
+
+
+## ai-only-audit-sources-perma-pelengkap
+2026-12-31; snapshot 814c5323e93c60173e0fed19d3a321b2bc298912. Audit lima PERMA pelengkap; kontrol arah prejudisial, prodeo vs bantuan hukum, panjar vs PNBP/amar, perlindungan PBH vs penilaian bukti, kewenangan dan tenggang SIWAS vs upaya hukum. Tambah alias dan locator editorial. Seluruh heading dan ekstrak lama dipertahankan kecuali satu rujukan historis tahap diganti jalur aktif. 2 tautan lokal awal; 43 setelah perubahan, 41 anchor; path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer/status eksternal. Seluruh 10 PERMA melewati audit terarah; checkpoint README.
