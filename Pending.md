@@ -21,5 +21,12 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | UU 1/1974 — Perkawinan | [PDF BPK](https://peraturan.bpk.go.id/Download/36382/UU_Nomor_1_Tahun_1974.pdf) | `kb/sources/uu/uu-1-1974.pdf` |
 | SEMA 1/2022 — Rumusan kamar | [Kompilasi resmi edisi 10](https://kepaniteraan.mahkamahagung.go.id/images/artikel/Buku_Kompilasi_Rapat_Pleno_Ed_10_tanpa_ttd.pdf#page=168); utamakan PDF mandiri | `kb/sources/sema/sema-1-2022.pdf` |
 | SEMA 3/2023 — Rumusan kamar | [Kepaniteraan MA](https://kepaniteraan.mahkamahagung.go.id/id/registry-news/2298-inilah-rumusan-hukum-hasil-kesepakatan-pleno-kamar-2023) | `kb/sources/sema/sema-3-2023.pdf` |
+| SEMA 1/2017 | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/) | `kb/sources/sema/sema-1-2017.pdf` |
+| SEMA 3/2018 | [Sumber resmi; utamakan PDF mandiri](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) | `kb/sources/sema/sema-3-2018.pdf` |
+| SEMA 2/2019 | [Sumber resmi; utamakan PDF mandiri](https://kepaniteraan.mahkamahagung.go.id/images/artikel/Buku-Kompilasi-Rapat-Pleno-Ed.-9.pdf) | `kb/sources/sema/sema-2-2019.pdf` |
+| PERMA 1/2016 — Mediasi | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download/dokumen) | `kb/sources/perma/perma-1-2016.pdf` |
+| PERMA 3/2022 — Mediasi elektronik | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-3-tahun-2022/download/dokumen) | `kb/sources/perma/perma-3-2022.pdf` |
+| SEMA 1/2025 | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-1-tahun-2025/download/dokumen) | `kb/sources/sema/sema-1-2025.pdf` |
+| UU 35/2014 — Perlindungan Anak | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/uu-nomor-35-tahun-2014/download/dokumen) | `kb/sources/uu/uu-35-2014.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.
