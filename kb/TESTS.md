@@ -183,3 +183,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-sema-acara
 2026-12-31; snapshot 7a3039117a975adc5fd6e2f55eb9c7187d2993ab. Readback tahap 2F tuntas: 5 sumber, 43 link, 41 anchor (28+13), nol anchor rusak; HEAD/checkpoint/TESTS cocok. Audit enam SEMA acara/keluarga; tambah locator editorial, kontrol revisi rumusan per kamar, versi, hierarki, kuasa, pembuktian verstek/syiqaq, arah prejudisial dan penyerahan tercatat. Semua heading dan bagian ekstrak lama identik termasuk transkripsi 2015 dan 2023. 6 tautan lokal awal; 68 setelah perubahan, 64 anchor. Path dan anchor internal diperiksa sebelum commit; tidak mengulang kolasi primer/status eksternal. Checkpoint README.
+
+
+## ai-only-audit-sources-sema-perkembangan
+2026-12-31; snapshot e52c42f293b05612879e54affe568ba1320b5ced. Audit tujuh SEMA rumusan kamar; kontrol revisi 2022–2023 dan 2015–2025, nafkah/hak/pembayaran, KDRT, PK putusan pidana, status BHT dan e-AC. Pertahankan anomali redaksi sumber 2025 serta batas provenance; semua heading dan bagian ekstrak lama identik. 4 tautan lokal awal; 55 setelah perubahan, 51 anchor; path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer/status eksternal. Seluruh 13 SEMA melewati audit terarah; checkpoint README.
