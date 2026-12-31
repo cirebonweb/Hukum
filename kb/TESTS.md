@@ -155,3 +155,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-pelengkap-prosedural
 2026-12-31; snapshot 7369fc83125f67be5333918d0c141a0e2afd5f50. Baca lima topik pelengkap; 111 tautan lokal awal, 86 anchor awal pada 25 dokumen tujuan tersedia. Perbaiki locator HIR, Rv, BW1917, UU PA, Buku II, PERMA prodeo dan SIWAS; tambahkan router kewenangan kuasa, ganti rujukan historis dan status arsip usang. Kontrol: kompetensi absolut/relatif vs pokok/relas; jawaban dan persetujuan pencabutan vs rekonvensi; panjar vs amar/PNBP; kuasa khusus per tindakan dan PK; SIWAS vs upaya hukum, hari kerja pengawasan vs tenggang litigasi. Pertahankan batas konflik biaya, pencabutan selama verzet, dan bukti validasi. Tidak mengulang validasi primer atau benchmark independen. Seluruh 33 topik telah melewati unit audit struktur/locator terarah; integrasi keseluruhan tetap tahap akhir. Checkpoint README.
+
+
+## ai-only-audit-sources-reglemen
+2026-12-31; snapshot d58508fbe0d8cf430f25b2853a4611d82edc1a76. Baca lima sumber reglemen; 18 tautan lokal awal dan 10 anchor awal (7 tujuan) tersedia. Tambah peta retrieval HIR/BW/KUHP lama, alias, batas edisi dan provenance; perbaiki coverage BW serta status arsip historis Rv/BW; tegaskan RBg peta sekunder dan KUHP temporal/lex mitior. Pertahankan seluruh heading lama, transkripsi HIR dan petikan yang ditandai; tidak mengulang kolasi PDF/validasi primer, autentikasi atau status hukum eksternal. Checkpoint README.

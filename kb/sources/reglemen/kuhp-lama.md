@@ -1,8 +1,20 @@
 # KUHP lama (WvS) — ekstrak historis
 identity: WvS sebagaimana berlaku via UU1/1946 jo.73/1958.
 origin: [kompilasi Biro Hukum dan Humas BUA MA](https://jdih.mahkamahagung.go.id/download-file-satker/kitab-undang-undang-hukum-pidana).
-version: sebelum 2 Januari 2026 dengan perubahan material menurut tanggal; hukum sesudahnya lihat KUHP Nasional dan UU1/2026, lex mitior.
+version: rezim historis sebelum 2 Januari 2026; untuk perbuatan lama dan pemeriksaan setelah perubahan, uji lex mitior konkret dan aturan peralihan, bukan memilih versi hanya menurut tanggal laporan/putusan. [KUHP Nasional](../uu/uu-1-2023.md#temporal) jo. [UU 1/2026](../uu/uu-1-2026.md#temporal).
 coverage: parafrasa bagian material dari PDF web; unduh biner 403; bukan naskah konsolidasi resmi.
+aliases: KUHP lama; WvS; Wetboek van Strafrecht; UU 1/1946; UU 73/1958.
+
+## retrieval-map
+| Isu historis | Locator |
+|---|---|
+| Penyertaan dan pembantuan | [55–58](#pasal-55-58) |
+| Aduan dan daluwarsa | [74–81](#pasal-74-81) |
+| Keterangan palsu bersumpah | [242](#pasal-242) |
+| Pemalsuan surat dan keterangan akta | [263–268](#pasal-263-268) |
+| Penggelapan, penipuan, alamat palsu, hubungan keluarga | [372,378,393bis dan rujukan 367/376/394](#pasal-372-378-393bis) |
+Peta ekstrak historis, bukan tabel persamaan nomor KUHP baru. [Kesaksian palsu/pemalsuan](../../topics/lintas/kesaksian-palsu-dan-pemalsuan-bukti.md), [pelaporan/daluwarsa](../../topics/lintas/pelaporan-daluwarsa-perlindungan.md) mengendalikan penerapan lintas rezim. Semua bagian berupa parafrasa; cek teks sumber jika redaksi literal menentukan.
+
 ## pasal-55-58
 55(1)1 langsung, menyuruh melakukan, turut serta; 55(1)2 sengaja menganjurkan melalui pemberian/janji, penyalahgunaan kekuasaan/martabat, kekerasan/ancaman/penyesatan, kesempatan/sarana/keterangan; (2) terbatas perbuatan sengaja dianjurkan dan akibat. 56 sengaja membantu saat perbuatan atau memberi kesempatan/sarana/keterangan; 57 maksimum dikurangi 1/3, mati/seumur hidup maks15 tahun, tambahan sama, hanya tindakan sengaja dibantu dan akibat; 58 sifat pribadi individual.
 ## pasal-74-81

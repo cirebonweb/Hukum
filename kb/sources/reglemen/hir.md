@@ -6,6 +6,24 @@ coverage: ekstrak tematik/parafrasa Pasal 118,121–129,132a–138 (terpilih),16
 pdf: [arsip PDF Google Drive](https://drive.google.com/file/d/1FmJ2cypQbydYUAQWk-X-H-tpUaqcySMz/view) — hash blob Git 51c5aa1d1bc52555a187cc036d4aa60dff37af36 cocok dengan unggahan pengguna; 27 halaman ditelaah melalui lapisan teks.
 archive-integrity: SHA-256 67fe3aafa866a18711396fc066e96b79e943018ef07838da694aa27eaef3722e; 239233 byte; Git blob SHA-1 51c5aa1d1bc52555a187cc036d4aa60dff37af36 (salinan historis identik pada commit 72446035dab6e82de5decd6e2faaefb8f65f8dbf); verifikasi silang 31 Desember 2026. Identitas file, bukan validasi substansi.
 related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
+aliases: HIR; RIB; IR; Herzien Inlandsch Reglement; S. 1941-44; hukum acara perdata Jawa/Madura.
+
+## retrieval-map
+Peta editorial AI (bukan norma baru). Gunakan ringkasan untuk retrieval; jika perlu kutipan literal, pilih heading `-teks` yang tersedia dan baca catatan edisi. Parafrasa tidak menggantikan redaksi autentik.
+
+| Isu/pasal | Ringkasan atau kontrol | Transkripsi/petikan yang tersedia |
+|---|---|---|
+| 118 forum | [118](#pasal-118) | [118](#pasal-118-teks) |
+| 121–123 pendaftaran, panggilan, kuasa | [121–122](#pasal-121-122), [123](#pasal-123-125) | [121](#pasal-121-teks), [122](#pasal-122-teks), [123](#pasal-123-teks) |
+| 124–129 gugur, verstek, panggilan ulang, verzet | [124–125](#pasal-123-125), [126](#pasal-126), [127](#pasal-127), [128](#pasal-128), [129](#pasal-129) | [124](#pasal-124-teks), [125](#pasal-125-teks), [126](#pasal-126-teks), [127](#pasal-127-teks), [128](#pasal-128-teks), [129](#pasal-129-teks) |
+| 132a–138 rekonvensi, eksepsi, dokumen | [132a–b](#pasal-132a-132b), [133–135](#pasal-133-135), [136](#pasal-136), [137–138](#pasal-137-138), [138 pemalsuan](#pasal-138-pemalsuan) | [133](#pasal-133-teks), [134](#pasal-134-teks), [135](#pasal-135-teks), [136](#pasal-136-teks) |
+| 139–152 saksi | [139–152](#pasal-139-152) | [petikan 145–152](#petikan-145-152) (lapisan teks, bukan kolasi visual) |
+| 162–176 beban dan jenis bukti | [kontrol 162–174](#pembuktian-kontrol-2-4-a), [163](#pasal-163), [164–176](#pasal-164-176) | [163](#pasal-163-teks), heading `pasal-164-teks` sampai `pasal-176-teks` pada [transkripsi](#transkripsi-pelengkap-batch-a) |
+| 178–186 amar, biaya, BAS | [178–179](#pasal-178-179), [biaya](#pasal-121-4-160-181-183), [kontrol biaya](#biaya-locator), [184–186](#pasal-184-186) | Parafrasa terpilih |
+| 196–197 teguran dan sita | [196–197](#pasal-196-197) | Parafrasa terpilih |
+| 388–391 penyampaian dan hitung hari | [388–389](#pasal-388-389), [390](#pasal-390), [391](#pasal-391) | [388](#pasal-388-teks), [389](#pasal-389-teks), [390](#pasal-390-teks), [391](#pasal-391-teks) |
+
+Kontrol edisi: [batas-edisi](#batas-edisi), [catatan kolasi](#catatan-kolasi-pelengkap). Pasal 138 pemalsuan memakai edisi pembanding PDF 62–63, bukan pagination arsip 27 halaman. Untuk PA dan elektronik baca [UU PA 54](../uu/uu-7-1989.md#pasal-54-55), [pemanggilan](../../topics/acara-perdata/pemanggilan.md), [pembuktian](../../topics/acara-perdata/pembuktian.md), [upaya hukum](../../topics/acara-perdata/upaya-hukum.md). RBg bukan substitusi nomor pasal: [peta terbatas](rbg.md#mapping).
 
 ## pasal-118
 Hlm. 3. Parafrasa: (1) forum umum gugatan di PN tempat diam tergugat, jika tidak diketahui di tempat tinggal sebenarnya. (2) beberapa tergugat berbeda daerah hukum: pilihan tempat salah seorang tergugat; bila debitur utama dan penanggung, forum debitur utama sesuai rumusan. (3) bila tempat diam dan tempat tinggal sebenarnya tidak diketahui atau orangnya tidak dikenal, forum penggugat/salah seorang penggugat; untuk barang tetap, forum letak barang menurut rumusan ayat. (4) domisili pilihan dalam akta dapat menjadi forum sesuai ayat. Ketentuan khusus dapat menyimpangi forum umum.
@@ -14,7 +32,7 @@ Hlm. 3. Parafrasa: (1) forum umum gugatan di PN tempat diam tergugat, jika tidak
 Hlm. 3–4. Parafrasa 121(1)–(3): setelah registrasi, ketua menetapkan hari/jam, memerintahkan panggilan para pihak; panggilan tergugat disertai salinan gugatan dan informasi dapat menjawab tertulis; perintah dicatat pada register dan gugatan. Pasal 122: pertimbangkan jarak tempat diam/tinggal; minimum tiga hari kerja antara panggilan dan persidangan, kecuali perkara benar-benar perlu segera diperiksa dan disebut dalam surat perintah. Petikan inti: “tidak boleh kurang dari tiga hari kerja”. Bukan dasar untuk mengabaikan tenggang khusus perkara atau jalur modern.
 
 ## pasal-123-125
-Hlm. 4. Parafrasa: 123(1) pihak dapat diwakili berdasarkan kuasa khusus; (3) pengadilan dapat memerintahkan hadir pribadi. 124: ketidakhadiran penggugat/wakil setelah panggilan sah dapat berakibat gugur dengan biaya dan hak mengajukan kembali setelah membayar biaya tersebut. 125(1): ketidakhadiran tergugat/wakil setelah panggilan sah memungkinkan verstek, kecuali gugatan nyata melawan hak atau tanpa alasan; (2) jika ada eksepsi kompetensi dalam jawaban, putus eksepsi dahulu setelah mendengar penggugat; (3) putusan yang menerima tuntutan diberitahukan atas perintah ketua kepada terhukum beserta hak perlawanan menurut 129; (4) panitera mencatat petugas pemberitahuan. Rincian verzet pada 2.2.
+Hlm. 4. Parafrasa: 123(1) pihak dapat diwakili berdasarkan kuasa khusus; (3) pengadilan dapat memerintahkan hadir pribadi. 124: ketidakhadiran penggugat/wakil setelah panggilan sah dapat berakibat gugur dengan biaya dan hak mengajukan kembali setelah membayar biaya tersebut. 125(1): ketidakhadiran tergugat/wakil setelah panggilan sah memungkinkan verstek, kecuali gugatan nyata melawan hak atau tanpa alasan; (2) jika ada eksepsi kompetensi dalam jawaban, putus eksepsi dahulu setelah mendengar penggugat; (3) putusan yang menerima tuntutan diberitahukan atas perintah ketua kepada terhukum beserta hak perlawanan menurut 129; (4) panitera mencatat petugas pemberitahuan. Rincian [verzet](../../topics/acara-perdata/verzet.md).
 
 ## pasal-126
 Hlm. PDF 4–5 (indeks 3–4), visual diperiksa 31 Desember 2026. Parafrasa: dalam keadaan Pasal 124 atau 125, sebelum memutus, pengadilan boleh memerintahkan panggilan ulang pihak absen ke sidang lain. Pemberitahuan jadwal dalam sidang kepada pihak hadir berfungsi sebagai panggilan baginya. Diskresi ini bukan kewajiban dua panggilan pada setiap perkara.
