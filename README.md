@@ -11,6 +11,8 @@ Antarmuka pengguna adalah percakapan dengan AI, bukan pembacaan file repository.
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
+**Pemeliharaan sementara:** [Audit-PDF.md](Audit-PDF.md) bila tersedia, hanya antrean kekurangan material. Selesaikan unit terbuka secara otomatis tanpa audit ulang atau izin per batch; audit bukan penghalang penggunaan pengetahuan yang sudah cukup. Setelah antrean material selesai, lanjutkan tahap aktif.
+
 **Tahap aktif: 3.7 — Pendalaman kasasi perdata/PA.** Pengembangan pertama (1–3.6) tetap selesai. PK, pidana dan pengayaan di luar lingkup ditunda.
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
