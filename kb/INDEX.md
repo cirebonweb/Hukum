@@ -89,3 +89,4 @@ Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.m
 |---|---|---|
 | [Kesaksian palsu dan pemalsuan bukti](topics/lintas/kesaksian-palsu-dan-pemalsuan-bukti.md) | sumpah palsu, surat/akta palsu, manipulasi elektronik, penyertaan, penyuruh, penganjur | KUHP lama/baru, UU1/2026, ITE, MK118/2022; unsur, temporal, batas pembuktian perdata. |
 | [Hubungan perdata–pidana](topics/lintas/hubungan-perdata-pidana.md) | prejudicial geschil, pidana paralel, penangguhan, putusan inkracht, BW1918, HIR138 | PERMA1/1956, SEMA4/1980, BW1917–1920; batas, arah penangguhan dan efek putusan. |
+| [Peninjauan kembali](topics/acara-perdata/peninjauan-kembali.md) | PK, kebohongan, tipu muslihat, bukti palsu, novum, 180 hari, sumpah | UU MA67–77; Surat835/2025, SEMA5/2021, Buku II2026, konflik prosedur dan pembanding MA7 PK/TUN/2023. |

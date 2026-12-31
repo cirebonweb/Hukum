@@ -1,0 +1,25 @@
+# PK perdata/PA — kebohongan, tipu muslihat, kepalsuan dan novum
+scope: perceraian/bukti, bukan PK pidana.
+sources: [UU MA66–69](../../sources/uu/uu-14-1985.md#pasal-66-69-pk), [70–77](../../sources/uu/uu-14-1985.md#pasal-70-77-pk), [SEMA5/2021](../../sources/sema/sema-5-2021.md#kamar-perdata-pk-pidana), [Surat835/2025](../../sources/surat-pan/surat-pan-835-2025.md#dua-pemicu), [735/2024](../../sources/surat-pan/surat-pan-735-2024.md#pk-formalitas), [Buku II PA2026](../../sources/sk-kma/sk-kma-159-2026.md#pk-perdata-agama-4).
+## tahap-dan-objek
+PK luar biasa terhadap inkracht; sebelum inkracht pertahankan verzet/banding/kasasi yang tersedia. Laporan pidana tidak menghidupkan tenggang biasa. Pastikan objek, inkracht, pemberitahuan, akta cerai/ikrar, pihak/kuasa khusus dan riwayat PK. PK tidak menunda eksekusi atau mengubah status perkawinan (66(2)); jika dikabulkan baca amar dan akibat administratif khusus.
+## pilihan-alasan-dan-pemicu
+| Pasal67 | Bukti dan hubungan | Pemicu 180 hari |
+|---|---|---|
+| a kebohongan/tipu muslihat | tindakan/pernyataan lawan menyesatkan putusan, diketahui setelah putusan, material terhadap ratio | tanggal pengetahuan aktual, sumpah/BA Surat835 |
+| a bukti dinyatakan palsu | bukti dasar putusan, putusan pidana inkracht dengan amar membuktikan perbuatan terkait langsung, identitas bukti | putusan pidana inkracht DAN pemberitahuan |
+| b novum | surat menentukan telah ada tetapi tak ditemukan saat pemeriksaan, bukan dibuat sesudah | tanggal ditemukan di bawah sumpah, disahkan |
+| c/d/f | ultra petita, tuntutan tidak diputus tanpa alasan, kekhilafan/kekeliruan nyata | inkracht dan pemberitahuan putusan |
+| e | putusan bertentangan dengan syarat pihak, soal, dasar, tingkat | inkracht dan pemberitahuan putusan terakhir |
+Putusan pidana baru terbit sesudah perdata mungkin relevan a tetapi tidak otomatis novum b (SEMA5/2021 B.1.a.2 sudah ada saat pemeriksaan pertama dan tidak ditemukan). Bukti lama yang sudah dinilai atau dokumen baru bukan otomatis novum. Salinan resmi baru atas bukti lama: uji keberadaan asal, keterhalangan menemukan dan materialitas.
+## beban-dan-materialitas
+Beban pemohon: alasan, identitas bukti, kronologi pengetahuan/penemuan, autentisitas, tenggang dan pengaruh ratio/amar. Rantai: pernyataan/tindakan → bukti tertentu → ratio yang memakai → bukti ketidakbenaran → alasan67 → akibat pada amar. Jika bukti independen cukup, satu kepalsuan sampingan mungkin tak menentukan. Kontradiksi/lupa/tuduhan/LP saja tidak membuktikan tipu atau sumpah palsu. Saksi pihak ketiga tidak otomatis disuruh lawan; untuk cabang kebohongan lawan uji atribusi, penggunaan, kaitan material. Putusan pidana saksi yang membuktikan bukti palsu dapat diuji pada cabang kedua, bukan bukti semua dalil lawan kejahatan.
+## kontrol-prosedural-2025-2026
+Surat835 memberi dua pemicu dan sumpah/BA tanggal pengetahuan. Buku II PA2026 cetak634 j–n meminta putusan pidana inkracht menyatakan kebohongan/tipu dan sumpah hari pengajuan; ini ketegangan administratif nyata terhadap dua alternatif UU. Jangan anggap seluruh kebohongan selalu wajib/tidak pernah perlu pidana. Pertahankan tenggang pengetahuan, ajukan sesuai UU dengan sumpah/BA, minta klarifikasi tertulis pengaju jika tanpa pidana; jangan menunggu pidana dan menyangka tenggang otomatis baru. Tidak menjamin penerimaan. UU MA72(2) jawaban a/b 30 hari, SK207/Buku II14 hari; amankan 14, jika kanal ditutup dokumentasikan dan minta penerimaan resmi pengaju, bukan surat langsung ke MA.
+## pengajuan-dan-berkas
+Via pengadilan pertama (PA), SIP/administrasi PTSP bagi nonpengguna. Memori wajib saat pengajuan, tidak menyusul14 hari seperti kasasi. Kuasa khusus, putusan, bukti inkracht/pemberitahuan, akta cerai jika terbit, memori, tanggal pengajuan/lunas, dokumen dasar asli/elektronik, sumpah/BA; untuk pidana salinan resmi, finalitas/pemberitahuan dan amar/ratio mengenai bukti sama. Ajukan dan bayar sebelum akhir jam kerja untuk aman terhadap PERMA, juknis23.59 tidak memperpanjang semua batas; Hari kalender dan hari terakhir libur lihat SK207. Inzage7 Hari: periksa A/B, BAS/relas/bukti/memori, tanggapi kekurangan resmi. Pengaju uji formil dan kelengkapan, majelis MA materiil; sumpah/pencocokan bukan pengesahan novum. MA 73 dapat meminta pemeriksaan tambahan/penyidik, bukan hak sidang ulang.
+## satu-kali-dan-akibat
+PK sekali, pengecualian terbatas dua putusan bertentangan SEMA10/2009 jo4/2016 serta3/2018, bukan pengajuan ulang karena bukti baru. Jika dicabut tak dapat diajukan kembali. Bedakan NO formil, penolakan pokok dan dikabulkan (batal lalu MA periksa/putus sendiri Pasal74). Pengajuan PK sendiri dan putusan pidana tidak otomatis membatalkan status atau menunda pelaksanaan.
+## pembanding
+[MA7 PK/TUN/2023](../../decisions/ma/7-pk-tun-2023.md): putusan pidana mengenai bukti berbeda tidak serta merta meniadakan hak perdata. Pembanding struktural identitas/materialitas, bukan preseden langsung prosedur PA. Jangan menyatakan konflik administratif 2026 sudah diselesaikan putusan.
+validation: verified-for-scope; 2026-12-31; sumber primer material, keterbatasan praktik dicatat.
