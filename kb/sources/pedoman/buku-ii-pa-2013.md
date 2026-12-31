@@ -23,3 +23,14 @@ II.B.1.i angka 1–7, PDF reproduksi hlm. 81 (indeks 80), visual diperiksa 31 De
 
 ## rekonvensi-m
 II.B.1.m angka 1–6, PDF reproduksi hlm. 86–87, visual hlm. 87 diperiksa. Tuntutan balik mengikuti pengecualian HIR 132a, diajukan dalam jawaban paling lambat sebelum pembuktian, tidak pertama kali di banding, umumnya diputus bersama konvensi, harus berkaitan. Angka 6: rekonvensi tidak dilanjutkan apabila konvensi dicabut. Bedakan dari penolakan pokok konvensi dan dari penolakan permohonan pencabutan. [HIR](../reglemen/hir.md#pasal-132a-132b); [pencabutan](../../topics/acara-perdata/pencabutan-gugatan.md#counterclaim).
+
+## retrieval-control-2j
+Analisis AI; pedoman historis, bukan undang-undang. Untuk tindakan sejak 19 Agustus 2026 gunakan [diktum SK KMA 159/2026](../sk-kma/sk-kma-159-2026.md#diktum) dan bagian relevan; untuk tindakan sebelumnya uji aturan yang berlaku saat tindakan.
+| Isu | Edisi 2013 | Edisi 2026 dan kontrol |
+|---|---|---|
+| Tenggang verzet | [1–8](#verzet-1-8), cabang nonpribadi | [a–i](../sk-kma/sk-kma-159-2026.md#verzet-a-i); HIR 129/391 tetap mengendalikan |
+| Banding bersamaan | [10–12](#verzet-10-12), perlawanan diperlakukan sebagai banding | [j–m](../sk-kma/sk-kma-159-2026.md#verzet-j-m), banding penggugat gugur; konflik dengan UU 20/1947 Pasal 8 jangan dihapus lewat pedoman |
+| Eksepsi | [d–e](#kewenangan-d-e), anomali contoh NO | [8](../sk-kma/sk-kma-159-2026.md#eksepsi-8), bedakan sela dan akhir |
+| Pencabutan | [i](#pencabutan-i) | [5](../sk-kma/sk-kma-159-2026.md#pencabutan-5), SIP/sidang dan respons setelah jawaban |
+| Rekonvensi | [m](#rekonvensi-m) | [9](../sk-kma/sk-kma-159-2026.md#rekonvensi-9), kaidah konvensi dicabut tetap ada |
+Pisahkan contoh amar dari norma biaya UU PA 89; jangan menerapkan contoh tanggal yang cacat sebagai rumus tenggang. Perbedaan pedoman bukan bukti perubahan UU atau pemberlakuan surut. Validasi 2J: perbandingan locator dan substansi pada ekstrak lokal 2013/2026; reproduksi 2013 bukan cetakan autentik, kolasi visual terdahulu tidak diulang.
