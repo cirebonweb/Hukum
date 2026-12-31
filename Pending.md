@@ -28,5 +28,9 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | PERMA 3/2022 — Mediasi elektronik | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-3-tahun-2022/download/dokumen) | `kb/sources/perma/perma-3-2022.pdf` |
 | SEMA 1/2025 | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-1-tahun-2025/download/dokumen) | `kb/sources/sema/sema-1-2025.pdf` |
 | UU 35/2014 — Perlindungan Anak | [Sumber resmi; utamakan PDF mandiri](https://jdih.mahkamahagung.go.id/legal-product/uu-nomor-35-tahun-2014/download/dokumen) | `kb/sources/uu/uu-35-2014.pdf` |
+| UU 5/2004 — Perubahan UU MA | [PDF BPK](https://peraturan.bpk.go.id/Download/30172/UU%20Nomor%205%20Tahun%202004.pdf) | `kb/sources/uu/uu-5-2004.pdf` |
+| UU 3/2009 — Perubahan kedua UU MA | [JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/uu-nomor-3-tahun-2009/detail) | `kb/sources/uu/uu-3-2009.pdf` |
+| PERMA 6/2022 | [PDF JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-6-tahun-2022/download/dokumen) | `kb/sources/perma/perma-6-2022.pdf` |
+| SK KMA 207/2023 | [JDIH MA](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-207kmaskhk2x2023/detail) | `kb/sources/sk-kma/sk-kma-207-2023.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.
