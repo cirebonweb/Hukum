@@ -1,7 +1,7 @@
 # Penalaran putusan — audit dan koreksi pertimbangan
 scope: perdata PA/HIR; verstek, verzet, banding; kasasi sebatas kesalahan hukum. Sintesis analitis, bukan rumusan norma baru.
 ## method
-Dasar kewajiban alasan dan dasar hukum: [UU PA 62](../../sources/uu/uu-7-1989.md#pasal-62-65), [UU 48/2009 50,53](../../sources/uu/uu-48-2009.md#pasal-50-53). [Banding](banding.md) memeriksa ulang fakta dan hukum; [kasasi](kasasi.md) tidak menjadi pemeriksaan fakta ketiga.
+Dasar kewajiban alasan dan dasar hukum: [UU PA 62](../../sources/uu/uu-7-1989.md#pasal-62-65), [60A (sisipan 2009)](../../sources/uu/uu-50-2009.md#pasal-60a-60c), [UU 48/2009 50,53](../../sources/uu/uu-48-2009.md#pasal-50-53). [Banding](banding.md) memeriksa ulang fakta dan hukum; [kasasi](kasasi.md) tidak menjadi pemeriksaan fakta ketiga.
 Untuk setiap dalil: identifikasi unsur hukum → siapa menanggung risiko tidak terbukti → locator dalil dan bantahan → sumber pengetahuan tiap saksi/dokumen → proposisi yang benar-benar didukung → temuan hakim → inferensi dan norma → dampak pada amar. Pisahkan kekeliruan menentukan fakta, salah alokasi beban, lompatan inferensi, salah norma, dan cacat prosedur. Keberatan material adalah yang bila dibenarkan dapat mengubah hasil atau kesempatan pembelaan; tidak setiap kekurangan redaksi mengubah amar. Uji alasan alternatif yang tetap dapat menopang amar.
 ## comparison
 | Isu | Pembanding dan batas |

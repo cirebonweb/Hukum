@@ -11,16 +11,6 @@ Tujuan: kecukupan pengetahuan operasional dalam cakupan README, bukan kesempurna
 
 ## Antrean
 
-### Batch D — UU Peradilan Agama
-
-Periksa naskah asli dan kedua UU perubahan secara terpisah; bedakan ketentuan yang diganti, ditambah dan tetap. Prioritas 54–55,60A–62,65–76,81–89.
-
-| PDF | Markdown pasangan |
-|---|---|
-| [uu-7-1989.pdf — Drive](https://drive.google.com/file/d/1fuP2J9urgccHxBSDa2XGn17Y7-Dq4Xqa/view) | [kb/sources/uu/uu-7-1989.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/uu/uu-7-1989.md) |
-| [uu-3-2006.pdf — Drive](https://drive.google.com/file/d/1r7KOIiOB1SJQxsJyeZFoowZgxgZFHyQx/view) | [kb/sources/uu/uu-3-2006.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/uu/uu-3-2006.md) |
-| [uu-50-2009.pdf — Drive](https://drive.google.com/file/d/1KLq24kzYSSrSc9wE8NcqAGLcDrhE030c/view) | [kb/sources/uu/uu-50-2009.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/uu/uu-50-2009.md) |
-
 ### Batch E — Kewenangan dan hierarki norma
 
 Periksa khususnya Pasal 7–8 UU 12/2011 dan Pasal 79 beserta penjelasan UU MA. Jangan konsolidasikan perubahan yang tidak terdapat pada PDF tanpa label dan sumber.
