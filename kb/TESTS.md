@@ -139,3 +139,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-pemanggilan
 2026-12-31; snapshot 371b0bef78331cb6c55d1f7ef2c9f6aa441df21c. Empat topik pemanggilan diperiksa per bagian, struktur dan hubungan lokal; 192 tautan lokal awal menuju path tersedia, 161 rujukan ber-anchor awal cocok dengan heading tujuan (25 dokumen tujuan). Perbaikan: locator pasal yang sebelumnya menggabungkan beberapa bagian, referensi nomor tahap historis menjadi link topik aktual, status arsip PDF dirujuk ke sumber kanonis. Pertahankan norma, batas, anchor lama, serta kontrol pemilihan kanal, penerima, tenggang, penerusan dokumen dan hak tanggapan. Tidak mengulang validasi primer atau pengujian perkara aktual. Checkpoint README.
+
+
+## ai-only-audit-verstek-verzet
+2026-12-31; snapshot 19d8c1b4cef2a7f3b59645eeaa851c5f7169fcd5. Baca empat topik verstek/verzet dan akta cerai, cek 124 tautan lokal awal dan 96 rujukan ber-anchor (28 dokumen tujuan), seluruh path dan anchor awal tersedia. Perbaiki locator HIR125/126/129/390, PP26/27, UU PA81/84, SEMA penerima pengganti, mediasi dan Buku II. Tambahkan routing akta cerai dan iktikad baik pada konsolidasi; pisahkan absensi awal dari absensi verzet; ganti rujukan tahap dan Pending historis dengan jalur kanonis. Pertahankan konflik tenggang nonpribadi/status dan banding bersamaan sebagai batas pengetahuan, tidak menetapkan resolusi baru. Tidak mengulang validasi primer. Checkpoint README.
