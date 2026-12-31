@@ -2,7 +2,7 @@
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI.
 state: maintenance; pengembangan awal dan irisan perdata–pidana selesai dalam batas cakupan.
-active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; seluruh topics selesai untuk audit struktur/locator terarah (33/33); Tahap 2A–2H reglemen, seluruh UU, PERMA dan SEMA selesai (48/61 sumber; total 81/108); berikutnya Tahap 2I sources/sk-kma dan surat-pan (sk-kma-159-2026, sk-kma-207-2023, sk-kma-275-2026, sk-kma-363-2022, surat-pan-735-2024, surat-pan-835-2025), lalu 2J sumber tersisa, decisions, integrasi. Bukan audit ulang seluruh sumber primer. Setelah selesai kembali ke maintenance tanpa antrean wajib.
+active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; seluruh topics selesai untuk audit struktur/locator terarah (33/33); Tahap 2A–2I reglemen, UU, PERMA, SEMA, SK KMA dan Surat Panitera selesai (54/61 sumber; total 87/108); berikutnya Tahap 2J sources tersisa (pp/pp-5-2019, pp/pp-9-1975, inpres/inpres-1-1991, khi/khi-buku-i, pedoman/buku-ii-pa-2013, literatur/de-auditu-ma, literatur/fotokopi-ma), decisions, integrasi. Bukan audit ulang seluruh sumber primer. Setelah selesai kembali ke maintenance tanpa antrean wajib.
 audience: AI; manusia berinteraksi melalui percakapan.
 
 ## Navigasi

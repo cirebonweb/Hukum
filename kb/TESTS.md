@@ -187,3 +187,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-sema-perkembangan
 2026-12-31; snapshot e52c42f293b05612879e54affe568ba1320b5ced. Audit tujuh SEMA rumusan kamar; kontrol revisi 2022–2023 dan 2015–2025, nafkah/hak/pembayaran, KDRT, PK putusan pidana, status BHT dan e-AC. Pertahankan anomali redaksi sumber 2025 serta batas provenance; semua heading dan bagian ekstrak lama identik. 4 tautan lokal awal; 55 setelah perubahan, 51 anchor; path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer/status eksternal. Seluruh 13 SEMA melewati audit terarah; checkpoint README.
+
+
+## ai-only-audit-sources-sk-surat-pan
+2026-12-31; snapshot d482eed75ba745a847c861314983c937aa20a951. Audit enam SK KMA/Surat Panitera; peta editorial, kontrol hierarki dan temporal, versi Buku II, tenggang normatif vs jadwal/kanal, tarif berdasarkan tanggal akta, formil vs materiil PK, dua pemicu dan anomali footnote. Heading dan ekstrak lama dipertahankan kecuali dua rujukan tahap historis diganti jalur aktif. 15 tautan lokal awal; 88 setelah perubahan, 77 anchor; path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer/status eksternal. Checkpoint README.
