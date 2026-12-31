@@ -47,3 +47,10 @@ PRESIDEN REPUBLIK INDONESIA
 ttd
 
 SOEHARTO
+
+## retrieval-control-2j
+Analisis AI; bukan bagian diktum. Alias: Inpres KHI, penyebarluasan, KMA 154/1991, kedudukan KHI.
+- [Konsiderans](#konsiderans) menjelaskan latar dan fungsi pedoman; [diktum](#diktum) menginstruksikan Menteri Agama untuk menyebarluaskan tiga buku, bukan menetapkan ulang setiap pasal sebagai norma setingkat UU/PP. Bedakan adresat instruksi dari pengguna KHI (instansi pemerintah dan masyarakat).
+- Untuk substansi perkawinan buka [KHI Buku I](../khi/khi-buku-i.md), untuk tindak lanjut lihat [KMA 154/1991](../khi/khi-buku-i.md#kma-154-1991). Jangan mengutip pasal KHI seolah-olah pasal Inpres. Kedudukan formal Inpres tidak meniadakan fungsi KHI sebagai rujukan materiil PA; uji UU/PP, kewenangan, penafsiran dan praktik sesuai isu.
+- Temporal: tanggal lokakarya 1988, instruksi 10 Juni 1991 dan edisi reproduksi 2018 adalah peristiwa berbeda; edisi reproduksi tidak membuktikan perubahan norma.
+- Validasi 2J: routing atas teks lokal; transkripsi visual dan identitas arsip terdahulu dipertahankan, tidak dilakukan autentikasi baru.
