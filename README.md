@@ -9,7 +9,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 3.6 — Kelengkapan substantif migrasi pengetahuan hukum.** Tahap 1–3.5 selesai untuk cakupan awal; penutupan migrasi menunggu kesetaraan materi umum yang masih diperlukan dari bank hukum terdahulu. Tahap 4 ditunda.
+**Tahap aktif: 3.6 — Kelengkapan substantif migrasi pengetahuan hukum.** Tahap 1–3.5 selesai untuk cakupan awal; penutupan pengembangan pertama menunggu kecukupan dasar hukum putusan verzet, memori banding aktual dan kebutuhan lanjutan banding/kasasi dalam cakupan perkara. Tahap 4 ditunda.
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
@@ -43,10 +43,10 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.4 [Panduan penggunaan repo Hukum](kb/USAGE.md): retrieval, drafting, eskalasi, privasi dan batas migrasi.
 - [x] 3.5 [Serah terima cakupan migrasi](kb/USAGE.md#handoff-3-5); penghubungan/penghapusan materi lama repo 4135 tidak dilakukan dan memerlukan otorisasi tersendiri.
 
-- [ ] 3.6.a Lengkapi administrasi banding elektronik (tenggang, pembayaran, inzage).
-- [ ] 3.6.b Lengkapi syiqaq, kewenangan surat desa, profesi advokat, dan kesepakatan mediasi/perjanjian.
-- [ ] 3.6.c Konsolidasi pembanding putusan dan provenance hukum umum yang belum terakomodasi; tandai batas sumber tanpa mengarang ratio.
-- [ ] 3.6.d Uji kesetaraan substantif seluruh kaidah lama; nyatakan kesiapan penghapusan bank hukum konsumen tanpa kehilangan materi unik. Jangan memindahkan informasi privat atau mengubah repo konsumen pada tahap ini.
+- [x] 3.6.a Administrasi banding elektronik: tenggang, pembayaran, inzage (sumber dan sintesis lokal).
+- [ ] 3.6.b Lengkapi kekurangan material berdasarkan dasar hukum putusan verzet dan memori banding aktual; syiqaq telah ditambahkan. Profesi advokat dan pengayaan yang tidak material ditunda.
+- [ ] 3.6.c Konsolidasi pembanding dan provenance yang digunakan atau material bagi evaluasi banding; kandidat lain ditunda.
+- [ ] 3.6.d Uji kesiapan retrieval hukum bagi putusan verzet, memori banding dan kebutuhan lanjutannya, tanpa bank hukum paralel. Tidak mensyaratkan migrasi semua penelitian lama. Pertahankan informasi privat di repo konsumen; penghapusan duplikasi hanya setelah rujukan pengganti memadai.
 
 ### Tahap 4 — Pengembangan
 - [ ] 4.1 Pidana/acara pidana menurut kebutuhan.
