@@ -179,3 +179,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-perma-pelengkap
 2026-12-31; snapshot 814c5323e93c60173e0fed19d3a321b2bc298912. Audit lima PERMA pelengkap; kontrol arah prejudisial, prodeo vs bantuan hukum, panjar vs PNBP/amar, perlindungan PBH vs penilaian bukti, kewenangan dan tenggang SIWAS vs upaya hukum. Tambah alias dan locator editorial. Seluruh heading dan ekstrak lama dipertahankan kecuali satu rujukan historis tahap diganti jalur aktif. 2 tautan lokal awal; 43 setelah perubahan, 41 anchor; path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer/status eksternal. Seluruh 10 PERMA melewati audit terarah; checkpoint README.
+
+
+## ai-only-audit-sources-sema-acara
+2026-12-31; snapshot 7a3039117a975adc5fd6e2f55eb9c7187d2993ab. Readback tahap 2F tuntas: 5 sumber, 43 link, 41 anchor (28+13), nol anchor rusak; HEAD/checkpoint/TESTS cocok. Audit enam SEMA acara/keluarga; tambah locator editorial, kontrol revisi rumusan per kamar, versi, hierarki, kuasa, pembuktian verstek/syiqaq, arah prejudisial dan penyerahan tercatat. Semua heading dan bagian ekstrak lama identik termasuk transkripsi 2015 dan 2023. 6 tautan lokal awal; 68 setelah perubahan, 64 anchor. Path dan anchor internal diperiksa sebelum commit; tidak mengulang kolasi primer/status eksternal. Checkpoint README.
