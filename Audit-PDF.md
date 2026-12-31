@@ -11,17 +11,6 @@ Tujuan: kecukupan pengetahuan operasional dalam cakupan README, bukan kesempurna
 
 ## Antrean
 
-### Batch C — Persidangan elektronik
-
-SEMA 1/2023: bandingkan semua angka 1–13 dan penutup. PERMA: cek versi asli vs perubahan, khususnya definisi, Pasal 15–18,20–22,26,28A–G. SK 363: cek diktum dan locator lampiran, khususnya panggilan, pemberitahuan, verzet/banding dan persidangan elektronik.
-
-| PDF | Markdown pasangan |
-|---|---|
-| [sema-1-2023.pdf — Drive](https://drive.google.com/file/d/17nFRKp_Y6QQb-_vpc-a0_2uC6L_A0f9h/view) | [kb/sources/sema/sema-1-2023.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/sema/sema-1-2023.md) |
-| [perma-1-2019.pdf — Drive](https://drive.google.com/file/d/1wjZEENza7VsWPCroUOvC8m4nUwgnNSLf/view) | [kb/sources/perma/perma-1-2019.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/perma/perma-1-2019.md) |
-| [perma-7-2022.pdf — Drive](https://drive.google.com/file/d/1kb7uM31F4Ueewh-ysXoNzpdazwFwaP_U/view) | [kb/sources/perma/perma-7-2022.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/perma/perma-7-2022.md) |
-| [sk-kma-363-2022.pdf — Drive](https://drive.google.com/file/d/1HoHXdoZvDnssgvB3FzDHSoDk1Q8kvgUa/view) | [kb/sources/sk-kma/sk-kma-363-2022.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/sk-kma/sk-kma-363-2022.md) |
-
 ### Batch D — UU Peradilan Agama
 
 Periksa naskah asli dan kedua UU perubahan secara terpisah; bedakan ketentuan yang diganti, ditambah dan tetap. Prioritas 54–55,60A–62,65–76,81–89.
