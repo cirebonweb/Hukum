@@ -32,3 +32,6 @@ Matriks kerja: unsur | pernyataan saksi | sumber pengetahuan | kompetensi/sumpah
 Uji retrieval: (A) ibu dalam sengketa utang biasa → larangan garis lurus, bukan sekadar bias; (B) ibu dalam perceraian → uji pengecualian dan norma khusus; (C) dua saksi hanya mendengar cerita yang sama → tidak otomatis cukup; (D) dua saksi melihat perpisahan pada waktu berbeda → uji durasi dan hubungan menurut 170; (E) anak 12 tahun didengar → penjelasan tanpa sumpah, bukan saksi penuh; (F) seorang saksi langsung + dokumen relevan → tidak otomatis gagal 169; (G) saksi mengetahui aduan tetapi tidak melihat kekerasan → pisahkan fakta aduan, kejadian dan inferensi; (H) putusan menerima seluruh keterangan campuran → uji per proposisi dan alasan hakim.
 
 coverage: fondasi kesaksian, aturan khusus keluarga, pembanding tingkat pertama dan peta yurisprudensi sekunder. Naskah primer putusan MA lama dan kontrol visual pembanding Ruteng belum tersedia; bukan klaim audit semua putusan atau pedoman terbaru. RBg ditunda.
+
+## irisan-pidana
+Perbedaan keterangan, de auditu atau saksi tidak dipercaya tidak otomatis sumpah palsu. Untuk kesengajaan, KUHP lama 242/baru291 dan penyertaan, lihat [kesaksian palsu](../lintas/kesaksian-palsu-dan-pemalsuan-bukti.md#diagnosis).

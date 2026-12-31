@@ -83,3 +83,8 @@ Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md]
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
 
 Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.md](FORMAT.md). Baca saat membangun atau memperbarui pengetahuan; contoh sintetis di sana bukan cakupan hukum aktual.
+
+## Irisan perdata–pidana (cakupan terbatas tahap 4)
+| Topik kanonis | Alias / retrieval | Cakupan lokal |
+|---|---|---|
+| [Kesaksian palsu dan pemalsuan bukti](topics/lintas/kesaksian-palsu-dan-pemalsuan-bukti.md) | sumpah palsu, surat/akta palsu, manipulasi elektronik, penyertaan, penyuruh, penganjur | KUHP lama/baru, UU1/2026, ITE, MK118/2022; unsur, temporal, batas pembuktian perdata. |

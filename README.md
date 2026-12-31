@@ -56,7 +56,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.7.d [Uji retrieval/drafting, INDEX dan penutupan](kb/TESTS.md#cassation-acceptance-3-7).
 
 ### Tahap 4 — Irisan perdata–pidana (terbatas)
-- [ ] 4.1 Norma temporal, kesaksian palsu di bawah sumpah, pemalsuan/manipulasi bukti, penyertaan/menyuruh dan kesalahan.
+- [x] 4.1 Norma temporal, kesaksian palsu di bawah sumpah, pemalsuan/manipulasi bukti, penyertaan/menyuruh dan kesalahan.
 - [ ] 4.2 Batas sengketa, pemeriksaan paralel dan prejudicial geschil; akibat putusan pidana terhadap pembuktian/perkara perdata.
 - [ ] 4.3 PK perdata/PA karena kebohongan, tipu muslihat atau bukti palsu; pembeda novum, syarat, tenggang dan prosedur.
 - [ ] 4.4 Pelaporan, kebutuhan pembuktian, daluwarsa dan perlindungan saksi/korban; KUHAP lama/baru menurut peralihan.
