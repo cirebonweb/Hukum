@@ -1,8 +1,19 @@
 # Penalaran putusan — audit dan koreksi pertimbangan
 scope: perdata PA/HIR; verstek, verzet, banding; kasasi sebatas kesalahan hukum. Sintesis analitis, bukan rumusan norma baru.
+aliases: penalaran putusan; ratio decidendi; audit pertimbangan; materialitas; amar; onvoldoende gemotiveerd; kontraargumentasi; judex facti; judex juris; bundel; inzage.
 ## method
 Dasar kewajiban alasan dan dasar hukum: [UU PA 62](../../sources/uu/uu-7-1989.md#pasal-62-65), [60A (sisipan 2009)](../../sources/uu/uu-50-2009.md#pasal-60a-60c), [UU 48/2009 50,53](../../sources/uu/uu-48-2009.md#pasal-50-53). [Banding](banding.md) memeriksa ulang fakta dan hukum; [kasasi](kasasi.md) tidak menjadi pemeriksaan fakta ketiga.
 Untuk setiap dalil: identifikasi unsur hukum → siapa menanggung risiko tidak terbukti → locator dalil dan bantahan → sumber pengetahuan tiap saksi/dokumen → proposisi yang benar-benar didukung → temuan hakim → inferensi dan norma → dampak pada amar. Pisahkan kekeliruan menentukan fakta, salah alokasi beban, lompatan inferensi, salah norma, dan cacat prosedur. Keberatan material adalah yang bila dibenarkan dapat mengubah hasil atau kesempatan pembelaan; tidak setiap kekurangan redaksi mengubah amar. Uji alasan alternatif yang tetap dapat menopang amar.
+
+## error-router
+| Temuan | Jalur analisis | Akibat yang diuji |
+|---|---|---|
+| Fakta/bobot bukti diperselisihkan | [Banding](banding.md#scope), [pembuktian](beban-pembuktian.md#records-and-judgment) | Penetapan fakta dan unsur, bukan otomatis kesalahan hukum kasasi. |
+| Beban, kekuatan bukti, norma atau prosedur salah diterapkan | [Kasasi 30](kasasi.md#legal-grounds) | Kesalahan kaidah yang material; 30(1)c hanya jika ada ancaman batal. |
+| Putusan mengabaikan bagian tuntutan atau melampaui petitum | [Kasasi](kasasi.md#audit-putusan-banding), [PK c/d](peninjauan-kembali.md#pilihan-alasan-dan-pemicu) jika inkracht | Uji jenis putusan, tahap, dasar dan permintaan amar; jangan campur dengan NO formil upaya hukum. |
+| Bukti palsu/tipu/novum setelah inkracht | [PK](peninjauan-kembali.md#beban-dan-materialitas) | Alasan limitatif, pemicu, autentisitas dan pengaruh ratio; bukan pemeriksaan fakta bebas. |
+| Hambatan administratif, bukan substansi putusan | [SIWAS](siwas-pengaduan.md#pemilihan-jalur) dan jalur upaya hukum terkait | Koreksi proses/pelayanan; tidak menangguhkan tenggang sendiri. |
+
 ## comparison
 | Isu | Pembanding dan batas |
 |---|---|
