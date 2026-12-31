@@ -8,7 +8,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 2 — 2.6.**
+**Tahap aktif: 2 — 2.7.**
 
 ## Roadmap
 
@@ -29,7 +29,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
   - [x] 2.5.b [Nafkah dan akibat perceraian](kb/topics/keluarga/nafkah-akibat-perceraian.md).
   - [x] 2.5.c [Mediasi](kb/topics/keluarga/mediasi.md), kesepakatan sebagian.
   - [x] 2.5.d [Anak dan hadhanah](kb/topics/keluarga/hadhanah.md), akses dan konsolidasi.
-- [ ] 2.6 Banding/kasasi: ruang, alasan, kewenangan, tenggang, prosedur, amar, fakta vs hukum.
+- [x] 2.6 [Upaya hukum](kb/topics/acara-perdata/upaya-hukum.md): [Banding](kb/topics/acara-perdata/banding.md), [Kasasi](kb/topics/acara-perdata/kasasi.md), ruang, alasan, tenggang, prosedur elektronik dan amar.
 - [ ] 2.7 Putusan pembanding dan praktik argumentasi/koreksi pertimbangan.
 - [ ] 2.8 Konsolidasi, audit cakupan BACKLOG, isi celah material dan hapus duplikasi.
 
