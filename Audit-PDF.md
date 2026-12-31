@@ -15,7 +15,7 @@ Baseline pembanding: [snapshot Hukum](https://github.com/cirebonweb/Hukum/tree/5
 3. Perbaiki langsung sumber kanonis, pertahankan provenance, anchor dan materi yang benar. Transkripsikan setia materi normatif relevan untuk tahap 2 beserta konteks dan penjelasannya; upayakan transkripsi penuh norma resmi bila memungkinkan. Transkripsi penuh bukan syarat mutlak bila seluruh halaman telah ditelaah dan kebutuhan material terpenuhi. Nyatakan cakupan aktual, batas transkripsi, perbedaan edisi dan anomali; pisahkan transkripsi, parafrasa dan analisis. Jangan menyalin materi nonnormatif yang tidak boleh disalin.
 4. Khusus KHI: periksa Pasal 132 dan 138–140 pada halaman asli, urutan halaman, edisi dan KMA 154/1991 jika tercantum. Jangan merekonstruksi pasal yang tidak ada; pisahkan versi yang berbeda. Temuan sebelumnya boleh digunakan setelah bukti dan identitas sumber dipastikan.
 5. Telusuri rujukan sumber dalam topik dan indeks; periksa dampak terhadap proposisi hukum, hierarki, versi, pengecualian, tenggang dan penerapan. Perbaiki langsung sintesis, locator dan indeks yang terdampak; uji retrieval sesuai kb/FORMAT.md. Perbaiki pedoman bila ambigu atau redundan tanpa mengurangi integritas, privasi atau standar akurasi. Jangan mengubah PDF asli atau status roadmap.
-6. Commit hasil terverifikasi ke branch utama dan baca kembali commit serta file aktual. Batch selesai hanya jika seluruh halaman ditelaah dan semua kekurangan material ditangani, termasuk dampak sintesis. Jika batas teknis tercapai, simpan hasil parsial yang sah ke sumber kanonis, commit dan verifikasi, catat pekerjaan tersisa secara spesifik di batch ini; lanjutkan pada permintaan berikutnya tanpa mengulang pekerjaan yang telah diverifikasi. Jangan berhenti hanya karena satu langkah teknis selesai. Jika akses sumber terhambat, coba jalur tersedia dan kerjakan bagian yang tidak terhambat; laporkan sekaligus semua berkas yang masih diperlukan dan nomor halaman yang benar-benar tidak terbaca. Kelola kebutuhan unduh melalui Pending.md. Jangan mengklaim selesai tanpa bukti.
+6. Commit hasil terverifikasi ke branch utama dan baca kembali commit serta file aktual. Batch selesai hanya jika seluruh halaman ditelaah dan semua kekurangan material ditangani, termasuk dampak sintesis. Jika batas teknis tercapai, simpan hasil parsial yang sah ke sumber kanonis, commit dan verifikasi, catat pekerjaan tersisa secara spesifik di batch ini; lanjutkan pada permintaan berikutnya tanpa mengulang pekerjaan yang telah diverifikasi. Jangan berhenti hanya karena satu langkah teknis selesai. Jika akses sumber terhambat, coba jalur tersedia dan kerjakan bagian yang tidak terhambat; laporkan sekaligus semua berkas yang masih diperlukan dan nomor halaman yang benar-benar tidak terbaca. Kelola hanya kebutuhan intervensi manusia melalui Pending.md sesuai AGENTS; pemeriksaan arsip yang sudah tersedia dan penentuan sumber tetap pekerjaan AI. Jangan mengklaim selesai tanpa bukti.
 7. Hapus bagian batch yang selesai setelah integrasi (dalam commit penutupan yang sama atau commit lanjutan terverifikasi). Hapus Audit-PDF.md ketika seluruh kebutuhan audit terpenuhi. Tidak perlu laporan audit permanen terpisah; simpan pengetahuan pada sumber/topik kanonis. Berhenti setelah batch yang diminta selesai atau hasil parsial maksimal telah tersimpan dan terverifikasi. Laporkan status faktual, SHA commit, cakupan dan sisa pekerjaan.
 
 ## Batch dan pasangan berkas
@@ -64,3 +64,28 @@ Periksa khususnya Pasal 7–8 UU 12/2011 dan Pasal 79 beserta penjelasan UU MA. 
 | [uu-12-2011.pdf — Drive](https://drive.google.com/file/d/1r77s6TCxzkSS3MSYcHLMihxak7lxK2uv/view) | [kb/sources/uu/uu-12-2011.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/uu/uu-12-2011.md) |
 | [uu-14-1985.pdf — Drive](https://drive.google.com/file/d/1JDBVmsIMYtnqkCigDJmFZDAzkxyq6CsI/view) | [kb/sources/uu/uu-14-1985.md](https://github.com/cirebonweb/Hukum/blob/5629879b8540130d1c72cb1dae07a82fbe34ad13/kb/sources/uu/uu-14-1985.md) |
 
+
+## Pemeriksaan arsip di luar batch B–E (pekerjaan AI)
+
+Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. AI harus memeriksa biner, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Prioritaskan sesuai roadmap, tidak mengubah urutan batch B–E.
+
+- `sema-7-2012.pdf` — SEMA Nomor 7 Tahun 2012 — Rumusan hukum hasil rapat pleno kamar
+- `buku-ii-pa-2013.pdf` — Buku II PA edisi revisi 2013 — Pedoman Pelaksanaan Tugas dan Administrasi Peradilan Agama
+- `sk-kma-159-2026.pdf` — SK KMA 159/KMA/SK.HK2/VIII/2026 — Pemberlakuan Buku II (gabungan keputusan dan lampiran)
+- `uu-20-1947.pdf` — UU Nomor 20 Tahun 1947 — Peraturan Peradilan Ulangan di Jawa dan Madura
+- `rv.pdf` — Rv — Reglement op de Rechtsvordering, S. 1847-52 jo. 1849-63 (terjemahan Indonesia; edisi Kepaniteraan MA)
+- `pp-5-2019.pdf` — PP Nomor 5 Tahun 2019 — PNBP MA
+- `perma-3-2012.pdf` — PERMA Nomor 3 Tahun 2012 — Biaya proses penyelesaian perkara
+- `perma-1-2014.pdf` — PERMA Nomor 1 Tahun 2014 — Layanan hukum masyarakat tidak mampu
+- `uu-10-2020.pdf` — UU Nomor 10 Tahun 2020 — Bea Meterai
+- `uu-48-2009.pdf` — UU Nomor 48 Tahun 2009 — Kekuasaan Kehakiman
+- `kuhperdata.pdf` — KUHPerdata (Burgerlijk Wetboek voor Indonesie), khusus Buku IV Pembuktian dan Kedaluwarsa
+- `uu-1-2024.pdf` — UU 1/2024 — Perubahan kedua UU ITE
+- `20-puu-xiv-2016.pdf` — MK 20/PUU-XIV/2016
+- `uu-1-1974.pdf` — UU 1/1974 — Perkawinan
+- `sema-1-2022.pdf` — SEMA 1/2022 — Rumusan kamar
+- `uu-5-2004.pdf` — UU 5/2004 — Perubahan UU MA
+- `uu-3-2009.pdf` — UU 3/2009 — Perubahan kedua UU MA
+- `perma-6-2022.pdf` — PERMA 6/2022
+
+Kompilasi resmi edisi 12 (2026) dipilih sebagai satu kandidat arsip bersama SEMA yang belum tersedia; periksa cakupan dan locator masing-masing sebelum menghubungkan sumber Markdown. Pertahankan identitas SEMA dan relasi perubahan, jangan mengganti origin historis atau mengklaim transkripsi lengkap. Periksa kembali kebutuhan PDF terpisah hanya jika kekurangan material terbukti.
