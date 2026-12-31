@@ -63,7 +63,7 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [PTA Palangka Raya 12/2025](decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md) | banding verzet; perselisihan; pisah enam bulan; de auditu; nafkah | Pembanding primer RBg, koreksi fakta dan unsur, pembatalan dua putusan, penolakan pokok; batas generalisasi. |
 
 | [PA Probolinggo 94/2025](decisions/pa-probolinggo/94-pdt-g-2025-pa-prob.md) | verstek ditolak; HIR; pisah rumah; saksi | Primer tingkat pertama, perpisahan terbukti tetapi alasan cerai tidak; batas generalisasi. |
-| [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi. |
+| [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding; inzage; bundel; tanggapan kontra memori | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi; [audit banding](topics/acara-perdata/penalaran-putusan.md#audit-banding): inzage, bundel, bukti tambahan, kontra memori dan batas kanal SIP; empat uji hipotetis. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
