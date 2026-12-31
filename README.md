@@ -8,7 +8,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 2 — 2.5.a.**
+**Tahap aktif: 2 — 2.5.b.**
 
 ## Roadmap
 
@@ -25,7 +25,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
   - [x] 2.4.c [Bukti surat dan pengakuan](kb/topics/acara-perdata/bukti-surat-pengakuan.md): akta, kewenangan, asli/salinan, pembuktian lawan, pengakuan utuh dan status.
   - [x] 2.4.d [Bukti elektronik](kb/topics/acara-perdata/bukti-elektronik.md): UU ITE, MK, integritas/perolehan, pencocokan, akses, bobot; konsolidasi 2.4.
 - [ ] 2.5 Perkawinan/perceraian.
-  - [ ] 2.5.a Alasan perceraian, unsur, pembuktian, syiqaq dan nafkah sebagai alasan.
+  - [x] 2.5.a [Alasan perceraian](kb/topics/keluarga/alasan-perceraian.md), unsur, pembuktian, syiqaq dan nafkah sebagai alasan.
   - [ ] 2.5.b Nafkah dan akibat perceraian.
   - [ ] 2.5.c Mediasi, kesepakatan sebagian.
   - [ ] 2.5.d Anak, hadhanah, akses dan konsolidasi.
