@@ -103,3 +103,11 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 - Tergugat sengaja absen meski panggilan sah/patut, verzet tepat waktu dan aktif: HIR 129 tidak mensyaratkan alasan absen sah; absensi awal mungkin indikasi tidak kooperatif, aktivitas lanjut juga relevan, tidak otomatis NO atau menilai pokok terbukti.
 - Pelawan selalu hadir tetapi tidak menanggapi resume mediasi: periksa laporan dan Pasal 7/23, perbedaan biaya dan pokok; kehadiran saja tidak cukup. Menolak perdamaian yang belum disetujui bukan otomatis pelanggaran.
 - Amar pelawan tidak benar: bedakan kegagalan alasan perlawanan dari niat buruk; periksa norma dan bukti. Jika label menentukan penghilangan pemeriksaan pokok, uji materialitas pada banding/kasasi. Ketiga skenario dapat dijawab dari pengetahuan lokal; tidak diklaim pembanding primer dengan fakta identik.
+
+## acceptance-akta-cerai-setelah-verstek
+2026-12-31: uji manual sintesis [akta cerai](topics/acara-perdata/akta-cerai-setelah-verstek.md#jawaban-langsung), norma lokal dan pembanding, bukan perkara privat.
+- Panggilan dan amar dikirim ke alamat administratif yang tidak dihuni, tanpa pemicu sah; akta sudah terbit: verzet patut diajukan segera, minta pemeriksaan tenggang/BHT dan koreksi resmi; tidak menjamin penerimaan atau status nikah. Lulus.
+- Panggilan awal salah tetapi amar pribadi sah diterima dan 14 hari lewat: bukan otomatis verzet kembali; periksa BHT, kemungkinan PK dan alasan 67/69. Lulus.
+- Akta diterbitkan ketika verzet sudah terdaftar: bedakan kesalahan catatan administratif dengan putusan; laporan PA Tulungagung membuktikan kemungkinan, bukan hasil verzet. Lulus.
+- Cerai talak sudah ikrar; PK karena kekhilafan nyata: UU PA 70–71 dan SEMA 7/2012 Agama 3 dibaca bersama, bukan aturan cerai gugat. Lulus.
+- Mengetahui lewat foto akta/QR elektronik: bukan otomatis pemberitahuan resmi amar. Periksa dokumen, tanggal tahu dan tenggang; tidak menunggu penyidikan atau koreksi data. Lulus.

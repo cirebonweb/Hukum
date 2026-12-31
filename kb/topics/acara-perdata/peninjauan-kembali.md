@@ -23,3 +23,6 @@ PK sekali, pengecualian terbatas dua putusan bertentangan SEMA10/2009 jo4/2016 s
 ## pembanding
 [MA7 PK/TUN/2023](../../decisions/ma/7-pk-tun-2023.md): putusan pidana mengenai bukti berbeda tidak serta merta meniadakan hak perdata. Pembanding struktural identitas/materialitas, bukan preseden langsung prosedur PA. Jangan menyatakan konflik administratif 2026 sudah diselesaikan putusan.
 validation: verified-for-scope; 2026-12-31; sumber primer material, keterbatasan praktik dicatat.
+
+## akta-cerai-dan-relaas-cacat
+[Alur khusus](akta-cerai-setelah-verstek.md#jalur-dan-tenggang) memisahkan terbitnya akta dari inkracht yuridis: dahulukan verzet jika pemberitahuan tidak sah dan jalur biasa dapat dipertahankan, bukan otomatis PK. Jika benar BHT, alasan 67(a), (b), (f) diuji secara tersendiri; sumber pembanding PK alamat keliru 54 PK/Ag/2008 dan 55 PK/Ag/2017 tersedia sebagai kajian sekunder pada [alur](akta-cerai-setelah-verstek.md#pembanding-dan-batas), bukan putusan primer. Untuk cerai talak pasca ikrar/akta, [SEMA 7/2012 Kamar Agama angka 3](../../sources/sema/sema-7-2012.md#kamar-agama-3) mengarahkan penolakan pada prinsipnya kecuali kekhilafan nyata dalam izin ikrar. Jangan generalisasi ke cerai gugat atau larangan absolut PK.
