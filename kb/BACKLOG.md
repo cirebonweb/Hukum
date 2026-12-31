@@ -44,13 +44,9 @@ Identitas di bawah berasal dari penelitian terdahulu; tidak merupakan klaim peme
 
 MA 547 K/Sip/1971, 935 K/Sip/1985, 938/K/Pdt./1986, 534 K/Pdt/1996, 2286 K/Pdt/2011, variasi identitas 838 K/Sip/K/Pdt, PTA Bandung 93/2024, PA Medan 902/2011 dan atribusi Al-Muhadzab II/82: penelitian sebelumnya mencatat kendala identitas, akses primer, edisi, halaman, pertimbangan atau amar. Tindak lanjuti hanya jika sumber primer konkret tersedia dan berpengaruh material. Jangan memindahkan daftar kendala ini ke artikel yang sudah memadai atau menghambat penggunaan norma langsung.
 
-## Entry point tahap 2.1
+## Batas konsolidasi 2.8
 
-1. Mulai dari SEMA 1/2023: peroleh naskah resmi yang sudah dirujuk dalam arsip, simpan representasi lokal sesuai FORMAT, dan bangun sintesis surat tercatat dengan syarat, cabang prosedur, dokumentasi dan akibat sesuai cakupan sumber.
-2. Perluas hubungan dengan HIR, PP 9/1975, PERMA 1/2019 jo. 7/2022, UU PA dan KHI; bedakan norma forum, kediaman, penyampaian dan pembuktian. Kaitkan pembahasan tenggang Verzet dengan 2.2, bukan mendahuluinya.
-3. Prioritaskan norma dan pengetahuan yang dapat dipakai lokal. Pembanding khusus hanya bila menambah pengetahuan material; kegagalan menemukan kasus identik bukan prasyarat penyelesaian sintesis.
-
-Pecah poin 2.1 bila diperlukan sesuai README. Jangan mulai 2.2 sebelum diotorisasi. Untuk 2.2–2.8 gunakan baris terkait sebagai peta awal, bukan batas penalaran AI. Gunakan kembali penelitian yang tersedia, akses repo perkara hanya sesuai izin, dan lakukan riset eksternal terarah untuk kekurangan materi sumber atau perubahan material. Peta ini tidak menggantikan pemeriksaan sumber saat membangun pengetahuan.
+Seluruh HK-001–026 telah dipetakan ke kelompok topik pada tabel di atas; cakupan aktual hanya di [INDEX](INDEX.md). HK-025 tersedia melalui [surat kuasa](topics/acara-perdata/surat-kuasa.md), terbatas kewenangan beracara dan upaya hukum. Profesi advokat umum, kompetensi lanjutan, tarif, pengasuhan mandiri dan lintas bidang di luar kebutuhan aktif ditunda. Kandidat putusan yang belum terverifikasi tetap leads, bukan otoritas. Tidak perlu melengkapi seluruh kandidat atau PDF untuk menguji materi lokal. Konsolidasi memeriksa katalog, locator katalog, identitas file dan jalur integrasi prioritas; bukan pemeriksaan setiap fragmen seluruh sumber. Peta navigasi ringkas dipertahankan karena tidak menggantikan sumber kanonis. Tidak ada file identik berdasarkan SHA pada inventaris tahap 2.8. Uji penerapan dan koreksi material mengikuti tahap 3.
 
 ## Exclusions
 
