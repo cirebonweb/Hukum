@@ -15,5 +15,8 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | UU Nomor 10 Tahun 2020 — Bea Meterai | [PDF BPK](https://peraturan.bpk.go.id/Download/141992/UU%20Nomor%2010%20Tahun%202020.pdf) | `kb/sources/uu/uu-10-2020.pdf` |
 | UU Nomor 48 Tahun 2009 — Kekuasaan Kehakiman | [PDF BPK](https://peraturan.bpk.go.id/Download/28122/UU%20Nomor%2048%20Tahun%202009.pdf) | `kb/sources/uu/uu-48-2009.pdf` |
 | KUHPerdata (Burgerlijk Wetboek voor Indonesie), khusus Buku IV Pembuktian dan Kedaluwarsa | [PDF JDIH MA 354 hlm.](https://jdih.mahkamahagung.go.id/download-file-satker/kitab-undang-undang-hukum-perdata-1) (utamakan edisi lengkap; Pasal 1922 edisi ini kehilangan frasa, cari pembanding jika tersedia) | `kb/sources/reglemen/kuhperdata.pdf` |
+| UU 11/2008 dan UU 19/2016 — ITE | JDIH BPK, telusuri nomor | `kb/sources/uu/uu-11-2008.pdf`, `kb/sources/uu/uu-19-2016.pdf` |
+| UU 1/2024 — Perubahan kedua UU ITE | [PDF BPK](https://peraturan.bpk.go.id/Download/332870/UU%20Nomor%201%20Tahun%202024.pdf) | `kb/sources/uu/uu-1-2024.pdf` |
+| MK 20/PUU-XIV/2016 | [JDIH MK](https://jdih.mkri.id/produk-hukum/putusan?frase=20%2FPUU-XIV%2F2016&jenis=PUU&page=1&search=20%2FPUU-XIV%2F2016&tahun=) | `kb/decisions/mk/20-puu-xiv-2016.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.
