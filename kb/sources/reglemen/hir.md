@@ -314,3 +314,6 @@ PDF hlm. 8–10, petikan dari lapisan teks, bukan kolasi visual:
 - 147: “Jika saksi itu tidak mengundurkan diri dari tugas memberi kesaksian, atau jika pengundurannya dinyatakan tidak beralasan, maka sebelum memberi keterangan, ia harus disumpah menurut agamanya.”
 - 152: “Keterangan saksi yang diperiksa dalam suatu persidangan dicatat dalam berita acara persidangan itu oleh panitera pengadilan.”
 [Kesaksian](../../topics/acara-perdata/kesaksian.md).
+
+## pasal-138-pemalsuan
+[HIR resmi MA PDF62–63](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/hir.pdf#page=62). Parafrasa: (1) jika keaslian surat dipersoalkan, hakim memeriksa dan menentukan apakah surat dapat dipakai; (2)–(6) prosedur pemeriksaan/perbandingan asli yang disimpan pejabat atau melalui pengadilan lain, salinan dan biaya. (7) jika hasil pemeriksaan menunjukkan dugaan pemalsuan oleh orang masih hidup, surat disampaikan kepada pejabat penuntutan yang berwenang; (8) perdata yang belum diputus ditangguhkan sampai perkara pidana diputus. Pemicu adalah pemeriksaan hakim, bukan klaim lawan/LP. Tidak otomatis seluruh benturan kesaksian masuk Pasal138. UU PA54 mengadopsi acara umum kecuali aturan khusus; jangan memakai nomor KUHP dalam komentar historis HIR sebagai klasifikasi saat ini. Pemeriksaan visual terarah 31 Desember 2026.
