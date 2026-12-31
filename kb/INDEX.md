@@ -57,6 +57,9 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Mediasi](topics/keluarga/mediasi.md) | iktikad baik; perdamaian sebagian; elektronik; akta; kerahasiaan | PERMA 1/2016,3/2022; prosedur, kesepakatan terkait perceraian, sanksi dan batas upaya hukum. |
 | [Hadhanah](topics/keluarga/hadhanah.md) | asuh; mumayyiz; akses; penyerahan; nafkah; ex officio | KHI, UU 35/2014, SEMA 1/2017,1/2025; kepentingan terbaik, hak akses, perubahan rumusan. |
 | [Perceraian — konsolidasi](topics/keluarga/perceraian.md) | navigasi 2.5; status; nafkah; mediasi; anak | Integrasi empat sintesis dan uji lintas topik. |
+| [Banding](topics/acara-perdata/banding.md) | judex facti; memori; kontra; inzage; bukti tambahan; bundel A/B; tenggang | UU 20/1947 7–15, MK 22/2022, PERMA 7/2022 28A–G, SK 363; batas kanal setelah pengiriman. |
+| [Kasasi](topics/acara-perdata/kasasi.md) | judex juris; alasan hukum; 30; 45A; memori; tenggang; amar | UU MA 14/1985 jo.5/2004 jo.3/2009, PERMA 6/2022, SK 207/2023; syarat, alasan, elektronik, batas fakta. |
+| [Upaya hukum — konsolidasi](topics/acara-perdata/upaya-hukum.md) | verzet; banding; kasasi; 2.6 | Peta pemilihan jalur dan kontrol tenggang/argumentasi. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
