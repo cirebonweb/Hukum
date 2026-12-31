@@ -5,7 +5,7 @@ sources: [KUHP lama](../../sources/reglemen/kuhp-lama.md#pasal-242), [KUHP baru]
 ## diagnosis
 Pisahkan dalil pihak/kuasa, pengakuan, pernyataan saksi/ahli dan sumpah sah yang diwajibkan UU atau menimbulkan akibat hukum. Uji proposisi spesifik, konteks sumpah, ketidakbenaran objektif, kesengajaan, peran, waktu dan bukti independen. Kontradiksi, de auditu, salah ingat, interpretasi, saksi keluarga atau kesaksian lemah tidak sendiri membuktikan tindak pidana. Surat bermeterai bukan sumpah. [Kesaksian](../acara-perdata/kesaksian.md), HIR147,169–173. Ajukan keberatan pada proposisi dan bukti, minta pencatatan/pemeriksaan menurut acara; jangan mengimpor aturan penahanan saksi pidana ke PA.
 ## temporal
-Sebelum 2 Januari 2026 KUHP lama 242/263/264/266/267–268 dengan lex mitior; setelahnya KUHP291/391/392/394–396 dan ITE yang masih berlaku. Pembuatan sebelum dan penggunaan sesudah mungkin perbuatan tersendiri; hindari retroaktivitas/dobel pemidanaan atas perbuatan sama. 242(2) lama hanya pidana merugikan tersangka/terdakwa, 291(2) baru termasuk pihak lawan dan kemungkinan pemberatan, tidak otomatis.
+Sebelum 2 Januari 2026 [KUHP lama 242](../../sources/reglemen/kuhp-lama.md#pasal-242), [263/264/266/267–268](../../sources/reglemen/kuhp-lama.md#pasal-263-268) dengan lex mitior; setelahnya [KUHP291](../../sources/uu/uu-1-2023.md#pasal-291), [391/392/394–396](../../sources/uu/uu-1-2023.md#pasal-391-396) dan ITE yang masih berlaku. Pembuatan sebelum dan penggunaan sesudah mungkin perbuatan tersendiri; hindari retroaktivitas/dobel pemidanaan atas perbuatan sama. 242(2) lama hanya pidana merugikan tersangka/terdakwa, 291(2) baru termasuk pihak lawan dan kemungkinan pemberatan, tidak otomatis.
 ## dokumen
 | Proposisi | Kontrol |
 |---|---|

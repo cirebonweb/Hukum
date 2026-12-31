@@ -1,5 +1,6 @@
 # Irisan perdata–pidana — navigasi operasional
 scope: perceraian dan pembuktian, verzet/banding/kasasi serta PK perdata/PA Indonesia; HIR, bukan pidana umum.
+aliases: perdata pidana; prejudicial geschil; kesaksian palsu; pemalsuan; alamat palsu; KDRT; laporan; daluwarsa; PK.
 ## pilih-jalur
 | Isu | Awal retrieval | Hasil yang boleh disimpulkan |
 |---|---|---|
@@ -10,7 +11,7 @@ scope: perceraian dan pembuktian, verzet/banding/kasasi serta PK perdata/PA Indo
 | KDRT | [KDRT dan perceraian](kdrt-perceraian.md) | alasan d/f vs c, pengecualian f, bukti dan perlindungan |
 | Putusan sudah inkracht, tipu/palsu/novum | [PK](../acara-perdata/peninjauan-kembali.md) | dua pemicu a vs b, materialitas, risiko prosedural |
 ## cara-menjawab
-1. Tetapkan isu dan tahap perdata; identifikasi tanggal perbuatan masing-masing aktor dan tahap pidana pada 2 Januari2026, tanggal permohonan perlindungan pada 20 Mei2026. 
+1. Tetapkan isu dan tahap perdata; identifikasi tanggal perbuatan masing-masing aktor dan tahap pidana pada 2 Januari2026, apakah permohonan perlindungan diajukan sebelum atau sejak 20 Mei 2026. Tanggal batas bukan tanggal faktual permohonan; cek [KUHAP361](../../sources/uu/uu-20-2025.md#peralihan-361) dan [LPSK](../../sources/uu/uu-3-2026.md). 
 2. Berikan kaidah dari sumber lokal dan syarat konkret; bedakan fakta tersedia, dugaan, inferensi, hasil pembuktian dan kesimpulan. Norma pidana materiil, hukum acara pidana, dan pembuktian perdata tidak saling menggantikan.
 3. Uji bukti sah dan kaitan ratio/amar; pengadilan harus memeriksa persoalan material. Tidak perlu riset ulang sumber yang sudah memadai; jika ada celah konkret (misal perubahan, fakta, naskah putusan tidak lengkap atau ketegangan pedoman), nyatakan bagian dan dampak.
 4. Hubungkan akibat pada jalur yang masih tersedia; amankan tenggang tiap jalur. Tidak menyatakan semua pidana/perdata otomatis gugur karena proses lain berjalan, tidak menggunakan laporan sebagai tekanan.

@@ -131,3 +131,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-keluarga
 2026-12-31; snapshot ad4c4a6011b61cc52c775cba919ef8e00e7e1665. Audit dokumentasi 5/5 topik keluarga: baca isi lengkap, cek struktur isu/unsur/pengecualian/akibat, perbaiki locator terarah pada KHI, UU Perkawinan, UU PA dan SEMA 3/2015, serta redaksi Pasal 31(4) PERMA 1/2016 sesuai dokumen sumber lokal. Uji penelusuran lokal terarah: hak asuh (KHI 105 vs 156; UU 41 vs 45–49), nafkah (KHI 80–84,149–155), syiqaq (SEMA C.7), kesepakatan sebagian (objek akibat Pasal 31(4)), ikrar (UU PA 70 vs 71–72). Tidak mengulang pemeriksaan sumber primer, tidak menyatakan seluruh anchor lintas repo tervalidasi, tidak menaikkan status validasi hukum. Checkpoint aktif di README.
+
+
+## ai-only-audit-lintas
+2026-12-31; snapshot f57a8aa70012262c002b8d11a3b289262c594e34. Baca lengkap 5/5 topik lintas; cek terarah dokumen lokal KUHPerdata, KUHAP lama/baru, KUHP lama/baru, LPSK, PKDRT, PP9/1975, UU PA, TPKS. Perbaikan: locator BW1872, temporal KUHAP/LPSK (tanggal batas vs tanggal peristiwa), pembeda kecukupan bukti lama/baru, link pasal cerai dan kepalsuan, alias. Kontrol penelusuran: penangguhan akta → BW1872; permohonan sebelum 20 Mei → peralihan LPSK; penghukuman baru → KUHAP244 dan aturan bukti khusus, bukan impor otomatis Pasal183; cerai alasan c → PP23/UU PA74. Tidak mengulang validasi primer atau seluruh anchor. Checkpoint README.
