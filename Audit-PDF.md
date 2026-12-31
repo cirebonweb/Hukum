@@ -11,12 +11,6 @@ Tujuan: kecukupan pengetahuan operasional dalam cakupan README, bukan kesempurna
 
 ## Antrean
 
-### Batch B — KHI dan perceraian
-
-Audit sumber pokok telah terintegrasi: [KHI](kb/sources/khi/khi-buku-i.md), [Inpres](kb/sources/inpres/inpres-1-1991.md), [PP](kb/sources/pp/pp-9-1975.md), [UU Perkawinan](kb/sources/uu/uu-1-1974.md). Riwayat visual, identitas arsip, varian edisi, pembanding USU dan kontrol lampiran tersedia di sumber KHI. Commit integrasi tambahan 696a838 dan a8c7801. Jangan mengulang audit PDF tersebut atau mengejar redaksi autentik nonmaterial.
-
-Sisa penutupan: periksa konsistensi sintesis alasan cerai (varian huruf 116), pemanggilan (138/139, 141(3), forum dan tenggang), nafkah (nusyuz dan hak anak, saat ikrar), hadhanah (batas usia dan kepentingan anak), dan konsolidasi perceraian (pembatalan, status putus). Koreksi hanya temuan material atau rujukan salah; gunakan PP/UU PA/UU Perkawinan sebagai kontrol sesuai kedudukan. Uji retrieval representatif dari INDEX melalui topik ke norma lokal; catat hasil ringkas di topik konsolidasi, perbarui INDEX bila diperlukan. Jika lulus, hapus bagian B dan lanjut C. Selisih reproduksi lampiran yang belum diklasifikasi satu per satu bukan pekerjaan tersisa kecuali ditemukan dampak material konkret.
-
 ### Batch C — Persidangan elektronik
 
 SEMA 1/2023: bandingkan semua angka 1–13 dan penutup. PERMA: cek versi asli vs perubahan, khususnya definisi, Pasal 15–18,20–22,26,28A–G. SK 363: cek diktum dan locator lampiran, khususnya panggilan, pemberitahuan, verzet/banding dan persidangan elektronik.
