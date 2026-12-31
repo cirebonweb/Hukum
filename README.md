@@ -9,7 +9,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 3 — 3.5 (cakupan kebutuhan perkara rujukan saat ini).**
+**Status: Tahap 1–3 selesai dalam cakupan kebutuhan perkara rujukan saat ini. Tahap 4 ditunda sampai kebutuhan baru.**
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
@@ -41,7 +41,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.2 [Uji drafting hipotetis, pembuktian, kasasi](kb/TESTS.md#drafting-tests-3-2): enam skenario, satu celah sumber ke 3.3.
 - [x] 3.3 [Perbaikan dan uji ulang](kb/TESTS.md#correction-and-retest-3-3): Pasal 15 UU 20/1947 tersedia lokal; temuan material pengujian ditutup.
 - [x] 3.4 [Panduan penggunaan repo Hukum](kb/USAGE.md): retrieval, drafting, eskalasi, privasi dan batas migrasi.
-- [ ] 3.5 Serahkan cakupan migrasi; penghubungan/penghapusan materi lama repo 4135 di luar lingkup tanpa otorisasi.
+- [x] 3.5 [Serah terima cakupan migrasi](kb/USAGE.md#handoff-3-5); penghubungan/penghapusan materi lama repo 4135 tidak dilakukan dan memerlukan otorisasi tersendiri.
 
 ### Tahap 4 — Pengembangan
 - [ ] 4.1 Pidana/acara pidana menurut kebutuhan.
