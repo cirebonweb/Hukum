@@ -24,7 +24,7 @@ Minimum: identitas resmi (jenis/nomor/tahun/judul/lembaga atau penulis/edisi), o
 - Metadata, anchor, penanda halaman, catatan OCR dan analisis berada di luar teks asli. Tata letak visual boleh disederhanakan tanpa mengubah isi/urutan bermakna; tabel dan catatan kaki tetap dipertahankan maknanya. Jika halaman/ayat tidak tersedia atau tidak terbaca, tandai secara terpisah lokasi kekurangannya; jangan mengarang isi. Jangan menyebut ekstrak parsial sebagai transkripsi lengkap.
 - Untuk norma berubah, simpan versi/periode yang diperlukan dan relasi perubahan dengan sumber lokal. Konsolidasi hasil AI, parafrasa dan ringkasan bukan naskah resmi. Untuk sumber nonresmi atau materi berhak cipta, simpan hanya bagian yang sah, dengan label yang akurat dan sintesis orisinal.
 
-- Metadata `pdf:` menunjuk tautan file Google Drive stabil (bukan URL unduh sementara); `archive-integrity:` mencatat SHA-256, ukuran, dan jika dimigrasikan Git blob serta commit historis. Bedakan identitas biner dari cakupan telaah. Jangan duplikasi PDF pada branch aktif atau sumber proyek.
+- Metadata `pdf:` menunjuk tautan file Google Drive stabil (bukan URL unduh sementara); `archive-integrity:` mencatat SHA-256, ukuran, dan jika dimigrasikan Git blob serta commit historis. Bedakan identitas biner dari cakupan telaah. Jangan duplikasi PDF pada branch aktif atau sumber proyek. Jika satu kompilasi resmi memuat beberapa instrumen, gunakan satu tautan arsip dan hash yang sama pada sumber terkait, dengan identitas edisi dan locator masing-masing; jangan mengubah identitas norma menjadi identitas kompilasi.
 
 ## Decision — `decisions/<court>/<id>.md`
 
