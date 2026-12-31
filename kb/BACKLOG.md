@@ -1,5 +1,7 @@
 # Knowledge backlog — peta pemanfaatan riset terdahulu
 
+state: historical; load only for material research gap. Status aktif hanya di README; katalog aktual di INDEX/REGISTER.
+
 scope: peta riset historis tahap 2 dan kandidat pemeliharaan material; bukan katalog pengetahuan siap pakai atau antrean wajib
 input: Bank-Hukum.md (HK-001–026), Hukum/Validasi.md, Hukum/Sumber/README.md, Referensi-Relaas, Referensi-Persidangan-Elektronik, Referensi-Pembuktian dan dua penelitian putusan banding.
 coverage: seluruh 26 HK dipetakan; status penelitian sebelumnya 16 siap pakai / 10 terbatas hanya berlaku pada cakupan dan pemeriksaan terdahulu, bukan validasi isi Repo Hukum. Arsip yang diperiksa berisi rujukan dan petikan, bukan koleksi PDF lokal.

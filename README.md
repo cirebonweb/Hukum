@@ -1,23 +1,33 @@
 # Hukum — AI Only
 
-Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber menjadi pengetahuan; repo perkara menggunakan pengetahuan untuk argumentasi dan drafting. Prioritas HIR (Jawa/Madura), PA dan perdata; RBg diperdalam hanya jika material. Target: retrieval lokal tanpa riset eksternal rutin dalam cakupan yang sudah memadai; hasil validasi dan riset diwariskan lintas sesi/model.
-
-Pengetahuan dibangun dari berbagai sumber terpercaya. Situs resmi adalah tujuan utama, terutama jika redaksi atau keberlakuan norma menentukan, tetapi bukan satu-satunya sumber. AI bebas menggunakan Hukumonline, jurnal, doktrin, literatur, publikasi pengadilan, analisis praktisi, dan pembanding kredibel lainnya; sintesis dan penalaran AI merupakan nilai utama repository.
-
-Antarmuka pengguna adalah percakapan dengan AI. AI mengelola, meneliti, memvalidasi, memelihara dan menggunakan pengetahuan secara langsung; manusia menetapkan tujuan serta menangani intervensi teknis yang benar-benar diperlukan. Jangan meminta pengguna menelusuri JDIH, Markdown atau PDF untuk memperoleh jawaban yang dapat diberikan AI.
+purpose: basis pengetahuan hukum Indonesia mandiri untuk AI.
+state: maintenance; pengembangan awal dan irisan perdata–pidana selesai dalam batas cakupan.
+active_task: tidak ada antrean wajib; kerjakan kebutuhan pengguna, perubahan hukum atau celah material.
+audience: AI; manusia berinteraksi melalui percakapan.
 
 ## Navigasi
 
-- Konsumen: [INDEX](kb/INDEX.md), [panduan integrasi](kb/USAGE.md).
-- Pembangun: [AGENTS](AGENTS.md), [FORMAT](kb/FORMAT.md), [BACKLOG](kb/BACKLOG.md) (peta riset dan kandidat pemeliharaan, bukan antrean wajib).
-- Validasi dan penerimaan: [TESTS](kb/TESTS.md); riwayat perubahan di Git.
-- [Arsip PDF](AGENTS.md#pdf-archive): Google Drive untuk PDF asli; GitHub untuk Markdown, sintesis dan metadata. PDF bukan prasyarat retrieval rutin.
-- `Pending.md` (jika ada): hanya intervensi manusia karena kendala teknis AI; bukan backlog atau penghalang pekerjaan. Hapus ketika kosong.
+| Intent | Entry point | Load |
+|---|---|---|
+| Jawab isu hukum | [INDEX](kb/INDEX.md) → topik → locator sumber/putusan | sesuai isu |
+| Cari instrumen/putusan | [REGISTER](kb/REGISTER.md) → file → locator | sesuai identitas |
+| Integrasi repo perkara | [USAGE](kb/USAGE.md) | jika integrasi |
+| Bangun/ubah KB | [AGENTS](AGENTS.md) → [FORMAT](kb/FORMAT.md) | sesuai tugas |
+| Uji/regresi | [TESTS](kb/TESTS.md) | jika validasi material |
+| Riset historis/kandidat | [BACKLOG](kb/BACKLOG.md) | jika relevan |
+| PDF asli | [Arsip Drive](AGENTS.md#pdf-archive) | jika material |
+| Intervensi teknis manusia | `Pending.md` (jika ada) | jika terhambat |
+
+AGENTS adalah kontrak operasional kanonis. INDEX adalah katalog isu dan batas pengetahuan aktual. REGISTER adalah inventaris identitas dokumen, bukan penilaian kecukupan hukum. Git adalah riwayat perubahan.
 
 ## Cakupan dan pemeliharaan
 
-Cakupan pengembangan awal dan irisan perdata–pidana telah selesai. [INDEX](kb/INDEX.md) adalah katalog aktual sumber/topik/putusan. [Uji penerimaan kasasi](kb/TESTS.md#cassation-acceptance-3-7) dan [uji penerimaan lintas perdata–pidana](kb/TESTS.md#acceptance-4-lintas-perdata-pidana) mendokumentasikan batas kecukupan.
+- Prioritas: HIR (Jawa/Madura), PA dan perdata; RBg hanya bila material.
+- Fokus: perceraian, pembuktian, verstek–verzet, banding, kasasi, PK perdata/PA.
+- Irisan pidana: kesaksian palsu, pemalsuan/manipulasi bukti, penyertaan, hubungan pemeriksaan perdata–pidana/prejudicial geschil, efek putusan pidana, PK karena tipu muslihat/bukti palsu, pelaporan, daluwarsa, perlindungan saksi, KDRT. Uji KUHP/KUHAP lama/baru, peralihan, tanggal perbuatan/tindakan acara dan norma khusus.
+- Bukan perluasan mandiri ke pidana umum, penuntutan/PK pidana umum, kompetensi, biaya atau pengasuhan tanpa kebutuhan material baru. Materi terkait yang sudah tersimpan tetap dapat digunakan.
+- Target: retrieval lokal tanpa riset eksternal rutin untuk cakupan memadai; sumber resmi diprioritaskan, sumber kredibel lain dan sintesis AI sah sesuai AGENTS.
+- Batas penerimaan: [kasasi](kb/TESTS.md#cassation-acceptance-3-7), [lintas perdata–pidana](kb/TESTS.md#acceptance-4-lintas-perdata-pidana); uji sebelumnya bukan jaminan seluruh hukum.
+- Repo Hukum publik menyimpan hukum umum; repo perkara menyimpan fakta, identitas, strategi dan drafting privat. Jangan mencampur atau mengubah repo perkara tanpa mandat.
 
-Fokus: hukum umum yang material bagi perceraian, pembuktian, verstek–verzet, banding, kasasi, PK perdata/PA, serta irisan pidana terkait kesaksian palsu, pemalsuan/manipulasi bukti, penyertaan, hubungan pemeriksaan perdata–pidana dan prejudicial geschil, efek putusan pidana, PK karena tipu muslihat/bukti palsu, pelaporan, daluwarsa, pelindungan saksi dan KDRT. Bedakan KUHP/KUHAP lama dan baru, peralihan, tanggal perbuatan/tindakan acara, dan norma khusus. Tidak memperluas ke pidana umum, penuntutan/PK pidana secara umum, kompetensi, biaya, pengasuhan mandiri atau isu lain tanpa kebutuhan material baru.
-
-AI berwenang mengelola repo mandiri dalam batas mandat. Pelihara atau kembangkan berdasarkan celah material, perubahan hukum, atau kebutuhan baru; jangan mengulang audit/riset yang sudah memadai. Kerjakan unit substantif, commit, verifikasi dan lanjutkan otomatis sesuai mandat dan kapasitas sesi. Konfirmasi hanya keputusan fatal. Kriteria cukup adalah pengetahuan lokal yang akurat, dapat ditelusuri dan diterapkan dalam cakupannya; bukan jumlah sumber, kelengkapan PDF atau kesempurnaan prosedur. Jangan mengubah repo perkara atau memindahkan fakta, identitas atau strategi privat.
+Eksekusi, commit, verifikasi dan lanjutkan sesuai AGENTS. Jangan menjadikan riwayat pengembangan, jumlah dokumen, metadata atau PDF sebagai penghalang pemakaian pengetahuan yang cukup.

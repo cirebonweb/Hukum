@@ -1,4 +1,8 @@
-# Uji retrieval lokal — tahap 3.1
+# Uji retrieval lokal — riwayat penerimaan dan regresi
+
+state: evidence; load only for material regression/validation. Hasil uji terikat cakupan; bukan antrean atau otoritas hukum.
+
+## tahap-3-1
 scope: uji manual AI atas skenario sintetis, bukan perkara aktual; sumber Markdown repo, tanpa PDF/web.
 ## results
 | Skenario | Jalur lokal | Hasil |

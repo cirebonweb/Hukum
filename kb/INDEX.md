@@ -1,6 +1,6 @@
 # KB Index — AI retrieval
 
-Entry point pengetahuan lokal. [README](../README.md) = cakupan dan tujuan; [AGENTS](../AGENTS.md) = mandat kerja AI. Katalog mencatat materi aktual, bukan daftar pekerjaan.
+Entry point isu hukum. [REGISTER](REGISTER.md) = lookup langsung seluruh sumber/putusan menurut identitas file. [README](../README.md) = cakupan/status; [AGENTS](../AGENTS.md) = kontrak operasional. Katalog mencatat materi aktual, bukan daftar pekerjaan.
 
 ## Kontrak penggunaan lintas sesi/model
 
@@ -24,7 +24,7 @@ Buat/gabung/pecah file dan cluster ketika membantu retrieval; tidak perlu templa
 
 ## Retrieval protocol
 
-**Isu → topik → sumber/putusan lokal → penerapan.** Cari isu/alias/nomor instrumen, buka bagian relevan dan locator. Bila katalog belum menjawab, cari nama/path dan isi repo sebelum riset tambahan. Katalog tidak menjamin cakupan seluruh hukum. 
+**Isu → topik → sumber/putusan lokal → penerapan.** Cari isu/alias/nomor instrumen, buka bagian relevan dan locator. Untuk instrumen/putusan tertentu, gunakan REGISTER tanpa memindai seluruh tabel. Bila katalog belum menjawab, cari nama/path dan isi repo sebelum riset tambahan. Katalog tidak menjamin cakupan seluruh hukum. 
 
 ## Catalog — actual coverage
 

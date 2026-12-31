@@ -29,3 +29,11 @@ Catat cakupan pemeriksaan, tanggal/metode dan hasil yang material agar AI tidak 
 ## Acceptance — material checks
 
 Uji yang berpengaruh pada hasil: substansi, dasar yang dapat ditelusuri, versi/periode, hubungan dengan materi lama, link/path yang diperlukan, keamanan data dan kemampuan retrieval menggunakan pertanyaan representatif. Pilih metode uji sendiri; tidak perlu checklist terpisah, kolasi PDF penuh atau uji ulang materi yang tidak berubah. Perbarui [INDEX](INDEX.md) bila ada perubahan pengetahuan/locator. Simpan hasil uji yang akan berguna lintas sesi, lalu commit dan verifikasi.
+
+## Retrieval granularity
+
+- Awali topik baru atau perubahan besar dengan identitas isu, scope, alias dan batas; utamakan jawaban inti, lalu kondisi, pengecualian, akibat dan dasar. Letakkan locator dekat proposisi.
+- Heading stabil dan spesifik; jangan mengganti anchor lama tanpa memeriksa referensi masuk. Tabel kondisi → konsekuensi → dasar jika cabang jelas; narasi sah untuk penafsiran kompleks.
+- Topik menyintesis; sumber menyimpan materi/provenance; putusan menyimpan ratio/amar/batas. Hindari duplikasi normatif yang menciptakan versi bersaing.
+- Tambah/hapus/pindah sumber atau putusan: sinkronkan [REGISTER](REGISTER.md) dari daftar path aktual pada commit yang sama, tanpa menyalin metadata substantif. Perbarui INDEX untuk perubahan retrieval topik. Riwayat tetap di Git/TESTS/BACKLOG sesuai fungsi.
+- Jangan migrasi mekanis ke JSON/YAML atau memecah berdasarkan ukuran saja. Ukur manfaat melalui retrieval tepat, konteks selektif, substansi utuh.

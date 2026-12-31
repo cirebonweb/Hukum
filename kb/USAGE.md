@@ -4,7 +4,7 @@ scope: cakupan aktual [INDEX](INDEX.md).
 
 ## consumer-contract
 
-Repo Hukum menyimpan hukum umum; repo perkara menyimpan fakta, dokumen, strategi, argumentasi dan drafting privat. AI konsumen cukup mulai dari INDEX, ambil topik/sumber lokal yang diperlukan, cocokkan versi, yurisdiksi dan tahap. Gunakan pengetahuan yang cukup langsung tanpa audit atau pengulangan riset. [AGENTS](../AGENTS.md#knowledge-consumption--repo-first-self-contained) menetapkan pemicu material untuk pelengkapan.
+Repo Hukum menyimpan hukum umum; repo perkara menyimpan fakta, dokumen, strategi, argumentasi dan drafting privat. AI konsumen mulai dari INDEX untuk isu atau [REGISTER](REGISTER.md) untuk identitas instrumen/putusan; ambil topik/sumber lokal yang diperlukan, cocokkan versi, yurisdiksi dan tahap. Gunakan pengetahuan yang cukup langsung tanpa audit atau pengulangan riset. [AGENTS](../AGENTS.md#knowledge-consumption--repo-first-self-contained) menetapkan pemicu material untuk pelengkapan.
 
 ## Antarmuka percakapan
 
@@ -26,6 +26,7 @@ Katalog aktual adalah INDEX, bukan daftar duplikat di repo perkara. Materi umum 
 Uji manual: [TESTS](TESTS.md); bukan benchmark independen, audit menyeluruh semua hukum atau validasi setiap PDF.
 
 ## handoff-3-5
+status: historical; bukan inventaris aktif atau instruksi eksekusi.
 Cakupan siap dirujuk dari repo konsumen: 25 sintesis topik (HIR/PA dan keluarga), 44 dokumen sumber/literatur, 7 putusan pembanding pada inventaris konsolidasi. Lihat INDEX untuk katalog kanonis dan batas tiap topik; jumlah ini merupakan inventaris penutupan tahap 2, bukan ukuran kelengkapan seluruh hukum. Uji manual 3.1 (7 skenario), 3.2 (6 skenario), 3.3 (1 perbaikan dan uji ulang) tersimpan di TESTS. Untuk adopsi, repo konsumen cukup memiliki petunjuk menuju https://github.com/cirebonweb/Hukum/blob/main/kb/INDEX.md dan panduan ini; rujuk commit tertentu bila reproduksibilitas diperlukan. Tidak perlu menyalin seluruh sumber hukum. Materi umum di luar cakupan, kandidat putusan belum primer, kutipan belum lengkap, konflik belum terselesaikan dan arsip PDF pending tidak boleh dianggap tervalidasi penuh. Serah terima cakupan selesai; tidak ada perubahan, penghapusan atau penghubungan aktual pada repo 4135 dalam sesi pembangunan ini.
 
 ## irisan-perdata-pidana-4
