@@ -56,7 +56,7 @@ Tidak memigrasikan naskah gugatan/perlawanan/banding, putusan perkara privat, bu
 ## Arsip tambahan — kandidat pemeliharaan terarah
 Inventaris warisan audit 31 Desember 2026 dipertahankan hanya sebagai petunjuk lokasi untuk kebutuhan material; Batch B–E sudah ditutup. Tidak menjadi antrean wajib dan bukan klaim pemeriksaan identitas/hash. Sebelum penggunaan jika diperlukan, cek biner dan locator sesuai AGENTS; jangan mengulang audit yang sudah sah.
 
-Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. AI harus memeriksa biner, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Kerjakan hanya ketika diperlukan untuk cakupan roadmap aktif atau pemeliharaan material.
+Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (empat sumber kasasi telah diintegrasikan pada 3.7.a, dikeluarkan dari inventaris ini) (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. Untuk kandidat yang masih tercantum, AI memeriksa biner jika material, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Kerjakan hanya ketika diperlukan untuk cakupan roadmap aktif atau pemeliharaan material.
 
 - `sema-7-2012.pdf` — SEMA Nomor 7 Tahun 2012 — Rumusan hukum hasil rapat pleno kamar
 - `buku-ii-pa-2013.pdf` — Buku II PA edisi revisi 2013 — Pedoman Pelaksanaan Tugas dan Administrasi Peradilan Agama
@@ -72,9 +72,6 @@ Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (penc
 - `uu-1-2024.pdf` — UU 1/2024 — Perubahan kedua UU ITE
 - `20-puu-xiv-2016.pdf` — MK 20/PUU-XIV/2016
 - `sema-1-2022.pdf` — SEMA 1/2022 — Rumusan kamar
-- `uu-5-2004.pdf` — UU 5/2004 — Perubahan UU MA
-- `uu-3-2009.pdf` — UU 3/2009 — Perubahan kedua UU MA
-- `perma-6-2022.pdf` — PERMA 6/2022
 
 Kompilasi resmi edisi 12 (2026) dipilih sebagai satu kandidat arsip bersama SEMA yang belum tersedia; periksa cakupan dan locator masing-masing sebelum menghubungkan sumber Markdown. Pertahankan identitas SEMA dan relasi perubahan, jangan mengganti origin historis atau mengklaim transkripsi lengkap. Periksa kembali kebutuhan PDF terpisah hanya jika kekurangan material terbukti.
 
@@ -90,5 +87,4 @@ Delapan PDF terakhir ditemukan di Drive pada 31 Desember 2026 berdasarkan nama, 
 | [perma-1-2016.pdf](https://drive.google.com/file/d/17NHVcu5sCBinIJu0ulwYBf59IHTlelDM/view?usp=drivesdk) | 294853 |
 | [perma-3-2022.pdf](https://drive.google.com/file/d/1MKxjdtW7q8bNyyMTSD6TPFntwmxpk1fh/view?usp=drivesdk) | 413121 |
 | [uu-35-2014.pdf](https://drive.google.com/file/d/1FYujTDkjS4cGhOrvl7-k4SLpDU3MWPOQ/view?usp=drivesdk) | 536857 |
-| [sk-kma-207-2023.pdf](https://drive.google.com/file/d/14n1Xz775AKx4xjs8Lczlul36oG4LYAiR/view?usp=drivesdk) | 25202771 |
 | [sema-6-1994.pdf](https://drive.google.com/file/d/10c4qA8C2DabkzrPgL2Emvl43mS4NQbGZ/view?usp=drivesdk) | 53670 |
