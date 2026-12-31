@@ -10,6 +10,10 @@ Eskalasi hanya atas pemicu konkret yang material: norma/versi/locator atau kutip
 
 Status validasi eksplisit bila tersedia memperjelas cakupan pemeriksaan, bukan tiket wajib untuk memakai materi lama. Baca batas material pada sumber/topik; tidak perlu membuka arsip PDF, audit, BACKLOG atau TESTS untuk penggunaan rutin.
 
+## Jawaban kepada pengguna dan celah pengetahuan
+
+Saat menjawab pertanyaan hukum, jawab langsung dari pengetahuan lokal yang mencukupi dengan bahasa yang sesuai pengguna dan dasar hukum/locator yang relevan. Berlaku untuk diskusi biasa, pertanyaan hipotetis maupun drafting di repo perkara atau Hukum. Bila ada celah material, bedakan bagian yang dapat dijawab lokal dari bagian yang belum tercakup; nyatakan secara spesifik bahwa Repo Hukum belum memuat/memadai untuk bagian tersebut, apa yang kurang dan dampaknya, serta tawarkan pelengkapan basis pengetahuan. Bedakan kekurangan pengetahuan hukum, keterbatasan akses teknis, dan fakta perkara yang belum diketahui; jangan menyebut semuanya celah repo. Jika pengguna meminta pelengkapan, teliti hanya kekurangan tersebut dan integrasikan hasil yang terverifikasi ke sumber/topik kanonis sesuai otorisasi dan privasi. Jika riset tambahan dilakukan untuk menjawab langsung, jelaskan bahwa materi tambahan berasal dari luar repo dan jangan klaim sudah terintegrasi bila belum. Tidak perlu label kecukupan rutin apabila jawaban lokal memadai.
+
 ## Layout
 
 | Namespace (relatif terhadap `kb/`) | Isi kanonis | Kunci pencarian |
