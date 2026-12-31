@@ -50,6 +50,8 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Beban pembuktian](topics/acara-perdata/beban-pembuktian.md) | bewijslast; dalil; bantahan; risiko tidak terbukti; kecukupan; persangkaan; Verzet; penilaian hakim | [HIR 163–176](sources/reglemen/hir.md#pasal-163), [BW 1865–1866,1915–1928](sources/reglemen/kuhperdata.md), [SEMA 3/2015](sources/sema/sema-3-2015.md), [MA 2146 K/Pdt/1986](decisions/ma/2146-k-pdt-1986.md): alokasi per proposisi, inferensi dan amar; kesaksian/surat/elektronik pendalaman lanjut. |
 | [Kesaksian](topics/acara-perdata/kesaksian.md) | saksi; sumpah; kecakapan; de auditu; unus testis; keluarga; syiqaq; persesuaian | HIR 139–152,169–173; BW 1905–1912; PP 9/1975 22; UU PA 76; SEMA 3/2015; pembanding PA Ruteng dan publikasi MA/Badilag; batas verifikasi putusan lama tercatat. |
 | [Bukti surat dan pengakuan](topics/acara-perdata/bukti-surat-pengakuan.md) | akta; fotokopi; asli; salinan; legalisasi; tanda tangan; pengakuan utuh; status | HIR 137–138,165,174–176; BW 1867–1880,1886–1891,1923–1928; publikasi pembanding dan batas sumber. |
+| [Bukti elektronik](topics/acara-perdata/bukti-elektronik.md) | chat; screenshot; intersepsi; autentisitas; integritas; TTE; akses | UU ITE 5–7,11–15,30–31; MK 20/2016; PERMA dan SK 363. |
+| [Pembuktian — konsolidasi](topics/acara-perdata/pembuktian.md) | alokasi; kecukupan; matriks; 2.4 | Navigasi empat sintesis dan uji hipotetis. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
