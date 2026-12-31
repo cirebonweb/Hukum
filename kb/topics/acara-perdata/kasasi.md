@@ -15,3 +15,20 @@ A. Tidak menyerahkan memori dalam 14 hari → berbeda dari banding. B. Memori me
 
 ## formal-screening
 [UU 5/2004 dan 3/2009](../../sources/uu/uu-5-2004.md#pasal-45a): kasasi tidak memenuhi syarat formal atau masuk perkara yang dibatasi dapat dinyatakan tidak diterima oleh ketua pengadilan pertama tanpa pengiriman berkas; tidak sama dengan penolakan MA atas alasan materiil. Penetapan menurut 45A(4) tidak dapat diajukan upaya hukum. Periksa [SEMA 11/2010](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-11-tahun-2010/download/dokumen) untuk nomenklatur, jangan menggeneralisasi surat keterangan era 2005. Pasal 50(2) menggunakan hukum pembuktian tingkat pertama ketika MA membatalkan dan mengadili sendiri. Publikasi Kepaniteraan tentang [prosedur kasasi](https://kepaniteraan.mahkamahagung.go.id/id/prosedur-berperkara/permohonan-kasasi) membedakan tambahan memori setelah 14 hari sebagai ad informandum, bukan alasan pembatalan yang diajukan tepat waktu. Bukan cara menghidupkan permohonan tanpa memori. UU PA 64 mengatur penundaan pelaksanaan dan pengecualian amar dapat dijalankan dahulu.
+
+## operational-checklist
+Sumber: [UU MA 43–48](../../sources/uu/uu-14-1985.md#pasal-43-48), [PERMA 6/2022](../../sources/perma/perma-6-2022.md#screening-and-transmission), [SK 207/2023](../../sources/sk-kma/sk-kma-207-2023.md#implementation).
+| Tahap | Kontrol |
+|---|---|
+| Putusan banding | Periksa salinan lengkap, pemberitahuan sah, penerima/kuasa, tanggal kejadian; publikasi bukan otomatis pemberitahuan. |
+| Permohonan | 14 hari sejak pemberitahuan; pengadilan pengaju tingkat pertama; periksa satu kali, upaya sebelumnya, pengecualian dan kuasa khusus. |
+| Biaya/register | Periksa e-SKUM, rekening resmi, bukti pembayaran berhasil, tanggal akta/register; jangan menganggap unggah saja cukup. Prodeo berdasarkan penetapan yang berlaku, bukan asumsi. |
+| Memori | Wajib 14 hari sejak pencatatan permohonan; simpan dokumen final, tanda terima dan timestamp. |
+| Pemberitahuan | Permohonan maksimum 5 Hari setelah register menurut PERMA 10, bukan tenggang pihak. Salinan memori melalui jalur resmi. |
+| Kontra | 14 hari sejak menerima salinan memori; pengguna SIP mengunggah, nonpengguna dibantu kepaniteraan. Tidak mengajukan kontra bukan otomatis pengakuan. |
+| Inzage | Periksa pemberitahuan dan jadwal resmi SIP, daftar bundel, putusan kedua tingkat, relaas, bukti, memori/kontra dan kuasa; dokumentasikan kekurangan melalui panitera. Jangan menerapkan otomatis inzage banding 3 hari atau menciptakan tenggang baru. |
+| QC/pengiriman | PERMA 27: maksimal 3 Hari sesudah inzage berakhir; pemeriksaan kelengkapan dan pernyataan elektronik panitera. MA meminta pelengkapan maksimal 7 Hari, bukan tambahan tenggang memori. |
+| Putusan | Cocokkan amar, biaya dan akibat status; periksa pemberitahuan resmi. |
+Contoh hitung hari (tanpa libur/pengecualian): pemberitahuan putusan tanggal 2 → hari ke-14 tanggal 16; register tanggal 5 → memori tanggal 19; salinan memori diterima tanggal 9 → kontra tanggal 23. Jangan menggabungkan tiga pemicu. HIR 391 mengeluarkan hari pemicu dari hitungan; periksa aturan hari terakhir dan rezim khusus. Untuk konflik jam kerja PERMA vs FAQ 23.59, utamakan pengajuan, pembayaran dan memori sebelum akhir jam kerja; FAQ tentang biaya tidak memperpanjang memori.
+## cost-and-screening
+Pisahkan biaya proses MA, PNBP, ongkos pemberitahuan dan panjar lokal; cek rincian e-SKUM serta tarif resmi pada waktu permohonan, jangan mengarang satu tarif total nasional. Lihat [biaya perkara](biaya-perkara.md#dimensions) dan UU MA 46. Jika perkara disaring formal, [PERMA 26](../../sources/perma/perma-6-2022.md#screening-and-transmission) mengatur pengembalian biaya proses yang semestinya dikirim ke MA, bukan otomatis seluruh pengeluaran. Penetapan formal berdasarkan 45A berbeda dari putusan MA menolak alasan materiil. Bila sistem bermasalah, dokumentasikan kejadian dan segera hubungi kepaniteraan resmi; tidak mengasumsikan perpanjangan otomatis. Detail durasi inzage kasasi, tarif terbaru dan lampiran penuh SK 207 belum dikolasi; gunakan pemberitahuan resmi dan aturan yang berlaku sebelum tindakan konkret.
