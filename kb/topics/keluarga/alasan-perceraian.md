@@ -25,3 +25,6 @@ coverage: alasan, unsur, periode, syiqaq dan bukti; sumber SEMA berupa publikasi
 
 ## syiqaq-category-control
 [Buku II PA 2026 hlm. 819–820 l–m](../../sources/sk-kma/sk-kma-159-2026.md#syiqaq-category) melarang perubahan timbal balik kategori perselisihan terus-menerus dan syiqaq menurut catatan pemeriksaan terdahulu. Sejalan dengan SEMA 3/2015 C.7 tentang syiqaq yang didalilkan sejak awal. Uji posita, fungsi kutipan UU PA 76, acara yang benar-benar ditempuh dan tanggal tindakan; penyebutan Pasal 76 saja belum membuktikan perubahan kategori. Tidak berlaku surut. Bedakan mendengar keluarga/orang dekat menurut PP 22(2) dari kekhususan saksi dan hakam menurut UU PA 76; tidak menetapkan kuota saksi tiap pihak.
+
+## doctrinal-attribution
+Atribusi kutipan Al-Muhadzab jilid II hlm. 82 yang beredar dalam putusan belum terverifikasi terhadap edisi dan teks asli pada penelitian terdahulu. Jangan mengganti dengan teks lain, menebak terjemahan atau menyebutnya ratio mengikat. Doktrin tidak menggantikan pembuktian unsur UU Perkawinan 39(2), PP 9/1975 19 dan 22 serta pedoman kamar menurut periode. Cukup uji norma langsung dan fakta yang ditetapkan; penelusuran edisi hanya bila kutipan persis material.
