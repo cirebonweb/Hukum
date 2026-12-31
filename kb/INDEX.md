@@ -61,9 +61,9 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Kasasi](topics/acara-perdata/kasasi.md) | judex juris; alasan hukum; 30; 45A; memori; tenggang; amar | UU MA 14/1985 jo.5/2004 jo.3/2009, PERMA 6/2022, SK 207/2023; syarat, alasan, elektronik, batas fakta. |
 | [Upaya hukum — konsolidasi](topics/acara-perdata/upaya-hukum.md) | verzet; banding; kasasi; 2.6 | Peta pemilihan jalur dan kontrol tenggang/argumentasi. |
 | [PTA Palangka Raya 12/2025](decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md) | banding verzet; perselisihan; pisah enam bulan; de auditu; nafkah | Pembanding primer RBg, koreksi fakta dan unsur, pembatalan dua putusan, penolakan pokok; batas generalisasi. |
-
 | [PA Probolinggo 94/2025](decisions/pa-probolinggo/94-pdt-g-2025-pa-prob.md) | verstek ditolak; HIR; pisah rumah; saksi | Primer tingkat pertama, perpisahan terbukti tetapi alasan cerai tidak; batas generalisasi. |
-| [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding; inzage; bundel; tanggapan kontra memori | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi; [audit banding](topics/acara-perdata/penalaran-putusan.md#audit-banding): inzage, bundel, bukti tambahan, kontra memori dan batas kanal SIP; empat uji hipotetis. |
+| [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding; inzage; bundel; tanggapan kontra memori | Audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi; [audit banding](topics/acara-perdata/penalaran-putusan.md#audit-banding): inzage, bundel, bukti tambahan, kontra memori dan batas kanal SIP; empat uji hipotetis; [kontrol pembanding](topics/acara-perdata/penalaran-putusan.md#practice-controls). |
+| [Surat kuasa khusus](topics/acara-perdata/surat-kuasa.md) | kuasa banding; kasasi; insidentil; penggantian kuasa; kewenangan wakil | HIR 123, [SEMA 6/1994](sources/sema/sema-6-1994.md), rumusan kamar perdata SEMA 7/2012; batas kuasa dan audit formil. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
