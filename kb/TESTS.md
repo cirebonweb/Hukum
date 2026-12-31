@@ -111,3 +111,5 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 - Akta diterbitkan ketika verzet sudah terdaftar: bedakan kesalahan catatan administratif dengan putusan; laporan PA Tulungagung membuktikan kemungkinan, bukan hasil verzet. Lulus.
 - Cerai talak sudah ikrar; PK karena kekhilafan nyata: UU PA 70–71 dan SEMA 7/2012 Agama 3 dibaca bersama, bukan aturan cerai gugat. Lulus.
 - Mengetahui lewat foto akta/QR elektronik: bukan otomatis pemberitahuan resmi amar. Periksa dokumen, tanggal tahu dan tenggang; tidak menunggu penyidikan atau koreksi data. Lulus.
+
+- Loket menolak pencatatan verzet karena BHT vs majelis menjatuhkan putusan NO: [SIWAS dan banding](topics/acara-perdata/akta-cerai-setelah-verstek.md#penolakan-administratif-dan-siwas). Penolakan administratif → minta penerimaan/penelaahan Ketua PA, dokumentasikan dan bila perlu pengaduan; putusan NO → banding tepat waktu. Pengaduan tidak menggantikan/tidak menangguhkan upaya hukum. Lulus.
