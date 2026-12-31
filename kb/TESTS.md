@@ -171,3 +171,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-uu-pidana-ite
 2026-12-31; snapshot 77deac0d48c387aea4465ba28381c15b16db44cc. Audit enam sumber terakhir UU; peta retrieval/editorial dan kontrol temporal terpisah KUHP, KUHAP, LPSK, ITE, norma khusus. Seluruh heading dan bagian ekstrak lama identik; 6 tautan lokal awal, 66 setelah perubahan, 59 anchor, path dan anchor internal diperiksa sebelum commit. Tidak mengulang kolasi primer atau pemeriksaan status eksternal. Seluruh 20 dokumen sources/uu melewati audit terarah; integrasi akhir tetap diperlukan. Checkpoint README.
+
+
+## ai-only-audit-sources-perma-elektronik-mediasi
+2026-12-31; snapshot 46a398a4339cda7dc40dda5a06b43a4bdba4482a. Audit lima sumber PERMA; peta retrieval, versi induk/perubahan, persetujuan media vs kewajiban mediasi, waktu normatif vs jadwal teknis, konflik hierarki tetap terbuka, provenance dan coverage. Semua heading lama dan ekstrak dipertahankan (satu rujukan historis tahap diganti tautan aktif). 17 tautan lokal awal; 94 setelah perubahan, 80 anchor. Path dan anchor internal diperiksa sebelum commit; tidak mengulang kolasi primer/status eksternal. Checkpoint README.
