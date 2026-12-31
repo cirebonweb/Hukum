@@ -1,6 +1,6 @@
 # Hukum — AI Only
 
-Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber menjadi pengetahuan; repo perkara menggunakan pengetahuan untuk argumentasi dan drafting. Prioritas awal HIR (Jawa/Madura), PA dan perdata; RBg diperdalam ketika material. Target: retrieval lokal tanpa riset eksternal rutin untuk materi tercakup.
+Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber menjadi pengetahuan; repo perkara menggunakan pengetahuan untuk argumentasi dan drafting. Prioritas awal HIR (Jawa/Madura), PA dan perdata; RBg diperdalam ketika material. Target: retrieval lokal tanpa riset eksternal rutin untuk materi tercakup; hasil validasi dan riset diwariskan lintas sesi/model. Kecukupan pengetahuan lokal yang dapat dipercaya dalam cakupannya adalah kriteria utama, bukan volume PDF atau pengulangan verifikasi.
 
 - Konsumen: [kb/INDEX.md](kb/INDEX.md); [panduan integrasi](kb/USAGE.md) untuk pengaturan awal.
 - Pembangun: [AGENTS.md](AGENTS.md), [kb/FORMAT.md](kb/FORMAT.md), [kb/BACKLOG.md](kb/BACKLOG.md), roadmap di bawah.
