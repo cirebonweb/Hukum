@@ -18,5 +18,8 @@ Unduh PDF dan unggah ke path tujuan (atau kirim via chat). Jika tautan gagal, ca
 | UU 11/2008 dan UU 19/2016 — ITE | JDIH BPK, telusuri nomor | `kb/sources/uu/uu-11-2008.pdf`, `kb/sources/uu/uu-19-2016.pdf` |
 | UU 1/2024 — Perubahan kedua UU ITE | [PDF BPK](https://peraturan.bpk.go.id/Download/332870/UU%20Nomor%201%20Tahun%202024.pdf) | `kb/sources/uu/uu-1-2024.pdf` |
 | MK 20/PUU-XIV/2016 | [JDIH MK](https://jdih.mkri.id/produk-hukum/putusan?frase=20%2FPUU-XIV%2F2016&jenis=PUU&page=1&search=20%2FPUU-XIV%2F2016&tahun=) | `kb/decisions/mk/20-puu-xiv-2016.pdf` |
+| UU 1/1974 — Perkawinan | [PDF BPK](https://peraturan.bpk.go.id/Download/36382/UU_Nomor_1_Tahun_1974.pdf) | `kb/sources/uu/uu-1-1974.pdf` |
+| SEMA 1/2022 — Rumusan kamar | [Kompilasi resmi edisi 10](https://kepaniteraan.mahkamahagung.go.id/images/artikel/Buku_Kompilasi_Rapat_Pleno_Ed_10_tanpa_ttd.pdf#page=168); utamakan PDF mandiri | `kb/sources/sema/sema-1-2022.pdf` |
+| SEMA 3/2023 — Rumusan kamar | [Kepaniteraan MA](https://kepaniteraan.mahkamahagung.go.id/id/registry-news/2298-inilah-rumusan-hukum-hasil-kesepakatan-pleno-kamar-2023) | `kb/sources/sema/sema-3-2023.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.
