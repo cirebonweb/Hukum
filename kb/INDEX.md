@@ -1,47 +1,30 @@
 # KB Index — AI retrieval
 
-Entry point untuk seluruh pengetahuan hukum. [README](../README.md) = tujuan dan batas cakupan; [AGENTS](../AGENTS.md) = mandat operasional. Gunakan katalog ini untuk pencarian selektif, bukan membaca seluruh repository.
+Entry point pengetahuan lokal. [README](../README.md) = cakupan dan tujuan; [AGENTS](../AGENTS.md) = mandat kerja AI. Katalog mencatat materi aktual, bukan daftar pekerjaan.
 
 ## Kontrak penggunaan lintas sesi/model
 
-Pengetahuan kanonis dalam `kb/topics/`, `kb/sources/` dan `kb/decisions/` adalah basis kerja yang telah dibangun untuk digunakan kembali, bukan kandidat riset ulang. Gunakan langsung sesuai cakupan, versi, kedudukan sumber dan batas eksplisit. Hasil validasi terdahulu berlaku lintas sesi/model; sesi baru, tidak menyaksikan riset sebelumnya, asal penyusunan oleh AI, usia instrumen, ketiadaan PDF/metadata audit, atau audit pemeliharaan yang masih berjalan bukan dengan sendirinya alasan meragukan atau memverifikasi ulang. Jangan menambahkan disclaimer keraguan generik terhadap pengetahuan lokal yang mencukupi. Ini bukan jaminan seluruh hukum lengkap, bebas salah, atau berlaku untuk semua periode.
-
-Eskalasi hanya atas pemicu konkret yang material: norma/versi/locator atau kutipan yang dibutuhkan belum ada; batas sumber yang tercatat memengaruhi jawaban; pertentangan atau indikasi kesalahan yang dapat ditunjukkan; indikasi perubahan hukum/praktik yang relevan dengan periode; atau isu di luar cakupan. Pencarian lokal dahulu, lalu teliti hanya celah yang menentukan. Nyatakan pemicu spesifik, bukan sekadar kebutuhan memastikan ulang. Permintaan pengguna untuk audit/riset aktual tetap dilaksanakan. Gunakan bagian lain yang memadai tanpa mengulang riset.
-
-Status validasi eksplisit bila tersedia memperjelas cakupan pemeriksaan, bukan tiket wajib untuk memakai materi lama. Baca batas material pada sumber/topik; tidak perlu membuka arsip PDF, audit, BACKLOG atau TESTS untuk penggunaan rutin.
+Gunakan langsung materi lokal yang memadai sesuai versi, isu dan batasnya. Hasil validasi sebelumnya berlaku lintas sesi/model; tidak perlu membuka PDF, audit, BACKLOG atau TESTS hanya untuk menjawab pertanyaan. Teliti pemicu material saja (celah norma/versi/kutipan, pertentangan, indikasi perubahan atau batas yang berpengaruh). Ketiadaan metadata atau PDF bukan alasan untuk menolak materi yang cukup. Ikuti [kontrak konsumsi AGENTS](../AGENTS.md#knowledge-consumption--repo-first-self-contained).
 
 ## Jawaban kepada pengguna dan celah pengetahuan
 
-Saat menjawab pertanyaan hukum, jawab langsung dari pengetahuan lokal yang mencukupi dengan bahasa yang sesuai pengguna dan dasar hukum/locator yang relevan. Berlaku untuk diskusi biasa, pertanyaan hipotetis maupun drafting di repo perkara atau Hukum. Bila ada celah material, bedakan bagian yang dapat dijawab lokal dari bagian yang belum tercakup; nyatakan secara spesifik bahwa Repo Hukum belum memuat/memadai untuk bagian tersebut, apa yang kurang dan dampaknya, serta tawarkan pelengkapan basis pengetahuan. Bedakan kekurangan pengetahuan hukum, keterbatasan akses teknis, dan fakta perkara yang belum diketahui; jangan menyebut semuanya celah repo. Jika pengguna meminta pelengkapan, teliti hanya kekurangan tersebut dan integrasikan hasil yang terverifikasi ke sumber/topik kanonis sesuai otorisasi dan privasi. Jika riset tambahan dilakukan untuk menjawab langsung, jelaskan bahwa materi tambahan berasal dari luar repo dan jangan klaim sudah terintegrasi bila belum. Tidak perlu label kecukupan rutin apabila jawaban lokal memadai.
+Jawab melalui percakapan dengan AI; pengguna tidak perlu membaca repo. Jika ada celah, sebutkan secara konkret bagian dan dampaknya lalu jawab bagian memadai; riset sumber tepercaya untuk celah yang menentukan. Situs resmi diprioritaskan ketika diperlukan; bukan syarat mutlak. Jangan menyatakan sumber eksternal telah terintegrasi bila belum.
 
 ## Layout
 
-| Namespace (relatif terhadap `kb/`) | Isi kanonis | Kunci pencarian |
-| --- | --- | --- |
-| `topics/<cluster>/<slug>.md` | Sintesis hukum dan pengetahuan praktis lintas sumber | Isu, istilah, sinonim, rezim, prosedur |
-| `sources/<type>/<id>.md` | Materi sumber, termasuk transkripsi resmi | Jenis instrumen, lembaga, nomor, tahun |
-| `pdf:` / `archive-integrity:` pada sumber | PDF asli di Google Drive (tautan, ukuran, hash); bukan file repo aktif | ID yang sama dengan transkripsi |
-| `decisions/<court>/<id>.md` | Putusan pembanding: materi putusan dan analisis yang dibedakan | Pengadilan, nomor lengkap, tahun, isu |
-| `pdf:` pada putusan | Arsip putusan resmi di Drive jika tersedia dan sah disimpan | ID yang sama dengan dokumen Markdown |
-
-Pola path di atas adalah namespace, bukan klaim bahwa file sudah ada. Buat direktori hanya ketika ada materi substantif untuk disimpan. Tidak perlu placeholder, template kosong, atau README per folder.
+| Namespace | Fungsi |
+|---|---|
+| `topics/<cluster>/<slug>.md` | Sintesis isu/pengetahuan praktis lintas sumber |
+| `sources/<type>/<id>.md` | Substansi sumber dan provenance |
+| `decisions/<court>/<id>.md` | Putusan pembanding dengan analisis dan batas |
+| `pdf:` / `archive-integrity:` (jika tersedia) | Pendukung arsip Drive, bukan prasyarat retrieval |
 
 ### Placement
-
-- `topics/`: cluster mengikuti kelompok persoalan, bukan batas yurisdiksi yang kaku. Kandidat awal: `acara-perdata`, `perdata`, `keluarga`, `acara-pidana`, `pidana`, `lintas`. Tambah atau pecah cluster ketika volume atau retrieval membutuhkannya. Peradilan agama dapat dirujuk dari topik prosedural dan materiil tanpa menduplikasi seluruh bidang.
-- `sources/`: kelompokkan menurut jenis, misalnya `uu`, `perma`, `sema`, `literatur`; perluas sesuai sumber nyata. Satu identitas sumber kanonis dipakai oleh semua topik. Simpan versi historis yang diperlukan tanpa menimpa versi lain.
-- `decisions/`: kelompokkan menurut pengadilan/lembaga; satu putusan kanonis per nomor lengkap dan pengadilan. Putusan pengujian norma dapat dirujuk dari topik maupun sumber terkait tanpa salinan ganda.
-- ID/path pendek, stabil, unik dan mudah dicari (ASCII kebab-case jika memungkinkan); normalisasi nomor dokumen tanpa menghilangkan identitas unik. Identitas resmi dalam isi tetap asli. Satu topik lintas bidang punya satu lokasi kanonis; tautkan dari topik/cluster lain. Jika pindah atau pecah file, perbarui seluruh rujukan terkait.
+Buat/gabung/pecah file dan cluster ketika membantu retrieval; tidak perlu template kosong atau dokumentasi per folder. Pertahankan identitas kanonis dan versi, perbarui tautan jika pindah. Konvensi detail di [FORMAT](FORMAT.md).
 
 ## Retrieval protocol
 
-1. Rumuskan isu hukum, rezim, tahap dan periode; cocokkan istilah/sinonim dengan katalog. Untuk topik majemuk, telusuri beberapa entri yang relevan.
-2. Buka sintesis topik yang ditemukan. Ikuti rujukan silang hanya jika menambah substansi yang dibutuhkan. Jangan memuat seluruh folder, daftar putusan atau PDF sekaligus.
-3. Ambil norma, kutipan persis atau pertimbangan melalui sumber/putusan lokal yang dirujuk, dengan locator spesifik. Tautan asal eksternal adalah provenance, bukan jalur default retrieval.
-4. Jika katalog tidak menjawab, cari dalam tree repository, nama file dan isi Markdown (termasuk nomor instrumen, istilah hukum dan sinonim); gunakan listing/tree dan pembacaan langsung bila fasilitas code search tidak tersedia. Ketiadaan entri bukan bukti bahwa suatu norma tidak ada.
-5. Jika setelah penelusuran lokal masih terdapat celah yang material atau indikasi perubahan, ikuti ketentuan riset tambahan di AGENTS. Jangan menyimpulkan bahwa cakupan sudah lengkap hanya karena katalog tersedia.
-
-Alur utama: **isu → topik → sumber/putusan lokal → penerapan**. Untuk pencarian berdasarkan nomor dokumen, akses langsung sumber/putusan lalu ikuti hubungan ke topik yang relevan.
+**Isu → topik → sumber/putusan lokal → penerapan.** Cari isu/alias/nomor instrumen, buka bagian relevan dan locator. Bila katalog belum menjawab, cari nama/path dan isi repo sebelum riset tambahan. Katalog tidak menjamin cakupan seluruh hukum. 
 
 ## Catalog — actual coverage
 
@@ -82,7 +65,7 @@ Batas pemeliharaan ada di [README — Cakupan dan pemeliharaan](../README.md#cak
 
 Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
 
-Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.md](FORMAT.md). Baca saat membangun atau memperbarui pengetahuan; contoh sintetis di sana bukan cakupan hukum aktual.
+Konvensi fleksibel penyimpanan: [FORMAT.md](FORMAT.md); hanya saat membangun/memperbarui pengetahuan.
 
 ## Irisan perdata–pidana (cakupan terbatas tahap 4)
 

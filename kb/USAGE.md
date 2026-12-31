@@ -1,16 +1,14 @@
 # Penggunaan Repo Hukum oleh repo perkara
-scope: integrasi konsumen untuk acara perdata PA/HIR, pemanggilan, verstek–verzet, pembuktian, perceraian, koreksi pertimbangan, banding dan kasasi dalam cakupan INDEX.
-## consumer-contract
-Repo Hukum = pengetahuan hukum umum; repo perkara = fakta, dokumen, strategi, argumentasi dan drafting privat. Mulai setiap tugas hukum dari [INDEX](INDEX.md), bukan README/BACKLOG/TESTS/Pending atau audit PDF. Buka topik terpilih, lalu sumber/putusan lokal sesuai locator. Jangan memuat seluruh repo atau mengulang riset bila substansi cukup. Versi norma harus cocok dengan yurisdiksi, tanggal tindakan dan tahap perkara.
-Pengetahuan kanonis dalam `kb/topics/`, `kb/sources/` dan `kb/decisions/` adalah basis kerja yang telah dibangun untuk digunakan kembali, bukan kandidat riset ulang. Gunakan langsung sesuai cakupan, versi, kedudukan sumber dan batas eksplisit. Hasil validasi terdahulu berlaku lintas sesi/model; sesi baru, tidak menyaksikan riset sebelumnya, asal penyusunan oleh AI, usia instrumen, ketiadaan PDF/metadata audit, atau audit pemeliharaan yang masih berjalan bukan dengan sendirinya alasan meragukan atau memverifikasi ulang. Jangan menambahkan disclaimer keraguan generik terhadap pengetahuan lokal yang mencukupi. Ini bukan jaminan seluruh hukum lengkap, bebas salah, atau berlaku untuk semua periode.
 
-Eskalasi hanya atas pemicu konkret yang material: norma/versi/locator atau kutipan yang dibutuhkan belum ada; batas sumber yang tercatat memengaruhi jawaban; pertentangan atau indikasi kesalahan yang dapat ditunjukkan; indikasi perubahan hukum/praktik yang relevan dengan periode; atau isu di luar cakupan. Pencarian lokal dahulu, lalu teliti hanya celah yang menentukan. Nyatakan pemicu spesifik, bukan sekadar kebutuhan memastikan ulang. Permintaan pengguna untuk audit/riset aktual tetap dilaksanakan. Gunakan bagian lain yang memadai tanpa mengulang riset.
+scope: cakupan aktual [INDEX](INDEX.md).
+
+## consumer-contract
+
+Repo Hukum menyimpan hukum umum; repo perkara menyimpan fakta, dokumen, strategi, argumentasi dan drafting privat. AI konsumen cukup mulai dari INDEX, ambil topik/sumber lokal yang diperlukan, cocokkan versi, yurisdiksi dan tahap. Gunakan pengetahuan yang cukup langsung tanpa audit atau pengulangan riset. [AGENTS](../AGENTS.md#knowledge-consumption--repo-first-self-contained) menetapkan pemicu material untuk pelengkapan.
 
 ## Antarmuka percakapan
 
-Antarmuka pengguna adalah percakapan dengan AI, bukan pembacaan file repository. AI adalah pengelola, peneliti, validator, kontributor, pemelihara dan konsumen langsung pengetahuan; manusia menetapkan tujuan, mengajukan pertanyaan, memberi arahan dan menangani intervensi teknis yang diperlukan. AI menangani navigasi, retrieval dan sintesis; jangan meminta pengguna menelusuri JDIH, Markdown atau PDF untuk memperoleh jawaban yang dapat diberikan AI.
-
-Saat menjawab pertanyaan hukum, jawab langsung dari pengetahuan lokal yang mencukupi dengan bahasa yang sesuai pengguna dan dasar hukum/locator yang relevan. Berlaku untuk diskusi biasa, pertanyaan hipotetis maupun drafting di repo perkara atau Hukum. Bila ada celah material, bedakan bagian yang dapat dijawab lokal dari bagian yang belum tercakup; nyatakan secara spesifik bahwa Repo Hukum belum memuat/memadai untuk bagian tersebut, apa yang kurang dan dampaknya, serta tawarkan pelengkapan basis pengetahuan. Bedakan kekurangan pengetahuan hukum, keterbatasan akses teknis, dan fakta perkara yang belum diketahui; jangan menyebut semuanya celah repo. Jika pengguna meminta pelengkapan, teliti hanya kekurangan tersebut dan integrasikan hasil yang terverifikasi ke sumber/topik kanonis sesuai otorisasi dan privasi. Jika riset tambahan dilakukan untuk menjawab langsung, jelaskan bahwa materi tambahan berasal dari luar repo dan jangan klaim sudah terintegrasi bila belum. Tidak perlu label kecukupan rutin apabila jawaban lokal memadai.
+Pengguna cukup mengajukan pertanyaan kepada AI; jangan alihkan navigasi atau riset kepada pengguna. Jawab bagian yang memadai. Jika ada celah material, jelaskan dampaknya, gunakan sumber eksternal terpercaya yang cukup bila perlu, bedakan bagian yang belum terintegrasi, lalu simpan pengetahuan umum sesuai mandat. Jangan menyalin fakta/identitas perkara privat ke Hukum.
 
 ## workflow
 1. Dari repo perkara, identifikasi fakta dan status verifikasi, posisi pihak, objek, tahap dan tenggang; rumuskan isu hukum umum tanpa menyalin fakta privat ke Repo Hukum.
@@ -20,7 +18,9 @@ Saat menjawab pertanyaan hukum, jawab langsung dari pengetahuan lokal yang mencu
 5. Simpan drafting perkara konkret di repo perkara saja; diskusi hukum umum dapat berlangsung langsung di Hukum tanpa menyimpan data privat. Gunakan identitas resmi instrumen, pasal/angka, locator pertimbangan putusan dan, bila diperlukan, kutipan yang tersedia verbatim. Tautan Markdown lokal adalah jejak internal, bukan pengganti identitas otoritas dalam naskah pengadilan. Jangan mengutip parafrasa sebagai teks resmi atau laporan institusional sebagai ratio.
 6. Sebelum finalisasi, cek konsistensi posita/petitum, kedudukan pihak, kewenangan kuasa, tenggang, beban per unsur, materialitas, versi, dan jenis amar. Tidak ada jaminan hasil perkara dari kecukupan basis pengetahuan.
 ## escalation
-Ikuti pemicu konkret dalam consumer-contract dan INDEX. Bila substansi cukup, ketiadaan PDF atau audit arsip yang belum selesai tidak menghentikan retrieval. Perbaikan pengetahuan umum dapat disimpan di Repo Hukum sesuai [AGENTS](../AGENTS.md), tanpa identitas, kronologi, bukti, strategi atau potongan naskah privat, termasuk commit message. Jika tidak dapat dipastikan, nyatakan batas dan dampaknya, jangan mengarang.
+
+Ikuti [AGENTS](../AGENTS.md). Sumber resmi diprioritaskan tetapi tidak menjadi prasyarat mutlak; PDF/metadata yang belum lengkap tidak menghambat penggunaan pengetahuan andal. Riset ulang hanya jika ada kekurangan material atau indikasi perubahan. Bila tidak dapat dipastikan, nyatakan batas tanpa mengarang.
+
 ## migration-boundary
 Katalog aktual adalah INDEX, bukan daftar duplikat di repo perkara. Materi umum yang sudah tercakup dapat dirujuk ke sini; materi privat tetap di repo perkara. Sebelum mengganti tautan lama atau menghapus materi di repo konsumen, periksa perbedaan cakupan, locator, versi, informasi unik dan akses; perubahan repo konsumen memerlukan otorisasi tersendiri. Handoff ini tidak menyatakan migrasi file aktual repo 4135 selesai.
 Uji manual: [TESTS](TESTS.md); bukan benchmark independen, audit menyeluruh semua hukum atau validasi setiap PDF.
