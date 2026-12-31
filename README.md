@@ -2,6 +2,8 @@
 
 Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber menjadi pengetahuan; repo perkara menggunakan pengetahuan untuk argumentasi dan drafting. Prioritas awal HIR (Jawa/Madura), PA dan perdata; RBg diperdalam ketika material. Target: retrieval lokal tanpa riset eksternal rutin untuk materi tercakup; hasil validasi dan riset diwariskan lintas sesi/model. Kecukupan pengetahuan lokal yang dapat dipercaya dalam cakupannya adalah kriteria utama, bukan volume PDF atau pengulangan verifikasi.
 
+Antarmuka pengguna adalah percakapan dengan AI, bukan pembacaan file repository. AI adalah pengelola, peneliti, validator, kontributor, pemelihara dan konsumen langsung pengetahuan; manusia menetapkan tujuan, mengajukan pertanyaan, memberi arahan dan menangani intervensi teknis yang diperlukan. AI menangani navigasi, retrieval dan sintesis; jangan meminta pengguna menelusuri JDIH, Markdown atau PDF untuk memperoleh jawaban yang dapat diberikan AI.
+
 - Konsumen: [kb/INDEX.md](kb/INDEX.md); [panduan integrasi](kb/USAGE.md) untuk pengaturan awal.
 - Pembangun: [AGENTS.md](AGENTS.md), [kb/FORMAT.md](kb/FORMAT.md), [kb/BACKLOG.md](kb/BACKLOG.md), roadmap di bawah.
 - [AGENTS — arsip PDF](AGENTS.md#pdf-archive): Google Drive sebagai penyimpanan asli; GitHub untuk Markdown, sintesis dan metadata. PDF bukan prasyarat retrieval rutin.
