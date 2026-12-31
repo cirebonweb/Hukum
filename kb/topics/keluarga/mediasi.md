@@ -13,3 +13,6 @@ Uji persetujuan bebas, kapasitas, lingkup kuasa, objek yang jelas, legalitas, ha
 [PERMA 1/2016 35](../../sources/perma/perma-1-2016.md#kerahasiaan): pengakuan/pernyataan pada mediasi gagal tidak dipindahkan menjadi bukti pokok perkara; laporan hasil dan kesepakatan sah memiliki fungsi sendiri. Jangan mengutip percakapan rahasia atau mempublikasikan identitas. Persetujuan cerai bukan bukti seluruh unsur alasan perceraian. [Alasan](alasan-perceraian.md).
 ## tests
 A. Tergugat tidak pernah hadir meski panggilan patut → cek pengecualian. B. Hadir tetapi tidak mau menerima nominal → bukan otomatis iktikad buruk. C. Gagal rukun tetapi sepakat nafkah → mediasi sebagian, lanjut dasar cerai. D. Cerai ditolak → kesepakatan terkait 31 tidak berlaku. E. Salah satu tidak setuju elektronik → manual. F. Anak dalam kesepakatan berisiko → uji keselamatan/kepentingan anak. G. Mengaku dalam mediasi gagal → tidak jadi bukti pokok.
+
+## remedies
+[PERMA 1/2016 35(2)](../../sources/perma/perma-1-2016.md#pasal-35-36) secara khusus menutup upaya hukum atas NO 22(4),23(8) dan penetapan biaya 23(3); jangan menganggap seluruh putusan mediasi tidak dapat dibanding. Pasal 36 memberi jalur akta perdamaian untuk sengketa yang diselesaikan di luar pengadilan, bukan pengesahan cerai privat.
