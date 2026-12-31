@@ -52,7 +52,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 
 - [x] 3.7.a Lengkapi sumber prosedur kasasi elektronik, formil, inzage dan biaya.
 - [x] 3.7.b Sintesis kesalahan hukum, audit putusan banding, drafting memori/kontra dan amar.
-- [ ] 3.7.c Putusan pembanding kasasi yang material dan batas penerapan.
+- [x] 3.7.c Putusan pembanding kasasi yang material dan batas penerapan.
 - [ ] 3.7.d Uji retrieval/drafting, INDEX dan penutupan.
 
 ### Tahap 4 — Pengembangan
