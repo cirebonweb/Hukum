@@ -52,6 +52,7 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Bukti surat dan pengakuan](topics/acara-perdata/bukti-surat-pengakuan.md) | akta; fotokopi; asli; salinan; legalisasi; tanda tangan; pengakuan utuh; status | HIR 137–138,165,174–176; BW 1867–1880,1886–1891,1923–1928; publikasi pembanding dan batas sumber. |
 | [Bukti elektronik](topics/acara-perdata/bukti-elektronik.md) | chat; screenshot; intersepsi; autentisitas; integritas; TTE; akses | UU ITE 5–7,11–15,30–31; MK 20/2016; PERMA dan SK 363. |
 | [Pembuktian — konsolidasi](topics/acara-perdata/pembuktian.md) | alokasi; kecukupan; matriks; 2.4 | Navigasi empat sintesis dan uji hipotetis. |
+| [Alasan perceraian](topics/keluarga/alasan-perceraian.md) | pisah rumah; meninggalkan; nafkah; KDRT; syiqaq; taklik; murtad | UU 1/1974 39; PP 9/1975 19–23; KHI 116,133–135; SEMA 1/2022 dan 3/2023; unsur, periode dan bukti. |
 
 Target pengisian ada di [README — Roadmap](../README.md#roadmap); [BACKLOG.md](BACKLOG.md) memetakan topik, sumber awal dan prioritas dari riset terdahulu untuk tahap 2, bukan otoritas hukum atau cakupan aktual.
 
