@@ -163,3 +163,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-uu-peradilan
 2026-12-31; snapshot 439c4bf7443d5c1d3d6b4656acdda85de4423841. Baca 8 sumber UU peradilan/acara; 15 tautan lokal awal dan 6 anchor awal tersedia. Perbaiki coverage UU PA, UU MA dan UU20/1947; tambahkan peta editorial induk/perubahan, locator norma dan kontrol hierarki/temporal; perjelas batas arsip dan ekstraksi. Pertahankan seluruh heading lama, isi bagian norma lama (dengan penambahan router terpisah), provenance dan status validasi. Kontrol: UU PA90 versi lama vs perubahan; 60A/64A/91A–B sisipan; UU MA30 dan 45A hasil 2004; tenggang UU vs jadwal teknis; norma umum UU48 vs kekhususan PA; banding perdata vs pidana. Tidak mengulang kolasi PDF atau verifikasi status eksternal. Checkpoint README.
+
+
+## ai-only-audit-sources-uu-keluarga-perlindungan
+2026-12-31; snapshot 4fe03b1e0dec3b9274238028ff6ba952efff9cad. Audit enam sumber, peta retrieval dan kontrol temporal/hierarki, pemisahan pidana/perdata, hak anak dan keselamatan, pajak dokumen vs kekuatan bukti, batas pengujian norma. Pertahankan heading lama, ekstrak norma dan provenance; hanya rujukan historis tahap pada UU10/2020 diganti link aktif. Tidak mengulang kolasi PDF atau memverifikasi status eksternal. Checkpoint README.
