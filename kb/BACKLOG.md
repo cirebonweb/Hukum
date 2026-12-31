@@ -51,3 +51,44 @@ Seluruh HK-001–026 telah dipetakan ke kelompok topik pada tabel di atas; cakup
 ## Exclusions
 
 Tidak memigrasikan naskah gugatan/perlawanan/banding, putusan perkara privat, bukti, komunikasi, identitas, kronologi, penilaian fakta konkret, strategi, maupun dokumen contoh memori banding yang bukan sumber publik. Hanya isu hukum umum, kandidat sumber publik dan batas otoritas yang dipetakan. Cakupan katalog aktual tetap ditentukan oleh file hukum yang benar-benar tersedia di Repo Hukum.
+
+
+## Arsip tambahan — kandidat pemeliharaan terarah
+Inventaris warisan audit 31 Desember 2026 dipertahankan hanya sebagai petunjuk lokasi untuk kebutuhan material; Batch B–E sudah ditutup. Tidak menjadi antrean wajib dan bukan klaim pemeriksaan identitas/hash. Sebelum penggunaan jika diperlukan, cek biner dan locator sesuai AGENTS; jangan mengulang audit yang sudah sah.
+
+Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (pencocokan nama tanpa membedakan kapitalisasi). Keluarkan dari antrean manusia, bukan klaim identitas/hash atau audit selesai. AI harus memeriksa biner, nama sesuai identitas fisik (khusus sema-1-2022.pdf: mungkin kompilasi), provenance, ukuran, hash dan locator, lalu tautkan ke Markdown kanonis. Jangan meminta unduhan ulang tanpa kendala aktual. Kerjakan hanya ketika diperlukan untuk cakupan roadmap aktif atau pemeliharaan material.
+
+- `sema-7-2012.pdf` — SEMA Nomor 7 Tahun 2012 — Rumusan hukum hasil rapat pleno kamar
+- `buku-ii-pa-2013.pdf` — Buku II PA edisi revisi 2013 — Pedoman Pelaksanaan Tugas dan Administrasi Peradilan Agama
+- `sk-kma-159-2026.pdf` — SK KMA 159/KMA/SK.HK2/VIII/2026 — Pemberlakuan Buku II (gabungan keputusan dan lampiran)
+- `uu-20-1947.pdf` — UU Nomor 20 Tahun 1947 — Peraturan Peradilan Ulangan di Jawa dan Madura
+- `rv.pdf` — Rv — Reglement op de Rechtsvordering, S. 1847-52 jo. 1849-63 (terjemahan Indonesia; edisi Kepaniteraan MA)
+- `pp-5-2019.pdf` — PP Nomor 5 Tahun 2019 — PNBP MA
+- `perma-3-2012.pdf` — PERMA Nomor 3 Tahun 2012 — Biaya proses penyelesaian perkara
+- `perma-1-2014.pdf` — PERMA Nomor 1 Tahun 2014 — Layanan hukum masyarakat tidak mampu
+- `uu-10-2020.pdf` — UU Nomor 10 Tahun 2020 — Bea Meterai
+- `uu-48-2009.pdf` — UU Nomor 48 Tahun 2009 — Kekuasaan Kehakiman
+- `kuhperdata.pdf` — KUHPerdata (Burgerlijk Wetboek voor Indonesie), khusus Buku IV Pembuktian dan Kedaluwarsa
+- `uu-1-2024.pdf` — UU 1/2024 — Perubahan kedua UU ITE
+- `20-puu-xiv-2016.pdf` — MK 20/PUU-XIV/2016
+- `sema-1-2022.pdf` — SEMA 1/2022 — Rumusan kamar
+- `uu-5-2004.pdf` — UU 5/2004 — Perubahan UU MA
+- `uu-3-2009.pdf` — UU 3/2009 — Perubahan kedua UU MA
+- `perma-6-2022.pdf` — PERMA 6/2022
+
+Kompilasi resmi edisi 12 (2026) dipilih sebagai satu kandidat arsip bersama SEMA yang belum tersedia; periksa cakupan dan locator masing-masing sebelum menghubungkan sumber Markdown. Pertahankan identitas SEMA dan relasi perubahan, jangan mengganti origin historis atau mengklaim transkripsi lengkap. Periksa kembali kebutuhan PDF terpisah hanya jika kekurangan material terbukti.
+
+### Lokasi arsip tambahan (inventaris lama)
+
+Delapan PDF terakhir ditemukan di Drive pada 31 Desember 2026 berdasarkan nama, MIME dan ukuran metadata. Tidak memerlukan intervensi manusia. Verifikasi biner, identitas, SHA-256, locator dan integrasi masih menjadi pekerjaan AI. Tautan berikut adalah inventaris sementara, bukan metadata sumber terverifikasi.
+
+| PDF | Ukuran metadata (byte) |
+|---|---:|
+| [uu-11-2008.pdf](https://drive.google.com/file/d/1f1v0CmON-K0lVE7ZTlCa4rIGThsaR8Bs/view?usp=drivesdk) | 273973 |
+| [uu-19-2016.pdf](https://drive.google.com/file/d/1C0d6_W4Iq8rLvwyWgzMvxzcRsAvVPGEg/view?usp=drivesdk) | 1625026 |
+| [kompilasi-rumusan-kamar-2026.pdf](https://drive.google.com/file/d/13zSbNpaaGMWD2tgEQj0fxHtxWyudYWux/view?usp=drivesdk) | 3042130 |
+| [perma-1-2016.pdf](https://drive.google.com/file/d/17NHVcu5sCBinIJu0ulwYBf59IHTlelDM/view?usp=drivesdk) | 294853 |
+| [perma-3-2022.pdf](https://drive.google.com/file/d/1MKxjdtW7q8bNyyMTSD6TPFntwmxpk1fh/view?usp=drivesdk) | 413121 |
+| [uu-35-2014.pdf](https://drive.google.com/file/d/1FYujTDkjS4cGhOrvl7-k4SLpDU3MWPOQ/view?usp=drivesdk) | 536857 |
+| [sk-kma-207-2023.pdf](https://drive.google.com/file/d/14n1Xz775AKx4xjs8Lczlul36oG4LYAiR/view?usp=drivesdk) | 25202771 |
+| [sema-6-1994.pdf](https://drive.google.com/file/d/10c4qA8C2DabkzrPgL2Emvl43mS4NQbGZ/view?usp=drivesdk) | 53670 |
