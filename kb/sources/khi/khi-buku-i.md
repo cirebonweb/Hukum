@@ -2,7 +2,8 @@
 
 origin: [PDF Kemenag/SIMBI — asal unggahan menurut commit pengguna](https://simbi.kemenag.go.id/eliterasi/storage/perpustakaan/slims/repository/b5c07c0ce34195adb3cd15ad059b33f2.pdf); [Inpres 1/1991](../inpres/inpres-1-1991.md); [KMA 154/1991](#kma-154-1991) (reproduksi dalam PDF yang sama; naskah asli tersendiri belum diperoleh); [reproduksi edisi Kemenag 2018](https://faraidh.syafaatlawfirm.com/rujukan/KHI_Kemenag_2018_Kompilasi_Hukum_Islam.pdf), [salinan di situs pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf); [Badilag — praktik perkara ghaib](https://badilag.mahkamahagung.go.id/seputar-peradilan-agama/selektifitas-pa-pulang-pisau-dalam-menerima-perkara-ghaib-9-7).
 coverage: kolasi visual PDF 1–98, 257–262 (cetak Buku I 1–86), termasuk bagian lama yang telah diverifikasi; parafrasa Pasal 1–170 yang tercetak, transkripsi visual parsial Pasal 132,138 tercetak,140 dan kutipan anomali; diktum KMA 154/1991 juga telah dikolasi. Pasal 124 dan 139 tidak tercetak pada urutan lokal. PDF juga mencakup Buku II–III dan peraturan pendukung; audit seluruh PDF belum selesai.
-pdf: [salinan lokal](khi-buku-i.pdf); blob Git 4d6afcc55b37f9e55d0465ecc3088a40748dce25 identik dengan unggahan proyek dan salinan yang diunduh langsung melalui konektor Google Drive (10.833.180 byte; 262 halaman; SHA-256 322fe34a0fc77ba234a2e853e43925d1713b4cc447f95e07ef537bd2a451a2e3). Edisi Kemenag 2018, bukan naskah asli KMA 154/1991.
+pdf: [arsip PDF Google Drive](https://drive.google.com/file/d/1g0s4xLVJXzz--beBClP09MuDCLowH_om/view); blob Git 4d6afcc55b37f9e55d0465ecc3088a40748dce25 identik dengan unggahan proyek dan salinan yang diunduh langsung melalui konektor Google Drive (10.833.180 byte; 262 halaman; SHA-256 322fe34a0fc77ba234a2e853e43925d1713b4cc447f95e07ef537bd2a451a2e3). Edisi Kemenag 2018, bukan naskah asli KMA 154/1991.
+archive-integrity: SHA-256 322fe34a0fc77ba234a2e853e43925d1713b4cc447f95e07ef537bd2a451a2e3; 10833180 byte; Git blob SHA-1 4d6afcc55b37f9e55d0465ecc3088a40748dce25 (salinan historis identik pada commit 72446035dab6e82de5decd6e2faaefb8f65f8dbf); verifikasi silang 31 Desember 2026. Identitas file, bukan validasi substansi.
 
 
 
@@ -147,7 +148,7 @@ Kontrol visual: halaman cetak 66 berakhir di awal Pasal 138, halaman 67 menerusk
 
 ## kma-154-1991
 
-identity: Keputusan Menteri Agama Republik Indonesia Nomor 154 Tahun 1991 tentang Pelaksanaan Instruksi Presiden Republik Indonesia Nomor 1 Tahun 1991 tanggal 10 Juni 1991. Ditetapkan 22 Juli 1991; berlaku sejak ditetapkan (diktum Keempat). origin: reproduksi Kemenag 2018 dalam [PDF lokal](khi-buku-i.pdf), PDF 255–260 (cetak 243–248); diktum dikolasi visual PDF 257–259. Daftar isi hasil ekstraksi menunjukkan 159, tetapi judul naskah menunjukkan 154; rujuk identitas naskah, bukan OCR daftar isi. Bukan naskah asli terpisah.
+identity: Keputusan Menteri Agama Republik Indonesia Nomor 154 Tahun 1991 tentang Pelaksanaan Instruksi Presiden Republik Indonesia Nomor 1 Tahun 1991 tanggal 10 Juni 1991. Ditetapkan 22 Juli 1991; berlaku sejak ditetapkan (diktum Keempat). origin: reproduksi Kemenag 2018 dalam [PDF arsip](https://drive.google.com/file/d/1g0s4xLVJXzz--beBClP09MuDCLowH_om/view), PDF 255–260 (cetak 243–248); diktum dikolasi visual PDF 257–259. Daftar isi hasil ekstraksi menunjukkan 159, tetapi judul naskah menunjukkan 154; rujuk identitas naskah, bukan OCR daftar isi. Bukan naskah asli terpisah.
 
 ### diktum-kma
 

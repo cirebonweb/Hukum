@@ -1,8 +1,9 @@
 # Inpres Nomor 1 Tahun 1991 — Penyebarluasan Kompilasi Hukum Islam
 
 origin: [PDF JDIH BPK](https://peraturan.bpk.go.id/Download/352679/Inpres%20Nomor%201%20Tahun%201991.pdf).
-version: dikeluarkan di Jakarta, 10 Juni 1991. coverage: transkripsi konsiderans, dasar, diktum dan penutup; seluruh dua halaman PDF lokal dikolasi visual.
-pdf: [salinan lokal](inpres-1-1991.pdf); blob Git 3de215caf253bb8d1537980da9ca75a00f602001 identik dengan unggahan proyek (19.849 byte).
+version: dikeluarkan di Jakarta, 10 Juni 1991. coverage: transkripsi konsiderans, dasar, diktum dan penutup; seluruh dua halaman PDF arsip dikolasi visual.
+pdf: [arsip PDF Google Drive](https://drive.google.com/file/d/1rAUwOyRsDDCWXCjhZyzs5Jf5OhgsPN0V/view); blob Git 3de215caf253bb8d1537980da9ca75a00f602001 identik dengan unggahan proyek (19.849 byte).
+archive-integrity: SHA-256 76e2cfbde7869674b2e7783ee8ef8e3b89301f30a3962ee7d7b12404ecc41818; 19849 byte; Git blob SHA-1 3de215caf253bb8d1537980da9ca75a00f602001 (salinan historis identik pada commit 72446035dab6e82de5decd6e2faaefb8f65f8dbf); verifikasi silang 31 Desember 2026. Identitas file, bukan validasi substansi.
 ## mandate
 Parafrasa: konsiderans mengakui tiga buku KHI sebagai pedoman penyelesaian masalah perkawinan, waris, wakaf; Presiden menginstruksikan Menteri Agama menyebarluaskan ketiga buku. Inpres bukan naskah seluruh pasal KHI. KHI ditindaklanjuti [KMA 154/1991](../khi/khi-buku-i.md#kma-154-1991). Kedudukan sebagai pedoman tidak sama dengan UU atau PP, dan tidak menghapus unsur ketentuan UU PA.
 

@@ -4,6 +4,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 - Konsumen: [kb/INDEX.md](kb/INDEX.md).
 - Pembangun: [AGENTS.md](AGENTS.md), [kb/FORMAT.md](kb/FORMAT.md), [kb/BACKLOG.md](kb/BACKLOG.md), roadmap di bawah.
+- [AGENTS — arsip PDF](AGENTS.md#pdf-archive): Google Drive sebagai penyimpanan asli; GitHub untuk Markdown, sintesis dan metadata. PDF bukan prasyarat retrieval rutin.
 - [Pending.md](Pending.md): kebutuhan PDF, bukan penghalang progres.
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.

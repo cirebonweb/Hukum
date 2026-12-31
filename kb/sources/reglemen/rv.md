@@ -2,7 +2,7 @@
 
 identity: S. 1847-52 jo. 1849-63; Reglemen Acara Perdata historis, Buku I Bab II Bagian 15.
 origin: [PDF pada Kepaniteraan MA](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf), 166 halaman, terjemahan dengan watermark legalitas.org; bukan facsimile Staatsblad Belanda. Buku IV tidak dimuat. Visual hlm. 1 dan 51 diperiksa 31 Desember 2026.
-coverage: ekstrak tematik Pasal 271–272, bukan transkripsi utuh atau penetapan status seluruh Rv. PDF lokal belum tersedia, Pending.md. 
+coverage: ekstrak tematik Pasal 271–272, bukan transkripsi utuh atau penetapan status seluruh Rv. PDF arsip belum tersedia, Pending.md. 
 status: pelengkap kekosongan hukum acara mengenai pencabutan; bukan pengaktifan kembali seluruh hukum acara Raad van Justitie. Penggunaan terkonfirmasi pada [Buku II PA 2013](../pedoman/buku-ii-pa-2013.md#pencabutan-i), [Buku II PA 2026](../sk-kma/sk-kma-159-2026.md#pencabutan-5) dan [PA Probolinggo 63/2024](../../decisions/pa-probolinggo/63-pdt-g-2024-pa-prob.md). HIR dan hukum acara khusus tetap didahulukan.
 
 ## pasal-271

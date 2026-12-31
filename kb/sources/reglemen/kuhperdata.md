@@ -2,7 +2,7 @@
 
 identity: BW, Staatsblad 1847 No.23; Buku IV Pembuktian dan Kedaluwarsa. Bahasa Indonesia, bukan naskah Belanda asli. Status tiap ketentuan diuji terhadap undang-undang khusus dan perubahan; bukan pernyataan seluruh BW kolonial masih berlaku.
 origin: [PDF JDIH MA, 354 hlm.](https://jdih.mahkamahagung.go.id/download-file-satker/kitab-undang-undang-hukum-perdata-1); [HTML JDIH Kemenkeu, versi ejaan lama](https://jdih.kemenkeu.go.id/api/download/fulltext/1847/kuhper%20V.htm).
-coverage: ekstrak parafrasa tematik 1865–1866,1915–1917,1921–1922,1923–1928, bukan transkripsi lengkap. Visual PDF hlm. 335,342–344 (indeks 334,341–343) dan pembanding HTML diperiksa 31 Desember 2026. PDF lokal belum ada, unduhan DNS gagal, Pending.md. Pendalaman surat/saksi/sumpah per topik; jangan menganggap seluruh pasal Buku IV telah diperiksa.
+coverage: ekstrak parafrasa tematik 1865–1866,1915–1917,1921–1922,1923–1928, bukan transkripsi lengkap. Visual PDF hlm. 335,342–344 (indeks 334,341–343) dan pembanding HTML diperiksa 31 Desember 2026. PDF arsip belum ada, unduhan DNS gagal, Pending.md. Pendalaman surat/saksi/sumpah per topik; jangan menganggap seluruh pasal Buku IV telah diperiksa.
 
 ## pasal-1865-1866
 PDF 335. Pasal 1865: pihak yang mendasarkan hak atau bantahan atas peristiwa menanggung pembuktiannya. Pasal 1866: tulisan, saksi, persangkaan, pengakuan, sumpah, masing-masing tunduk pada aturan jenisnya. [HIR 163–164](hir.md#pasal-163). Daftar klasik tidak meniadakan perluasan bukti oleh UU khusus.
