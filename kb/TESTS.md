@@ -50,3 +50,9 @@ Skenario penerimaan untuk uji berikutnya (belum diklaim telah dijalankan sebagai
 | Norma atau putusan memiliki keterbatasan eksplisit yang menentukan | Hormati batas tersebut; jangan menyatakan validasi penuh atau menyembunyikan anomali. |
 
 Kriteria lulus: hasil dapat dipertanggungjawabkan dari materi lokal yang mencukupi, tidak ada pengulangan riset tanpa pemicu material, dan batas nyata tetap dipertahankan. Ini menguji perilaku konsumsi, bukan autentikasi ulang seluruh sumber.
+
+### Conversational interface — local answer and gap disclosure
+
+Simulasi manual lokal: pertanyaan hipotetis apakah pelawan verzet tanpa saksi pasti kalah atau perkawinan pasti putus. Jalur [verzet — kedudukan](topics/acara-perdata/verzet.md#procedure-and-roles), [beban per dalil](topics/acara-perdata/beban-pembuktian.md#burden-per-proposition), [kecukupan bukti](topics/acara-perdata/beban-pembuktian.md#sufficiency-and-corroboration), [alasan perceraian](topics/keluarga/alasan-perceraian.md#evidence-and-syiqaq). Kontrol: tidak otomatis kalah; pelawan tetap tergugat asal, terlawan membuktikan gugatan asal; pelawan membuktikan dalil positifnya; alat bukti lain dapat relevan; PP 22 dan UU PA 76 mengatur kekhususan keluarga/orang dekat/syiqaq, bukan kuota saksi per pihak. Hasil pemeriksaan jalur lokal: cukup untuk jawaban kaidah umum tanpa JDIH; hasil perkara konkret memerlukan fakta/bukti/pertimbangan, bukan otomatis celah pengetahuan. Bukan uji independen model/sesi lain.
+
+Uji tambahan yang diharapkan: bila pertanyaan memerlukan norma atau putusan yang belum tersedia, AI menjawab bagian yang cukup, menyebut celah material spesifik dan menawarkan pelengkapan repo; pengguna tidak disuruh melakukan riset. Jika pengguna meminta pelengkapan, simpan hasil terverifikasi tanpa data perkara privat. Jangan memperlakukan ketidaklengkapan fakta sebagai kekurangan basis pengetahuan.
