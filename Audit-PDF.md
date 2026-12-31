@@ -89,3 +89,18 @@ Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (penc
 - `perma-6-2022.pdf` — PERMA 6/2022
 
 Kompilasi resmi edisi 12 (2026) dipilih sebagai satu kandidat arsip bersama SEMA yang belum tersedia; periksa cakupan dan locator masing-masing sebelum menghubungkan sumber Markdown. Pertahankan identitas SEMA dan relasi perubahan, jangan mengganti origin historis atau mengklaim transkripsi lengkap. Periksa kembali kebutuhan PDF terpisah hanya jika kekurangan material terbukti.
+
+### Arsip tambahan diterima — penutupan Pending
+
+Delapan PDF terakhir ditemukan di Drive pada 31 Desember 2026 berdasarkan nama, MIME dan ukuran metadata. Tidak memerlukan intervensi manusia. Verifikasi biner, identitas, SHA-256, locator dan integrasi masih menjadi pekerjaan AI. Tautan berikut adalah inventaris sementara, bukan metadata sumber terverifikasi.
+
+| PDF | Ukuran metadata (byte) |
+|---|---:|
+| [uu-11-2008.pdf](https://drive.google.com/file/d/1f1v0CmON-K0lVE7ZTlCa4rIGThsaR8Bs/view?usp=drivesdk) | 273973 |
+| [uu-19-2016.pdf](https://drive.google.com/file/d/1C0d6_W4Iq8rLvwyWgzMvxzcRsAvVPGEg/view?usp=drivesdk) | 1625026 |
+| [kompilasi-rumusan-kamar-2026.pdf](https://drive.google.com/file/d/13zSbNpaaGMWD2tgEQj0fxHtxWyudYWux/view?usp=drivesdk) | 3042130 |
+| [perma-1-2016.pdf](https://drive.google.com/file/d/17NHVcu5sCBinIJu0ulwYBf59IHTlelDM/view?usp=drivesdk) | 294853 |
+| [perma-3-2022.pdf](https://drive.google.com/file/d/1MKxjdtW7q8bNyyMTSD6TPFntwmxpk1fh/view?usp=drivesdk) | 413121 |
+| [uu-35-2014.pdf](https://drive.google.com/file/d/1FYujTDkjS4cGhOrvl7-k4SLpDU3MWPOQ/view?usp=drivesdk) | 536857 |
+| [sk-kma-207-2023.pdf](https://drive.google.com/file/d/14n1Xz775AKx4xjs8Lczlul36oG4LYAiR/view?usp=drivesdk) | 25202771 |
+| [sema-6-1994.pdf](https://drive.google.com/file/d/10c4qA8C2DabkzrPgL2Emvl43mS4NQbGZ/view?usp=drivesdk) | 53670 |
