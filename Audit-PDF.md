@@ -24,6 +24,8 @@ Tautan berikut dipatok pada baseline. Klik PDF untuk membaca/mengunduh, Markdown
 
 ### Batch B — KHI dan perceraian
 
+Progres terintegrasi: ketiga blob PDF identik dengan unggahan proyek; KHI PDF 262 halaman (parser lokal), Inpres 2, PP 35. KHI Pasal 132, 138 tercetak, 140 sudah dikolasi visual pada PDF 76,78–80; anomali 139 dan rujukan Pasal 141(3) dicatat pada sumber kanonis, indeks dan pemanggilan diperbarui. Inpres diktum ditambahkan dari lapisan teks; PP 19–29 dan Penjelasan diperiksa pada PDF 10–15,29–31 dan cakupan parafrasa diperluas. Sisa: telaah halaman KHI lainnya termasuk lokasi KMA 154/1991 bila tercantum, pembanding redaksi otoritatif; kolasi visual Inpres kedua halaman dan PP (termasuk 10–15,29–31), telaah halaman lainnya, telusuri dampak pada topik lain dan uji retrieval. Bandingkan baseline bila berbeda dari HEAD. Jangan ulang verifikasi blob atau visual KHI yang sudah tercatat. Batch masih terbuka.
+
 KHI: periksa visual Pasal 132, 138–140 (anomali nomor 138/139), termasuk urutan halaman, sumber edisi dan KMA 154/1991 jika tercantum. PP: fokus 19–29 dan penjelasannya; Inpres: bedakan diktum penyebarluasan dari isi KHI.
 
 | PDF | Markdown pasangan |
