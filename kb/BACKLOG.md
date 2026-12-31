@@ -69,7 +69,6 @@ Inventaris Drive 31 Desember 2026 menemukan 18 nama file dari Pending lama (empa
 - `uu-10-2020.pdf` — UU Nomor 10 Tahun 2020 — Bea Meterai
 - `uu-48-2009.pdf` — UU Nomor 48 Tahun 2009 — Kekuasaan Kehakiman
 - `kuhperdata.pdf` — KUHPerdata (Burgerlijk Wetboek voor Indonesie), khusus Buku IV Pembuktian dan Kedaluwarsa
-- `uu-1-2024.pdf` — UU 1/2024 — Perubahan kedua UU ITE
 - `20-puu-xiv-2016.pdf` — MK 20/PUU-XIV/2016
 - `sema-1-2022.pdf` — SEMA 1/2022 — Rumusan kamar
 
@@ -81,10 +80,11 @@ Delapan PDF terakhir ditemukan di Drive pada 31 Desember 2026 berdasarkan nama, 
 
 | PDF | Ukuran metadata (byte) |
 |---|---:|
-| [uu-11-2008.pdf](https://drive.google.com/file/d/1f1v0CmON-K0lVE7ZTlCa4rIGThsaR8Bs/view?usp=drivesdk) | 273973 |
-| [uu-19-2016.pdf](https://drive.google.com/file/d/1C0d6_W4Iq8rLvwyWgzMvxzcRsAvVPGEg/view?usp=drivesdk) | 1625026 |
 | [kompilasi-rumusan-kamar-2026.pdf](https://drive.google.com/file/d/13zSbNpaaGMWD2tgEQj0fxHtxWyudYWux/view?usp=drivesdk) | 3042130 |
 | [perma-1-2016.pdf](https://drive.google.com/file/d/17NHVcu5sCBinIJu0ulwYBf59IHTlelDM/view?usp=drivesdk) | 294853 |
 | [perma-3-2022.pdf](https://drive.google.com/file/d/1MKxjdtW7q8bNyyMTSD6TPFntwmxpk1fh/view?usp=drivesdk) | 413121 |
 | [uu-35-2014.pdf](https://drive.google.com/file/d/1FYujTDkjS4cGhOrvl7-k4SLpDU3MWPOQ/view?usp=drivesdk) | 536857 |
 | [sema-6-1994.pdf](https://drive.google.com/file/d/10c4qA8C2DabkzrPgL2Emvl43mS4NQbGZ/view?usp=drivesdk) | 53670 |
+
+## Kontrol tahap4 — selesai dalam batas mandat
+Sumber normatif dan pembanding material sudah terintegrasi melalui [INDEX lintas](INDEX.md#irisan-perdatapidana-cakupan-terbatas-tahap-4) dan uji. Batas spesifik yang dipertahankan: konflik administratif Buku II PA2026 tentang putusan pidana pada kebohongan/tipu dan kontra PK14/30 hari; efek putusan pidana terbatas ratio/identitas; beberapa sumber kompilasi/putus pembanding tidak lengkap atau arsip biner tak dapat diunduh (substansi sumber resmi cukup pada lingkup). Jangan mengejar PDF atau preseden baru tanpa dampak material. Tidak ada perluasan pidana umum, PK pidana, atau akses kasus privat.

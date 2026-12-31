@@ -20,3 +20,6 @@ Potensi rugi pada unsur pokok tidak sama dengan kerugian aktual untuk pemicu dal
 ## penerapan-perdata
 Catat nomor bukti, asli/salinan, sumpah, BAS, konteks, ucapan persis; bandingkan bukti sah independen, nilai bobot tanpa mendahului pidana. [Bukti surat](../acara-perdata/bukti-surat-pengakuan.md) dan [Bukti elektronik](../acara-perdata/bukti-elektronik.md). Simpan asli dan provenance, hindari akses/perolehan melawan hukum, jangan mengubah bukti atau mengontak saksi secara koersif. Verzet/banding dapat menguji fakta/bukti; kasasi fokus pada kesalahan hukum material; PK syarat terbatas. Laporan bukan alat menekan lawan berdamai dan tidak otomatis membatalkan perceraian.
 validation: verified-for-scope; 2026-12-31; sumber lokal, uji diagnosis dan temporal.
+
+## kaitan-khusus-perceraian
+Alamat tidak benar dalam gugatan melalui advokat mempunyai norma sendiri, [393bis lama vs 509 baru](hubungan-perdata-pidana.md#alamat-perceraian-dan-batas-deliktual); bukan hanya 242/291 atau 263/391. Lihat [prosedur laporan](pelaporan-daluwarsa-perlindungan.md), [hubungan perdata–pidana](hubungan-perdata-pidana.md), [PK](../acara-perdata/peninjauan-kembali.md).

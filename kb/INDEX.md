@@ -85,6 +85,8 @@ Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan t
 Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.md](FORMAT.md). Baca saat membangun atau memperbarui pengetahuan; contoh sintetis di sana bukan cakupan hukum aktual.
 
 ## Irisan perdata–pidana (cakupan terbatas tahap 4)
+
+Entry point lintas: [navigasi operasional](topics/lintas/irisan-perdata-pidana.md).
 | Topik kanonis | Alias / retrieval | Cakupan lokal |
 |---|---|---|
 | [Kesaksian palsu dan pemalsuan bukti](topics/lintas/kesaksian-palsu-dan-pemalsuan-bukti.md) | sumpah palsu, surat/akta palsu, manipulasi elektronik, penyertaan, penyuruh, penganjur | KUHP lama/baru, UU1/2026, ITE, MK118/2022; unsur, temporal, batas pembuktian perdata. |
@@ -92,3 +94,5 @@ Kontrak isi untuk sintesis, transkripsi sumber dan putusan pembanding: [FORMAT.m
 | [Peninjauan kembali](topics/acara-perdata/peninjauan-kembali.md) | PK, kebohongan, tipu muslihat, bukti palsu, novum, 180 hari, sumpah | UU MA67–77; Surat835/2025, SEMA5/2021, Buku II2026, konflik prosedur dan pembanding MA7 PK/TUN/2023. |
 | [Pelaporan, daluwarsa dan perlindungan](topics/lintas/pelaporan-daluwarsa-perlindungan.md) | KUHAP20/2025, laporan/aduan, SPKT, saksi, LPSK3/2026, daluwarsa | Peralihan tahap, bukti pidana, tenggang, iktikad baik, prosedur dan kewenangan. |
 | [KDRT dan perceraian](topics/lintas/kdrt-perceraian.md) | fisik, psikis, seksual, penelantaran, fakta KDRT, enam bulan, korban | PKDRT, penyesuaian2026, TPKS, PERMA3/2017; PA Situbondo525 dan PA Probolinggo488/2024. |
+
+Hasil penerimaan: [19 skenario lintas perdata–pidana](TESTS.md#acceptance-4-lintas-perdata-pidana). Cakupan cukup untuk pertanyaan material yang dipetakan; pengecualian sumber, temporal atau fakta konkret tetap diuji ketika relevan.

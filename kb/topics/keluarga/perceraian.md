@@ -20,3 +20,6 @@ Batas: kesetaraan seluruh lampiran dan autentikasi KHI 1991 tidak diuji ulang; n
 
 ## kontrol-retrieval-batch-d
 2026-12-31: sumber UU PA asli dan dua perubahan diperiksa terpisah. Uji lokal: (1) alasan hakim tidak menguji unsur material → 62 dan 60A [UU 50/2009](../../sources/uu/uu-50-2009.md#pasal-60a-60c), bukan batal otomatis; (2) izin talak inkracht, ikrar belum terjadi → [70–72](../../sources/uu/uu-7-1989.md#pasal-71-72), bedakan banding izin dari penetapan status pascaikrar; (3) tinggal terpisah karena izin pengadilan → 77–78 dan alasan sah, bukan nusyuz otomatis; (4) salinan putusan belum disampaikan → [64A](../../sources/uu/uu-50-2009.md#pasal-64a) kewajiban 14 hari kerja berbeda dari tenggang banding/kasasi; 84(4) akta 7 hari sejak pemberitahuan inkracht bukan pemicu status putus; (5) biaya perkawinan → Pasal 89 tetap, 90(2) berubah 2006, 91A–B ditambah 2009. Lima skenario lulus setelah koreksi versi dan locator. Tidak ada perluasan materi yurisdiksi/biaya di luar cakupan.
+
+## irisan-pidana
+[Lintas perdata–pidana](../lintas/irisan-perdata-pidana.md) untuk dugaan kepalsuan, sengketa paralel dan PK; [KDRT perceraian](../lintas/kdrt-perceraian.md) membedakan PP19c (putusan pidana inkracht), d (kekejaman) dan f (perselisihan dengan pengecualian KDRT), bukti dan perlindungan.
