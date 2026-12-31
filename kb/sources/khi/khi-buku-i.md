@@ -1,11 +1,28 @@
 # Kompilasi Hukum Islam — Buku I (panggilan dan kediaman)
 
 origin: [PDF Kemenag/SIMBI — asal unggahan menurut commit pengguna](https://simbi.kemenag.go.id/eliterasi/storage/perpustakaan/slims/repository/b5c07c0ce34195adb3cd15ad059b33f2.pdf); [Inpres 1/1991](../inpres/inpres-1-1991.md); KMA 154/1991 (naskah asli tersendiri belum diperoleh); [reproduksi edisi Kemenag 2018](https://faraidh.syafaatlawfirm.com/rujukan/KHI_Kemenag_2018_Kompilasi_Hukum_Islam.pdf), [salinan di situs pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf); [Badilag — praktik perkara ghaib](https://badilag.mahkamahagung.go.id/seputar-peradilan-agama/selektifitas-pa-pulang-pisau-dalam-menerima-perkara-ghaib-9-7).
-coverage: parafrasa/konfirmasi terbatas dari ekstraksi dan penjelasan Badilag; screenshot dua salinan gagal, terdapat anomali penomoran dalam ekstraksi (ketentuan ghaib terbaca di bawah 138, sedangkan Badilag merujuk 139). Bukan transkripsi atau penetapan redaksi otoritatif. PDF unggahan edisi Kemenag tersedia; kontrol visual penomoran pasal masih diperlukan, gunakan PP 9/1975 sebagai dasar langsung. Pemeriksaan 31 Desember 2026.
-pdf: [salinan lokal](khi-buku-i.pdf) — unggahan pengguna; ukuran, identitas blob Git, header PDF dan penanda akhir berkas telah diperiksa. Pemeriksaan isi halaman unggahan belum dilakukan; cakupan Markdown tetap sebagaimana tercantum.
+coverage: transkripsi visual parsial Pasal 132, 138 (sebagaimana tercetak), 140; anomali edisi dan analisis terpisah. Belum audit seluruh buku.
+pdf: [salinan lokal](khi-buku-i.pdf); blob Git 4d6afcc55b37f9e55d0465ecc3088a40748dce25 identik dengan unggahan proyek (10.833.180 byte; 262 halaman menurut parser lokal). Edisi Kemenag 2018, bukan naskah asli KMA 154/1991.
 
 ## pasal-132
-Edisi Kemenag 2018, bagian cerai gugat, sekitar hlm. 64–65 tercetak. Parafrasa: forum kediaman penggugat istri, pengecualian meninggalkan kediaman bersama tanpa izin suami; jika tergugat di luar negeri, Ketua PA memberitahukan melalui perwakilan RI. UU PA 73(1) secara eksplisit juga mensyaratkan sengaja; KHI tidak boleh digunakan untuk meniadakannya.
+Transkripsi visual, PDF hlm. 76 (cetak 64):
+
+1. Gugatan perceraian diajukan oleh isteri atau kuasanya pada Pengadilan Agama. Yang daerah hukumnya mewilayahi tempat tinggal penggugat kecuali isteri meninggalkan tempat kediaman bersama tanpa izin suami.
+2. Dalam hal tergugat bertempat kediaman diluar negeri, Ketua Pengadilan Agama memberitahukan gugatan tersebut kepada tergugat melalui perwakilan Republik Indonesia setempat.
+
+Analisis: UU PA 73(1) secara eksplisit juga mensyaratkan sengaja; KHI tidak boleh digunakan untuk meniadakannya.
 
 ## pasal-138-140
-Rujukan normatif yang lazim: KHI 138 panggilan biasa, 139 panggilan ghaib, 140 perwakilan RI. Badilag mengonfirmasi 139: penempelan pada papan pengumuman PA serta pengumuman media yang ditetapkan; dua pengumuman berjarak satu bulan, lalu minimal tiga bulan sampai sidang; absen tidak membenarkan gugatan tanpa hak/tanpa alasan. Teks ekstraksi kedua salinan justru meletakkan uraian tersebut pada 138, tidak menampilkan 139. Jangan mengutip langsung, merekonstruksi nomor ayat, atau menganggap anomali pasti perubahan hukum; butuh pemeriksaan visual edisi otoritatif. 140 menghubungkan pemanggilan luar negeri dengan 132(2) melalui perwakilan RI. Untuk kaidah operasional pilih [PP 9/1975 26–28](../pp/pp-9-1975.md#pasal-26), yang visualnya terverifikasi.
+Transkripsi visual edisi lokal, PDF hlm. 78–80 (cetak 66–68):
+
+### pasal-138
+1. Apabila tempat kediaman tergugat tidak jelas atau tergugat tidak mempunyai tempat kediaman yang tetap, panggilan dilakukan dengan cara menempelkan gugatan pada papan pengumuman di Pengadilan Agama dan mengumumkannya melalui satu atau beberapa surat kabar atau mass media lain yang ditetapkan oleh Pengadilan Agama.
+2. Pengumuman melalui surat kabar atau surat-surat kabar atau mass media tersebut ayat (1) dilakukan sebanyak 2 (dua) kali dengan tenggang waktu satu bulan antara pengumuman pertama dan kedua
+3. Tenggang waktu antara penggilan terakhir sebagaimana dimaksud pada ayat (2) dengan persidangan ditetapkan sekurang-kurangnya 3 (tiga) bulan.
+4. Dalam hal sudah dilakukan sebagaimana dimaksud dalam ayat (2) dan tergugat atau kuasanya tetap tidak hadir, gugatan diterima tanpa hadirnya tergugat, kecuali apabila gugatan itu tanpa hak atau tidak beralasan.
+
+### pasal-140
+Apabila tergugat berada dalam keadaan sebagaimana dimaksud dalam pasal 132 ayat (2), panggilan disampaikan melalui perwakilan Republik Indonesia setempat
+
+### anomali-edisi
+Kontrol visual: halaman cetak 66 berakhir di awal Pasal 138, halaman 67 meneruskan ayat (1) hingga (4) lalu langsung Pasal 140, halaman 68 meneruskan Pasal 140. Tidak ada lompatan nomor halaman cetak. Pasal 139 tidak tercantum pada urutan tersebut; bukan sekadar kesalahan OCR. Badilag (tautan origin) merujuk ketentuan ghaib sebagai Pasal 139; jangan menyamakan edisi atau merekonstruksi ketentuan panggilan biasa yang tidak tercetak. Gunakan [PP 9/1975 26–28](../pp/pp-9-1975.md#pasal-26) sebagai dasar langsung. Pasal 141(3) pada halaman cetak 68 juga merujuk Pasal 116 huruf b untuk tenggang enam bulan; jangan menyamakan rujukan itu dengan PP 29(3), yang merujuk keadaan luar negeri pada PP 20(3). Perlu pembanding naskah KMA 154/1991 untuk menentukan redaksi otoritatif, bukan koreksi diam-diam.
