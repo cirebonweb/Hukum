@@ -50,7 +50,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.6.c Pembanding material dan batas MA 935/938 serta doktrin Al-Muhadzab; tidak mensyaratkan seluruh kandidat primer.
 - [x] 3.6.d [Uji kecukupan pengembangan pertama](kb/TESTS.md#first-development-acceptance): cukup untuk hukum umum dalam cakupan aktif; bukan kesetaraan semua penelitian lama. Integrasi dan pembersihan konsumen dilakukan terpisah dengan otorisasi pengguna.
 
-- [ ] 3.7.a Lengkapi sumber prosedur kasasi elektronik, formil, inzage dan biaya.
+- [x] 3.7.a Lengkapi sumber prosedur kasasi elektronik, formil, inzage dan biaya.
 - [ ] 3.7.b Sintesis kesalahan hukum, audit putusan banding, drafting memori/kontra dan amar.
 - [ ] 3.7.c Putusan pembanding kasasi yang material dan batas penerapan.
 - [ ] 3.7.d Uji retrieval/drafting, INDEX dan penutupan.
