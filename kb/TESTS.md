@@ -159,3 +159,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-sources-reglemen
 2026-12-31; snapshot d58508fbe0d8cf430f25b2853a4611d82edc1a76. Baca lima sumber reglemen; 18 tautan lokal awal dan 10 anchor awal (7 tujuan) tersedia. Tambah peta retrieval HIR/BW/KUHP lama, alias, batas edisi dan provenance; perbaiki coverage BW serta status arsip historis Rv/BW; tegaskan RBg peta sekunder dan KUHP temporal/lex mitior. Pertahankan seluruh heading lama, transkripsi HIR dan petikan yang ditandai; tidak mengulang kolasi PDF/validasi primer, autentikasi atau status hukum eksternal. Checkpoint README.
+
+
+## ai-only-audit-sources-uu-peradilan
+2026-12-31; snapshot 439c4bf7443d5c1d3d6b4656acdda85de4423841. Baca 8 sumber UU peradilan/acara; 15 tautan lokal awal dan 6 anchor awal tersedia. Perbaiki coverage UU PA, UU MA dan UU20/1947; tambahkan peta editorial induk/perubahan, locator norma dan kontrol hierarki/temporal; perjelas batas arsip dan ekstraksi. Pertahankan seluruh heading lama, isi bagian norma lama (dengan penambahan router terpisah), provenance dan status validasi. Kontrol: UU PA90 versi lama vs perubahan; 60A/64A/91A–B sisipan; UU MA30 dan 45A hasil 2004; tenggang UU vs jadwal teknis; norma umum UU48 vs kekhususan PA; banding perdata vs pidana. Tidak mengulang kolasi PDF atau verifikasi status eksternal. Checkpoint README.
