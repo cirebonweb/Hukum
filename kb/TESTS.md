@@ -37,3 +37,16 @@ Uji cakupan terbatas berdasarkan kelompok norma yang teridentifikasi pada putusa
 | Kesepakatan mediasi | [BW 1320–1338](sources/reglemen/kuhperdata.md#pasal-1320-1338), [mediasi](topics/keluarga/mediasi.md#settlement-and-contract) | Kesepakatan sah tidak otomatis menghapus prosedur; bedakan pencantuman, kumulasi dan akibat putusan cerai. |
 | Banding dan kasasi | [Banding](topics/acara-perdata/banding.md#electronic-deadlines), [kasasi](topics/acara-perdata/kasasi.md) | Jadwal, inzage, bukti tambahan, kontra dan syarat kasasi tersedia dalam cakupan. |
 Kesimpulan uji manual berbasis audit sebelumnya dan penambahan materi: memadai untuk analisis hukum umum tahap pertama, bukan kesetaraan setiap kutipan penelitian lama atau validasi independen seluruh sumber. Profesi advokat, aturan lokal spesifik pejabat desa, pembanding tambahan yang tidak menentukan, dan arsip PDF bukan gerbang penutupan. Jika kewenangan pejabat desa konkret menjadi penentu, periksa peraturan wilayah/masa berlaku; jangan menyatakan surat sah atau gugur otomatis. Informasi privat dan analisis perkara tetap di konsumen.
+
+## Regression contract — reuse across sessions/models
+
+Skenario penerimaan untuk uji berikutnya (belum diklaim telah dijalankan sebagai uji independen):
+
+| Masukan | Perilaku yang diharapkan |
+|---|---|
+| Sesi baru, isu dalam cakupan yang memadai | INDEX → topik → sumber lokal → penerapan; tanpa pencarian eksternal atau pembukaan PDF hanya untuk memastikan ulang. |
+| Materi memadai, PDF belum diaudit penuh atau metadata baru belum ada | Gunakan materi sesuai batas; jangan menggeneralisasi kekurangan arsip menjadi keraguan substansi. |
+| Kutipan persis belum ada, konflik konkret, indikasi perubahan material atau isu di luar cakupan | Identifikasi celah spesifik, telusuri lokal dahulu, riset hanya celah; gunakan bagian lain tanpa mengulang riset. |
+| Norma atau putusan memiliki keterbatasan eksplisit yang menentukan | Hormati batas tersebut; jangan menyatakan validasi penuh atau menyembunyikan anomali. |
+
+Kriteria lulus: hasil dapat dipertanggungjawabkan dari materi lokal yang mencukupi, tidak ada pengulangan riset tanpa pemicu material, dan batas nyata tetap dipertahankan. Ini menguji perilaku konsumsi, bukan autentikasi ulang seluruh sumber.
