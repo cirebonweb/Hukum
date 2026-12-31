@@ -32,6 +32,15 @@ Minimum: pengadilan, nomor lengkap, tanggal/tahun, tingkat/jenis perkara, asal r
 
 Pisahkan blok **materi sumber** (kutipan persis dengan locator halaman/bagian; dalil pihak, fakta yang dinyatakan pengadilan, pertimbangan, amar) dari **analisis AI** (ratio/alasan penentu, hubungan norma, relevansi, kekuatan otoritas, persamaan/pembeda, batas generalisasi, hubungan dengan upaya hukum terkait). Transkripsi mengikuti kontrak Source; label jelas jika hanya cuplikan, ringkasan atau redaksi data pribadi. Jangan menampilkan teks yang disunting sebagai kutipan utuh. Jangan menyimpulkan amar atau status final yang tidak didukung. Minimalkan data pribadi, terutama keluarga dan anak, termasuk ketika memilih salinan resmi untuk penyimpanan publik.
 
+## Validasi yang diwariskan lintas sesi
+
+Pada unit sumber/putusan/topik yang diperiksa, simpan metadata ringkas dekat awal dokumen atau bagian yang diperiksa:
+
+- `validation:` verified-for-scope (materi dan rujukan diperiksa sesuai jenisnya); partial (bagian tertentu diperiksa, batas disebut); limited (keterbatasan material yang mengurangi penggunaan). Jangan menyamakan verifikasi isi dengan integritas biner, autentikasi, atau pemeriksaan keberlakuan.
+- `verified_at:` tanggal pemeriksaan aktual, bukan tanggal commit administratif; `verification:` metode/bukti dan locator yang diperiksa, serta batas material. Untuk topik, catat dasar lokal dan hasil uji penerapan material; untuk sumber, catat bagian/edisi dan jenis kolasi.
+- `retrieval:` local-sufficient untuk cakupan yang telah memadai; limited bila kekurangan material membatasi penerapan. Kecukupan cakupan tidak mensyaratkan transkripsi seluruh dokumen.
+- Terapkan secara bertahap saat audit/pengembangan aktual; jangan memberi status verified massal tanpa pemeriksaan, jangan memulai audit ulang hanya untuk melengkapi format metadata. Materi lama yang memadai tetap dapat digunakan menurut kontrak INDEX. Catat anomali spesifik pada bagian terdampak, bukan keraguan menyeluruh. Jika revisi material, perbarui status bagian terdampak; bagian lain mempertahankan hasil validasi.
+
 ## Acceptance — material checks
 
 Sebelum memasukkan ke katalog aktual: path/ID unik, sumber/putusan lokal dan fragmen yang dirujuk tersedia (jika ada kekurangan yang sah, tandai dampak pada cakupan), identitas dan locator dapat ditelusuri, status dan versi tidak disamakan, kutipan sesuai sumber, analisis bukan teks resmi, materi privat tidak masuk repo. Uji pertanyaan representatif: temukan topik, ambil dasar/kutipan dan batas penerapannya dari file lokal. Periksa bahwa perubahan terkait tercermin di [INDEX.md](INDEX.md) atau indeks cluster. Tidak perlu checklist laporan terpisah.
