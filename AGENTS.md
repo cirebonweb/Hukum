@@ -15,6 +15,8 @@
 
 ## Knowledge building
 
+- Kecukupan pengetahuan hukum operasional adalah kriteria penutupan unit. Anomali redaksional, keterbatasan PDF dan ketidaktersediaan naskah autentik bukan penghalang apabila substansi norma dapat dipahami secara memadai melalui pembanding kredibel: JDIH, publikasi MA/Badilag, putusan pengadilan, Hukumonline dan literatur hukum sesuai kedudukan masing-masing. Dokumentasikan perbedaan redaksi, provenance dan batas kepastian pada sumber kanonis; jangan menyamakan pembanding dengan naskah autentik. Pendalaman hanya jika ketidakpastian berpengaruh material terhadap penerapan atau kesimpulan hukum. Jika pengetahuan operasional mencukupi, tutup unit dan lanjutkan roadmap sesuai urutan serta batas mandat aktif tanpa mengulang penelitian. Standar ini berlaku juga untuk audit pemeliharaan PDF; tidak menghapus kewajiban menangani kekurangan material atau mencatat cakupan aktual.
+
 - Telusuri pengetahuan lokal sebelum riset. Saat membangun, memperluas atau memperbarui pengetahuan, teliti sumber eksternal secara mendalam untuk kekurangan material. Simpan hasil yang dapat digunakan kembali, bukan sekadar tautan.
 - Utamakan sumber primer resmi (JDIH, lembaga berwenang, pengadilan); lengkapi dengan putusan, doktrin, jurnal dan sumber praktik bermutu. Telusuri sumber asal, konteks, status dan perubahan; cuplikan pencarian atau keluaran AI bukan otoritas hukum.
 - Bedakan hierarki norma, kewenangan, sifat mengikat dan kualitas sumber. Nilai PERMA, SEMA, rumusan kamar, putusan pengujian norma, putusan perkara dan doktrin sesuai kedudukan serta cakupannya. Uji konflik, aturan khusus, pengecualian, peralihan dan penafsiran alternatif sesuai konteks.
