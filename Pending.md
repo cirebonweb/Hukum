@@ -32,5 +32,6 @@ Unduh PDF resmi dan simpan di [folder arsip Hukum Google Drive](https://drive.go
 | UU 3/2009 — Perubahan kedua UU MA | [JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/uu-nomor-3-tahun-2009/detail) | `uu-3-2009.pdf` |
 | PERMA 6/2022 | [PDF JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-6-tahun-2022/download/dokumen) | `perma-6-2022.pdf` |
 | SK KMA 207/2023 | [JDIH MA](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-207kmaskhk2x2023/detail) | `sk-kma-207-2023.pdf` |
+| SEMA Nomor 6 Tahun 1994 — Surat Kuasa Khusus | [PDF JDIH MA](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) | `sema-6-1994.pdf` |
 
 AI: verifikasi, tautkan ke sumber Markdown; hapus entri selesai, hapus file saat kosong. PDF yang sudah diunggah sebelumnya tidak diminta ulang.
