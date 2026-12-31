@@ -135,3 +135,7 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 
 ## ai-only-audit-lintas
 2026-12-31; snapshot f57a8aa70012262c002b8d11a3b289262c594e34. Baca lengkap 5/5 topik lintas; cek terarah dokumen lokal KUHPerdata, KUHAP lama/baru, KUHP lama/baru, LPSK, PKDRT, PP9/1975, UU PA, TPKS. Perbaikan: locator BW1872, temporal KUHAP/LPSK (tanggal batas vs tanggal peristiwa), pembeda kecukupan bukti lama/baru, link pasal cerai dan kepalsuan, alias. Kontrol penelusuran: penangguhan akta → BW1872; permohonan sebelum 20 Mei → peralihan LPSK; penghukuman baru → KUHAP244 dan aturan bukti khusus, bukan impor otomatis Pasal183; cerai alasan c → PP23/UU PA74. Tidak mengulang validasi primer atau seluruh anchor. Checkpoint README.
+
+
+## ai-only-audit-pemanggilan
+2026-12-31; snapshot 371b0bef78331cb6c55d1f7ef2c9f6aa441df21c. Empat topik pemanggilan diperiksa per bagian, struktur dan hubungan lokal; 192 tautan lokal awal menuju path tersedia, 161 rujukan ber-anchor awal cocok dengan heading tujuan (25 dokumen tujuan). Perbaikan: locator pasal yang sebelumnya menggabungkan beberapa bagian, referensi nomor tahap historis menjadi link topik aktual, status arsip PDF dirujuk ke sumber kanonis. Pertahankan norma, batas, anchor lama, serta kontrol pemilihan kanal, penerima, tenggang, penerusan dokumen dan hak tanggapan. Tidak mengulang validasi primer atau pengujian perkara aktual. Checkpoint README.

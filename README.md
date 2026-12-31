@@ -2,7 +2,7 @@
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI.
 state: maintenance; pengembangan awal dan irisan perdata–pidana selesai dalam batas cakupan.
-active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; cluster keluarga dan lintas selesai untuk audit struktur/locator terarah (10/108); berikutnya topics/acara-perdata rumpun pemanggilan (pemanggilan, pemilihan-sarana-panggilan, surat-tercatat, persidangan-elektronik), kemudian rumpun lain, sources, decisions, integrasi. Bukan audit ulang seluruh sumber primer. Setelah selesai kembali ke maintenance tanpa antrean wajib.
+active_task: audit dokumentasi AI Only bertahap atas mandat pengguna; cluster keluarga, lintas dan rumpun pemanggilan selesai untuk audit struktur/locator terarah (14/108); berikutnya topics/acara-perdata rumpun verstek–verzet (verstek, verzet, verstek-verzet, akta-cerai-setelah-verstek), kemudian rumpun lain, sources, decisions, integrasi. Bukan audit ulang seluruh sumber primer. Setelah selesai kembali ke maintenance tanpa antrean wajib.
 audience: AI; manusia berinteraksi melalui percakapan.
 
 ## Navigasi
