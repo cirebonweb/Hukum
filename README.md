@@ -9,7 +9,7 @@ Basis pengetahuan hukum Indonesia mandiri untuk AI. Repo Hukum mengolah sumber m
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap aktif: 3 — 3.2 (cakupan kebutuhan perkara rujukan saat ini).**
+**Tahap aktif: 3 — 3.3 (cakupan kebutuhan perkara rujukan saat ini).**
 
 **Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
@@ -38,7 +38,7 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 
 ### Tahap 3 — Uji dan integrasi
 - [x] 3.1 [Uji retrieval relaas lokal](kb/TESTS.md): tujuh skenario lulus dalam cakupan.
-- [ ] 3.2 Uji drafting hipotetis, pembuktian, kasasi.
+- [x] 3.2 [Uji drafting hipotetis, pembuktian, kasasi](kb/TESTS.md#drafting-tests-3-2): enam skenario, satu celah sumber ke 3.3.
 - [ ] 3.3 Perbaiki kegagalan material.
 - [ ] 3.4 Panduan penggunaan repo Hukum oleh repo perkara.
 - [ ] 3.5 Serahkan cakupan migrasi; penghubungan/penghapusan materi lama repo 4135 di luar lingkup tanpa otorisasi.
