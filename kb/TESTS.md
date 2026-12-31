@@ -113,3 +113,13 @@ Kontrol teknis sebelum commit penutupan: 535 rujukan Markdown lokal menuju 103 d
 - Mengetahui lewat foto akta/QR elektronik: bukan otomatis pemberitahuan resmi amar. Periksa dokumen, tanggal tahu dan tenggang; tidak menunggu penyidikan atau koreksi data. Lulus.
 
 - Loket menolak pencatatan verzet karena BHT vs majelis menjatuhkan putusan NO: [SIWAS dan banding](topics/acara-perdata/akta-cerai-setelah-verstek.md#penolakan-administratif-dan-siwas). Penolakan administratif PA asal → dokumentasikan, langsung SIWAS Bawas MA atau meja pengaduan PTA; penelaahan Ketua PA dapat paralel, bukan prasyarat; putusan NO → banding tepat waktu. Pengaduan tidak menggantikan/tidak menangguhkan upaya hukum. Lulus.
+
+## acceptance-siwas
+2026-12-31: uji manual retrieval dari INDEX → [SIWAS](topics/acara-perdata/siwas-pengaduan.md) → [PERMA 9/2016](sources/perma/perma-9-2016.md), portal resmi untuk tahapan teknis.
+- Loket PA menolak verzet karena SIPP BHT: Bawas/SIWAS atau PTA langsung, angka register bukan upaya hukum, kronologi/bukti permohonan dan penolakan. Lulus.
+- Majelis menolak verzet karena salah menilai relaas: banding terlebih dahulu; aduan perilaku yang berdiri sendiri boleh paralel dan tidak menunda tenggang. Lulus.
+- Jurusita diduga menyatakan penyampaian yang tidak terjadi: perlakuan sebagai indikasi, bukti relaas/POD/domisili dan identifikasi tugas; bukan otomatis pidana atau salah hanya karena alamat berbeda. Lulus.
+- Pungutan di luar e-SKUM/PNBP: lapor indikasi pengelolaan keuangan/pelayanan/etik, bukti bayar dan dasar tarif; bukti belum lengkap tidak sama dengan kepastian pelanggaran. Lulus.
+- Pelapor tanpa identitas lengkap tapi materi logis/memadai: Pasal 11(3)e/16(1)b; nomor register, konfirmasi, bukti. Lulus.
+- Laporan lama lebih tiga tahun tanpa aduan terdahulu; pihak terlapor advokat atau pidana telah ditangani: periksa Pasal 16(2); bukan daluwarsa upaya hukum umum. Lulus.
+- Pelapor bertanya kapan selesai: bedakan Hari kerja, tenggang per tahap dan pemicu internal, hak akses status/BAP sendiri, tidak menjanjikan SLA total. Lulus.

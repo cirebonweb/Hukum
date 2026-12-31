@@ -12,3 +12,6 @@ Banding: uji fakta, sumber bukti, norma, unsur dan hasil. Kasasi: gunakan fakta 
 
 ## PK perdata/PA
 [Lihat PK luar biasa pasca inkracht](peninjauan-kembali.md): dua pemicu 67(a), novum, 180 hari, sumpah penemuan, prosedur/konflik Buku II. Tidak menunda pelaksanaan sendiri atau menggantikan upaya biasa.
+
+## pengaduan-pengawasan
+[SIWAS](siwas-pengaduan.md#pemilihan-jalur) menilai dugaan pelanggaran prosedural/perilaku/pelayanan aparatur, bukan keberatan terhadap substansi putusan. Jika registrasi upaya hukum ditolak petugas, amankan bukti pendaftaran, minta koreksi dan laporkan melalui Bawas/PTA jika perlu. Jika majelis sudah menjatuhkan putusan, gunakan upaya hukum yang tepat; proses SIWAS tidak menangguhkan tenggang.

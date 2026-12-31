@@ -30,6 +30,8 @@ Dasar normatif: [UU 12/2011 Pasal 7–8](../../sources/uu/uu-12-2011.md#pasal-7-
 
 ## residence-and-proof
 
+Dugaan pelanggaran hukum acara/pelayanan atau perilaku aparatur saat penyampaian dapat diadukan melalui [SIWAS](siwas-pengaduan.md#jenis-pelanggaran-dan-contoh), tetapi koreksi putusan tetap melalui upaya hukum. Relaas keliru tidak otomatis membuktikan pemalsuan atau pelanggaran etik.
+
 Jika panggilan dan pemberitahuan dikirim ke alamat KTP bukan kediaman faktual lalu telah terbit akta cerai, gunakan [alur relaas cacat dan akta cerai](akta-cerai-setelah-verstek.md#empat-lapis). Pisahkan keabsahan panggilan dari pemicu tenggang, BHT, dan administrasi akta.
 
 Kediaman faktual bersifat terkait waktu dan objek. Data KTP/KK mendukung identitas dan alamat terdaftar, bukan bukti konklusif tempat tidur/aktivitas atau tinggal serumah pada tanggal tertentu. Domisili pilihan dalam akta, domisili elektronik terverifikasi dan alamat administrasi berbeda. Bukti kependudukan, kontrak tinggal, keterangan aparat, catatan layanan, saksi yang mengetahui langsung, perjalanan, pekerjaan, komunikasi dan bukti penyerahan dapat saling mendukung atau membatasi; nilai per proposisi, bukan jumlah dokumen. Pembayaran fasilitas membuktikan transaksi, belum tentu kediaman; foto lokasi membuktikan keberadaan tertentu, belum tentu tinggal tetap; hubungan keluarga tidak membuktikan serumah. SEMA 10 mensyaratkan keterangan aparat dalam proses menyatakan status alamat tidak ditemukan/tidak ditinggali/kematian; bukan aturan eksklusif alat bukti untuk semua sengketa domisili. [SEMA 9–10](../../sources/sema/sema-1-2023.md#angka-9).
