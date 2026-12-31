@@ -11,9 +11,9 @@ Antarmuka pengguna adalah percakapan dengan AI, bukan pembacaan file repository.
 
 AI berwenang mengelola seluruh repo secara mandiri. Kerjakan unit secara berurutan, simpan dan verifikasi, lalu lanjutkan tanpa izin ulang selama kapasitas sesi memungkinkan. Konfirmasi hanya persoalan fatal; pisahkan keterbatasan sumber dari kecukupan substansi. Jangan mengubah repo perkara atau memindahkan data privat.
 
-**Tahap 1–3.7 selesai dalam cakupan aktif.** Antrean audit material ditutup; [hasil penerimaan kasasi](kb/TESTS.md#cassation-acceptance-3-7). Tidak ada tahap aktif lain dalam batas sementara; lanjutkan pemeliharaan/pengembangan hanya ketika ada kebutuhan material baru. PK, pidana dan pengayaan di luar lingkup ditunda.
+**Tahap 1–3.7 selesai dalam cakupan semula.** Antrean audit material telah ditutup; [hasil penerimaan kasasi](kb/TESTS.md#cassation-acceptance-3-7). Tahap aktif: **4 — Irisan perdata–pidana yang material bagi perkara perdata/PA** sesuai mandat 31 Desember 2026. Jangan membuka kembali audit atau tahapan selesai tanpa pemicu konkret.
 
-**Batas sementara:** selesaikan tahap 2–3 hanya untuk isu hukum umum yang material bagi perkara rujukan pengguna: acara perdata PA/HIR, verstek–verzet, pemanggilan, pembuktian, alasan perceraian dan akibat terkait, koreksi pertimbangan, banding elektronik serta kasasi secara antisipatif. Prioritaskan pemeriksaan banding, inzage, bukti tambahan dan tanggapan terhadap kontra memori; kasasi diperdalam bila diperlukan. Jangan memperluas ke kompetensi, biaya, pengasuhan mandiri, pidana atau topik lain tanpa kebutuhan material. Pertahankan pengetahuan yang telah dibangun. Tahap 4 dan pengayaan di luar batas ini ditunda sampai ada kebutuhan baru. Jangan memindahkan fakta, identitas atau strategi perkara privat.
+**Batas aktif:** hukum umum yang material bagi perceraian, pembuktian, verstek–verzet, banding, kasasi dan PK perdata/PA. Tahap 4 hanya mencakup kesaksian palsu di bawah sumpah; pemalsuan/manipulasi bukti dan penyertaan; batas sengketa perdata/pidana dan prejudicial geschil; pengaruh putusan pidana terhadap pembuktian perdata; PK karena kebohongan/tipu muslihat/bukti palsu; pelaporan, kebutuhan bukti, daluwarsa, perlindungan saksi; serta KDRT dalam perceraian. Bedakan rezim KUHP/KUHAP lama dan baru, aturan peralihan/tanggal perbuatan dan tindakan acara, UU penyesuaian serta aturan khusus. Tidak memperluas ke pidana umum, penuntutan/PK pidana secara umum, kompetensi, biaya, pengasuhan mandiri, atau perkara lain. Jangan memindahkan fakta, identitas atau strategi perkara privat.
 
 ## Roadmap
 
@@ -55,9 +55,12 @@ Selesai: mandat, struktur, format, pemetaan kebutuhan. Hasil: AGENTS, INDEX, FOR
 - [x] 3.7.c Putusan pembanding kasasi yang material dan batas penerapan.
 - [x] 3.7.d [Uji retrieval/drafting, INDEX dan penutupan](kb/TESTS.md#cassation-acceptance-3-7).
 
-### Tahap 4 — Pengembangan
-- [ ] 4.1 Pidana/acara pidana menurut kebutuhan.
-- [ ] 4.2 Lintas perdata-pidana, alat bukti, unsur dan akibat.
-- [ ] 4.3 Ekspansi dan pemeliharaan terarah.
+### Tahap 4 — Irisan perdata–pidana (terbatas)
+- [ ] 4.1 Norma temporal, kesaksian palsu di bawah sumpah, pemalsuan/manipulasi bukti, penyertaan/menyuruh dan kesalahan.
+- [ ] 4.2 Batas sengketa, pemeriksaan paralel dan prejudicial geschil; akibat putusan pidana terhadap pembuktian/perkara perdata.
+- [ ] 4.3 PK perdata/PA karena kebohongan, tipu muslihat atau bukti palsu; pembeda novum, syarat, tenggang dan prosedur.
+- [ ] 4.4 Pelaporan, kebutuhan pembuktian, daluwarsa dan perlindungan saksi/korban; KUHAP lama/baru menurut peralihan.
+- [ ] 4.5 KDRT dan pembuktian perceraian; norma khusus, akibat dan batas penerapan.
+- [ ] 4.6 Integrasi lintas topik, putusan pembanding material, uji retrieval/drafting lokal dan penutupan. Pengayaan di luar cakupan ditunda.
 
 Kriteria: norma, sumber lokal, batas penerapan dan penalaran cukup untuk tujuan cakupan; bukan kelengkapan PDF atau transkripsi seluruh hukum. Uji mandiri sebelum integrasi. Katalog hasil aktual hanya di INDEX; riwayat perubahan di Git.
