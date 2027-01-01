@@ -3,7 +3,7 @@ scope: perceraian/bukti, bukan PK pidana.
 sources: [UU MA66–69](../../sources/uu/uu-14-1985.md#pasal-66-69-pk), [70–77](../../sources/uu/uu-14-1985.md#pasal-70-77-pk), [SEMA5/2021](../../sources/sema/sema-5-2021.md#kamar-perdata-pk-pidana), [Surat835/2025](../../sources/surat-pan/surat-pan-835-2025.md#dua-pemicu), [735/2024](../../sources/surat-pan/surat-pan-735-2024.md#pk-formalitas), [Buku II PA2026](../../sources/sk-kma/sk-kma-159-2026.md#pk-perdata-agama-4).
 aliases: PK; peninjauan kembali; inkracht; novum; tipu muslihat; kebohongan; bukti palsu; kekhilafan hakim; kekeliruan nyata; ultra petita; putusan bertentangan; sumpah; 180 hari.
 ## tahap-dan-objek
-PK luar biasa terhadap inkracht; sebelum inkracht pertahankan verzet/banding/kasasi yang tersedia. Laporan pidana tidak menghidupkan tenggang biasa. Pastikan objek, inkracht, pemberitahuan, akta cerai/ikrar, pihak/kuasa khusus dan riwayat PK. PK tidak menunda eksekusi atau mengubah status perkawinan (66(2)); jika dikabulkan baca amar dan akibat administratif khusus.
+PK luar biasa terhadap inkracht; sebelum inkracht pertahankan verzet/banding/kasasi yang tersedia. Laporan pidana tidak menghidupkan tenggang biasa. Pastikan objek, inkracht, pemberitahuan, akta cerai/ikrar, pihak/kuasa khusus dan riwayat PK. Pengajuan PK tidak menangguhkan atau menghentikan pelaksanaan putusan (UU MA 66(2)) dan tidak dengan sendirinya mengubah status perkawinan; jika PK dikabulkan, uji amar dan akibat administratif khusus.
 ## pilihan-alasan-dan-pemicu
 | Pasal67 | Bukti dan hubungan | Pemicu 180 hari |
 |---|---|---|

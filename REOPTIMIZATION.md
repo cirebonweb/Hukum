@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.b.2 — civil procedure routing batch verified; continue residual semantic checks of service/notice (pemanggilan, pemilihan-sarana, surat-tercatat), evidence and remedies, then remaining ancillary topics before keluarga/lintas. Inventory 23 acara-perdata topic paths; do not repeat completed 2.b.1.
+checkpoint: 2.b.3 — keluarga: audit alasan-perceraian, perceraian, mediasi, nafkah-akibat-perceraian and hadhanah; then 2.b.4 lintas. Civil procedure residual targeted review complete; broader regression and link audit remain 5–6.
 
 ## Execution boundary
 
@@ -51,3 +51,6 @@ Reviewed verzet, banding, penalaran-putusan, beban-pembuktian and upaya-hukum at
 
 ## Progress 2.b.2 — 2027-01-02
 Inventoried 23 acara-perdata topics from Git tree; examined full electronic procedure/proof router and selected sections of service, default, evidence and remedies; inspected remaining topic headings/scopes (not full semantic review). Retained distinct event lifecycle, non-use conditions, temporal conflicts, proof vs administrative access and primary/secondary comparator limits. Improved direct section routes in consolidation maps, electronic topic and INDEX; added proof-router branch for uploaded/unexamined/inaccessible documents based on existing knowledge. No new legal proposition or source research. Next review residual service/notice, proof/remedy and ancillary overlaps before closing civil cluster. Same-session checks only; independent regression pending.
+
+## Closure 2.b.2 — residual review
+Combined with prior sessions, reviewed civil procedure inventory (23 topics), selected material sections across service/notice, evidence, remedies, costs, withdrawal, authority, objections, civil status and complaints. Retained distinct canonical documents and local context safeguards; no wholesale merger. In particular: HIR/PP vs SEMA recipient conditions, actual residence vs forum, personal notice vs service validity, electronic acquisition vs integrity vs weight, PK triggers and administrative conflict, consent to withdrawal vs counterclaim, costs vs advance payment and SIWAS vs judicial remedy remain distinct. Corrected ambiguous PK sentence: filing alone does not change marital status; UU MA 66(2) governs suspension/execution, successful PK requires analysis of disposition. Replaced obsolete numeric topic references in service reasoning with verified canonical sections. No new legal material or PDF revalidation. Acceptance for 2.b.2 is targeted optimization review, not exhaustive independent line-by-line legal audit; remaining full regression and corpus integrity checks are stages 5–6. Proceed 2.b.3.
