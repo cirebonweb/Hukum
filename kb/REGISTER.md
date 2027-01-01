@@ -32,6 +32,9 @@ maintenance: regenerasi dari daftar path `sources/**/*.md` dan `decisions/**/*.m
 
 - [525-pdt-g-2024-pa-sit](decisions/pa-situbondo/525-pdt-g-2024-pa-sit.md)
 
+## decisions/pta-bandung
+- [104-pdt-g-2024-pta-bdg](decisions/pta-bandung/104-pdt-g-2024-pta-bdg.md) — validasi terbatas
+
 ## decisions/pta-palangkaraya
 
 - [12-pdt-g-2025-pta-plk](decisions/pta-palangkaraya/12-pdt-g-2025-pta-plk.md)

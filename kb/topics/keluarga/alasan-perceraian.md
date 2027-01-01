@@ -31,3 +31,9 @@ Atribusi kutipan Al-Muhadzab jilid II hlm. 82 yang beredar dalam putusan belum t
 
 ## kdrt-lintas-pidana
 Untuk norma khusus, pembuktian KDRT tanpa prasyarat pidana bagi alasan d/f, pengecualian enam bulan dan pembanding berlawanan, lihat [KDRT dan perceraian](../lintas/kdrt-perceraian.md). Dasar c membutuhkan salinan pidana inkracht sesuai PP23/UU PA74. Ancaman PKDRT berubah 2 Januari2026; jangan gunakan tanggal prosedural sebagai tempus delik.
+
+## pembanding-pembayaran-dan-penilaian-per-dalil
+Catatan dari penelitian terdahulu dengan pemeriksaan visual halaman material; tidak dikolasi ulang sesi ini.
+- [PA Surakarta 62/Pdt.G/2024/PA.Ska](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA333162-Pdt.G-2024-PA.Ska.pdf), 22 April 2024, hlm. 33–34,38,41–42,46: transfer, transaksi medis dan BPJS untuk istri dinilai sebagai kontribusi; slip pinjaman atas nama pihak lain disisihkan karena tidak berkaitan langsung. Cerai tetap dikabulkan dengan temuan konflik dan KDRT, pisah sekitar empat bulan. Pembayaran ke penyedia layanan dapat relevan menurut penerima manfaat/periode, bukan kaidah bahwa setiap pengeluaran cukup atau meniadakan alasan f.
+- [PA Surakarta 70/Pdt.G/2024/PA.Ska](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA333170-Pdt.G-2024-PA.Ska.pdf), 21 Maret 2024, hlm. 16–19,25: pengujian per dalil dan fakta yang terbukti; kegagalan sebagian tuduhan tidak meniadakan alasan cerai bila unsur terpenuhi dari fakta lain. Bukan pembanding langsung pembayaran nafkah. Finalitas kedua perkara tidak diketahui.
+- [PTA Bandung 104/2024](../../decisions/pta-bandung/104-pdt-g-2024-pta-bdg.md): transkripsi terbatas, kualitas saksi dan unsur f; amar NO, bukan penolakan pokok. Periksa sumber primer sebelum mengandalkan sebagai preseden.

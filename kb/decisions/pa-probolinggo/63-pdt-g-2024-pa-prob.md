@@ -15,3 +15,6 @@ Penolakan persetujuan setelah jawaban mencegah pencabutan dalam perkara ini. Has
 ## retrieval-control-3
 [Material](#material) hlm. 16–17: permintaan/penolakan pihak ≠ putusan; Rv 271 pelengkap HIR. 19–20: pokok ditolak, rekonvensi NO, UU PA 89(1). [Ratio dan batas](#ratio-and-limits): penolakan pencabutan ≠ penolakan pokok ≠ NO tuntutan akibat cerai; jangan generalisasi terhadap rekonvensi mandiri, pencabutan berhasil atau verzet; pedoman 2026 bukan dasar 2024.
 Audit tahap 3: struktur/locator dan batas inferensi atas materi lokal; validasi sebelumnya tetap, tanpa autentikasi primer baru.
+
+## kesimpulan-elektronik
+Catatan pemeriksaan visual terdahulu hlm.13–14,16–20, teks hlm.15: agenda 25 Maret 2024 pukul 14.00, pemohon tidak unggah kesimpulan sehingga dicatat tidak menggunakan hak; termohon unggah 12.57. Hlm.17–19: kedua pihak tidak mengajukan bukti; kesimpulan termohon menghendaki cerai tidak menggantikan pembuktian alasan. Amar hlm.20 tetap penolakan materiil konvensi, bukan sanksi otomatis atas tidak unggah. [Siklus dokumen](../../topics/acara-perdata/persidangan-elektronik.md#pembanding-pencatatan-kesimpulan).
