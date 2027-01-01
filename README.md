@@ -1,9 +1,9 @@
 # Hukum — AI Only
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI; penalaran dan penerapan langsung dari pengetahuan lokal yang cukup.
-state: maintenance; audit AI Only dan integrasi akhir selesai dalam cakupan lokal (lihat [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01)); validasi terdahulu diwariskan.
-active_task: tidak ada audit wajib; gunakan/pelihara pengetahuan sesuai kebutuhan material. Optimasi AI-native berkelanjutan proporsional, bukan rebuild atau riset ulang rutin.
-next_optional: [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority), prioritas rendah; integrasi utama sudah cukup, perluasan bukan cakupan aktual.
+state: AI-native architecture optimization; prior legal coverage and integration validation retained.
+active_task: [REOPTIMIZATION.md](REOPTIMIZATION.md) — exclusive development mandate; resume its active checkpoint until completion, then delete temporary plan and restore maintenance.
+deferred: [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority) and all unrelated repository development, including adding legal material, until optimization is complete and verified. Ordinary legal consultation remains available.
 
 ## Navigasi
 
