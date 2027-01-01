@@ -1,9 +1,9 @@
 # Hukum — AI Only
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI; penalaran dan penerapan langsung dari pengetahuan lokal yang cukup.
-state: maintenance; audit AI Only tahap 1 topics (33), 2 sources (61), 3 decisions (14) selesai; bukti di [TESTS](kb/TESTS.md) dan Git.
-active_task: Tahap 4 — integrasi/regresi akhir + optimasi AI-native (mandat 2027-01-01). Infrastruktur pengendali dipadatkan; lanjutkan pemeriksaan path/anchor lintas KB yang belum tuntas, ketepatan semantik locator, hierarki/temporalitas, retrieval representatif dan sinkronisasi TESTS. Bukan audit ulang 108 dokumen atau kolasi primer. Lihat [checkpoint integrasi](kb/TESTS.md#ai-only-integration-partial-checkpoint) dan [optimasi](kb/TESTS.md#ai-native-optimization-2027-01-01). Tutup tahap hanya setelah integrasi cukup dan terverifikasi; kembali maintenance tanpa audit rutin wajib.
-deferred: [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority), prioritas rendah setelah integrasi; bukan cakupan aktual atau syarat penutupan.
+state: maintenance; audit AI Only dan integrasi akhir selesai dalam cakupan lokal (lihat [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01)); validasi terdahulu diwariskan.
+active_task: tidak ada audit wajib; gunakan/pelihara pengetahuan sesuai kebutuhan material. Optimasi AI-native berkelanjutan proporsional, bukan rebuild atau riset ulang rutin.
+next_optional: [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority), prioritas rendah; integrasi utama sudah cukup, perluasan bukan cakupan aktual.
 
 ## Navigasi
 
