@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.b.3 — keluarga: audit alasan-perceraian, perceraian, mediasi, nafkah-akibat-perceraian and hadhanah; then 2.b.4 lintas. Civil procedure residual targeted review complete; broader regression and link audit remain 5–6.
+checkpoint: 2.b.4 — lintas perdata-pidana: audit five existing topics, focus temporal regime, evidence identity/materiality, remedies and protection; then 2.c sources. Family cluster targeted semantic review complete.
 
 ## Execution boundary
 
@@ -54,3 +54,6 @@ Inventoried 23 acara-perdata topics from Git tree; examined full electronic proc
 
 ## Closure 2.b.2 — residual review
 Combined with prior sessions, reviewed civil procedure inventory (23 topics), selected material sections across service/notice, evidence, remedies, costs, withdrawal, authority, objections, civil status and complaints. Retained distinct canonical documents and local context safeguards; no wholesale merger. In particular: HIR/PP vs SEMA recipient conditions, actual residence vs forum, personal notice vs service validity, electronic acquisition vs integrity vs weight, PK triggers and administrative conflict, consent to withdrawal vs counterclaim, costs vs advance payment and SIWAS vs judicial remedy remain distinct. Corrected ambiguous PK sentence: filing alone does not change marital status; UU MA 66(2) governs suspension/execution, successful PK requires analysis of disposition. Replaced obsolete numeric topic references in service reasoning with verified canonical sections. No new legal material or PDF revalidation. Acceptance for 2.b.2 is targeted optimization review, not exhaustive independent line-by-line legal audit; remaining full regression and corpus integrity checks are stages 5–6. Proceed 2.b.3.
+
+## Closure 2.b.3 — keluarga
+Reviewed five family topics and local SEMA 1/2022, 3/2023, PERMA 1/2016 Art31 and UU PA 66–70/76–81 extracts. Applied mixed OR/AND notation only to temporal divorce rules, retaining duration-only KDRT exception, proof, temporal uncertainty, temporary visits, authority and distinct thresholds. Consolidated repeated Art31 in mediasi via its canonical section; retained contract validity, amendment, independent claims and verzet distinctions. Hadhanah retains parental duty and access independence while routing detailed maintenance to nafkah. Perceraian map now distinguishes inkracht, ikrar, akta and contested BHT. Nafkah unchanged: separate right, amount, due date and enforcement already sufficient. Same-session semantic comparison, not independent benchmark or fresh external validation. Proceed 2.b.4.
