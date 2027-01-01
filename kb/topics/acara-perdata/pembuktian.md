@@ -4,7 +4,7 @@ aliases: pembuktian; beban; bewijslast; alat bukti; kecukupan; autentisitas; bob
 ## decision-map
 1. Definisikan proposisi material, pihak yang menanggung risiko tidak terbukti, aturan khusus dan periode: [Beban](beban-pembuktian.md).
 2. Klasifikasikan alat bukti dan cara pengajuan: [Kesaksian](kesaksian.md), [Surat dan pengakuan](bukti-surat-pengakuan.md), [Elektronik](bukti-elektronik.md). Pisahkan sumpah saksi dari sumpah pihak; persangkaan membutuhkan fakta dasar.
-3. Uji kompetensi, autentisitas, legalitas perolehan, kesempatan tanggapan dan pencatatan; [Persidangan elektronik](persidangan-elektronik.md). Jangan menganggap lolos administratif sama dengan terbukti.
+3. Uji kompetensi, autentisitas, legalitas perolehan, kesempatan tanggapan dan pencatatan; [Tahap pemeriksaan bukti](persidangan-elektronik.md#evidence-and-conclusions). Jangan menganggap lolos administratif sama dengan terbukti.
 4. Uji hubungan per unsur, sumber independen, bukti lawan, persangkaan dan standar khusus (terutama status keluarga).
 5. Hubungkan hasil dengan pertimbangan, amar dan jalur koreksi; [Verstek](verstek.md), [Verzet](verzet.md), [Eksepsi](eksepsi.md).
 
@@ -17,6 +17,7 @@ aliases: pembuktian; beban; bewijslast; alat bukti; kecukupan; autentisitas; bob
 | Chat, rekaman, TTE, hasil cetak | [Elektronik](bukti-elektronik.md#legal-gates), [perolehan](bukti-elektronik.md#acquisition) | Legalitas perolehan ≠ integritas ≠ relevansi ≠ bobot. |
 | Inferensi atau persangkaan hakim | [Persangkaan](beban-pembuktian.md#presumptions) | Fakta dasar teruji; jangan menghitung ulang sumber yang sama sebagai penguatan independen. |
 | Perceraian, verstek, verzet | [Aturan khusus](beban-pembuktian.md#default-and-family), [verzet](beban-pembuktian.md#verzet) | Absensi bukan pengakuan; posisi asal dan unsur materiil tetap diuji. |
+| Bukti diunggah, belum diperiksa, atau tidak tampak | [Tahap bukti](persidangan-elektronik.md#evidence-and-conclusions), [BAS/akses](persidangan-elektronik.md#records-and-access) | Penyerahan ≠ pemeriksaan ≠ bobot; tampilan publik bukan seluruh berkas. |
 | Koreksi putusan | [Audit pertimbangan](beban-pembuktian.md#records-and-judgment), [banding](banding.md), [kasasi](kasasi.md) | Bedakan koreksi fakta dari salah penerapan hukum dan alasan material. |
 
 ## retrieval-tests

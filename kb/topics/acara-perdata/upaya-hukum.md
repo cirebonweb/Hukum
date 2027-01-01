@@ -2,9 +2,9 @@
 scope: perdata biasa HIR dan PA; navigasi, bukan sumber norma mandiri.
 aliases: verzet; banding; kasasi; PK; inkracht; BHT; tenggang; judex facti; judex juris; memori; kontra; novum; amar.
 ## routing
-- Putusan verstek pertama dan tergugat → [Verzet](verzet.md), uji tenggang 129 dan konflik banding bersamaan.
-- Putusan kontradiktor atau verzet yang diperiksa ulang → [Banding](banding.md), uji putusan akhir/sela, pemicu, akta, biaya, berkas, bukti dan memori/kontra.
-- Putusan tingkat akhir yang dapat dikasasi → [Kasasi](kasasi.md), uji batas jenis perkara, penggunaan banding, permohonan dan memori terpisah, alasan 30(1), amar 51.
+- Putusan verstek pertama dan tergugat → [Verzet](verzet.md#gates-and-identity), uji [tenggang 129](verzet.md#time-and-notification) dan [konflik banding bersamaan](verzet.md#concurrent-appeal).
+- Putusan kontradiktor atau verzet yang diperiksa ulang → [Banding](banding.md#admissibility), uji putusan akhir/sela, pemicu, akta, biaya, berkas, bukti dan memori/kontra.
+- Putusan tingkat akhir yang dapat dikasasi → [Kasasi](kasasi.md#eligibility-and-time), uji batas jenis perkara, penggunaan banding, permohonan dan memori terpisah, alasan 30(1), amar 51.
 - Putusan inkracht → [PK](peninjauan-kembali.md#pilihan-alasan-dan-pemicu) jika alasan limitatif dan tenggang terpenuhi; bukan banding ketiga.
 - Akta cerai terlanjur terbit dengan pemberitahuan disengketakan → [alur khusus](akta-cerai-setelah-verstek.md#jalur-dan-tenggang); jangan otomatis memilih PK.
 ## deadline-control

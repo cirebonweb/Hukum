@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.b.2 — continue acara-perdata cluster: review remaining topics via INDEX, prioritize high-overlap verstek-verzet, pembuktian, electronic procedure and remedies; then keluarga and lintas. 2.b.1 targeted verzet/banding/penalaran review completed.
+checkpoint: 2.b.2 — civil procedure routing batch verified; continue residual semantic checks of service/notice (pemanggilan, pemilihan-sarana, surat-tercatat), evidence and remedies, then remaining ancillary topics before keluarga/lintas. Inventory 23 acara-perdata topic paths; do not repeat completed 2.b.1.
 
 ## Execution boundary
 
@@ -48,3 +48,6 @@ Initial banding scope optimization at 15bdb416352dcf18a1b07120182944292fbbc117: 
 
 ## Progress 2.b.1 — continuation
 Reviewed verzet, banding, penalaran-putusan, beban-pembuktian and upaya-hukum at bee431b. Preserve detailed verzet time branches, temporal conflicts, four-stage model, proof and hypothetical controls; these are not interchangeable repetitions. Added targeted cross-topic routes for burden, evidence, channel and document audit; condensed duplicated post-transmission rule only with canonical locator and retained practical limits; reconciled stale PTA Bandung candidate description with existing limited-validation decision (no new source validation). INDEX now directly routes verzet and banding subissues. Retain all headings. Same-session semantic checks: nonprivate verzet trigger, formal vs substantive result, SIP closure vs statutory submission, limited PTA Bandung provenance, and no automatic inference of missing court records. Independent regression deferred to 5.a. Next 2.b.2 remaining civil procedure topics.
+
+## Progress 2.b.2 — 2027-01-02
+Inventoried 23 acara-perdata topics from Git tree; examined full electronic procedure/proof router and selected sections of service, default, evidence and remedies; inspected remaining topic headings/scopes (not full semantic review). Retained distinct event lifecycle, non-use conditions, temporal conflicts, proof vs administrative access and primary/secondary comparator limits. Improved direct section routes in consolidation maps, electronic topic and INDEX; added proof-router branch for uploaded/unexamined/inaccessible documents based on existing knowledge. No new legal proposition or source research. Next review residual service/notice, proof/remedy and ancillary overlaps before closing civil cluster. Same-session checks only; independent regression pending.
