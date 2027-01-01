@@ -1,34 +1,23 @@
 # KB Index — AI retrieval
 
-Entry point isu hukum. [REGISTER](REGISTER.md) = lookup langsung seluruh sumber/putusan menurut identitas file. [README](../README.md) = cakupan/status; [AGENTS](../AGENTS.md) = kontrak operasional. Katalog mencatat materi aktual, bukan daftar pekerjaan.
+Isu/alias → topik → locator material. Identitas → [REGISTER](REGISTER.md). Cakupan/status: [README](../README.md).
 
 ## Kontrak penggunaan lintas sesi/model
-
-Gunakan langsung materi lokal yang memadai sesuai versi, isu dan batasnya. Hasil validasi sebelumnya berlaku lintas sesi/model; tidak perlu membuka PDF, audit, BACKLOG atau TESTS hanya untuk menjawab pertanyaan. Teliti pemicu material saja (celah norma/versi/kutipan, pertentangan, indikasi perubahan atau batas yang berpengaruh). Ketiadaan metadata atau PDF bukan alasan untuk menolak materi yang cukup. Ikuti [kontrak konsumsi AGENTS](../AGENTS.md#knowledge-consumption--repo-first-self-contained).
+[AGENTS — konsumsi](../AGENTS.md#knowledge-consumption--repo-first-self-contained).
 
 ## Jawaban kepada pengguna dan celah pengetahuan
-
-Jawab melalui percakapan dengan AI; pengguna tidak perlu membaca repo. Jika ada celah, sebutkan secara konkret bagian dan dampaknya lalu jawab bagian memadai; riset sumber tepercaya untuk celah yang menentukan. Situs resmi diprioritaskan ketika diperlukan; bukan syarat mutlak. Jangan menyatakan sumber eksternal telah terintegrasi bila belum.
+[AGENTS — konsumsi](../AGENTS.md#knowledge-consumption--repo-first-self-contained).
 
 ## Layout
-
-| Namespace | Fungsi |
-|---|---|
-| `topics/<cluster>/<slug>.md` | Sintesis isu/pengetahuan praktis lintas sumber |
-| `sources/<type>/<id>.md` | Substansi sumber dan provenance |
-| `decisions/<court>/<id>.md` | Putusan pembanding dengan analisis dan batas |
-| `pdf:` / `archive-integrity:` (jika tersedia) | Pendukung arsip Drive, bukan prasyarat retrieval |
+`topics/` sintesis; `sources/` substansi/provenance; `decisions/` putusan. [FORMAT](FORMAT.md).
 
 ### Placement
-Buat/gabung/pecah file dan cluster ketika membantu retrieval; tidak perlu template kosong atau dokumentasi per folder. Pertahankan identitas kanonis dan versi, perbarui tautan jika pindah. Konvensi detail di [FORMAT](FORMAT.md).
+[FORMAT](FORMAT.md#retrieval-granularity).
 
 ## Retrieval protocol
-
-**Isu → topik → sumber/putusan lokal → penerapan.** Cari isu/alias/nomor instrumen, buka bagian relevan dan locator. Untuk instrumen/putusan tertentu, gunakan REGISTER tanpa memindai seluruh tabel. Bila katalog belum menjawab, cari nama/path dan isi repo sebelum riset tambahan. Katalog tidak menjamin cakupan seluruh hukum. 
+Cari isu/alias/nomor; ambil hanya bagian relevan. Bila rute kurang, cari nama/path dan isi KB sebelum riset eksternal.
 
 ## Catalog — actual coverage
-
-Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan daftar kandidat pengembangan.
 
 | Topik kanonis | Alias / retrieval | Cakupan lokal |
 | --- | --- | --- |
@@ -63,11 +52,7 @@ Katalog ini hanya mencatat file pengetahuan yang benar-benar tersimpan, bukan da
 | [Penalaran putusan](topics/acara-perdata/penalaran-putusan.md) | koreksi pertimbangan; ratio; kontraargumentasi; amar; banding; inzage; bundel; tanggapan kontra memori | [Router kesalahan](topics/acara-perdata/penalaran-putusan.md#error-router), audit per unsur, pembanding MA/PTA/PA, batas cacat relaas dan kasasi; [audit banding](topics/acara-perdata/penalaran-putusan.md#audit-banding): inzage, bundel, bukti tambahan, kontra memori dan batas kanal SIP; empat uji hipotetis; [kontrol pembanding](topics/acara-perdata/penalaran-putusan.md#practice-controls). |
 | [Surat kuasa khusus](topics/acara-perdata/surat-kuasa.md) | kuasa banding; kasasi; PK; insidentil; penggantian kuasa; kewenangan wakil | HIR 123, [SEMA 6/1994](sources/sema/sema-6-1994.md), rumusan kamar perdata SEMA 7/2012; [router tindakan](topics/acara-perdata/surat-kuasa.md#action-router), batas kuasa dan audit formil. |
 
-Batas pemeliharaan ada di [README — Cakupan dan pemeliharaan](../README.md#cakupan-dan-pemeliharaan); [BACKLOG.md](BACKLOG.md) adalah peta riset terdahulu dan kandidat material, bukan otoritas hukum, cakupan aktual, atau antrean wajib.
-
-Saat menambah/mengubah materi, perbarui katalog dalam commit yang sama: tautan topik kanonis, istilah pencarian (termasuk sinonim relevan), batas cakupan yang membantu pemilihan, serta jalur ke sumber dan putusan melalui topik atau katalog. Dokumen sumber/putusan yang belum memiliki topik tetap harus dapat ditemukan melalui identitas dan path-nya. Bila katalog membesar, pecah menjadi indeks cluster yang ditautkan dari sini; hindari indeks paralel yang harus dipelihara manual tanpa manfaat retrieval.
-
-Konvensi fleksibel penyimpanan: [FORMAT.md](FORMAT.md); hanya saat membangun/memperbarui pengetahuan.
+Cakupan/pekerjaan aktif: [README](../README.md); kandidat: [BACKLOG](BACKLOG.md). Sinkronkan rute, alias dan batas yang membantu pemilihan bila materi berubah; [FORMAT](FORMAT.md) untuk konvensi.
 
 ## Irisan perdata–pidana (cakupan terbatas tahap 4)
 
