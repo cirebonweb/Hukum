@@ -19,13 +19,13 @@ Peta editorial; nomor pada rentang adalah locator, bukan klaim ekstrak semua pas
 | Persangkaan hakim | [1922 — beda edisi PDF/HTML](#pasal-1922) |
 | Pengakuan | [1923–1928](#pasal-1923-1928) |
 
-Penerapan: [pembuktian](../../topics/acara-perdata/pembuktian.md), [hubungan perdata–pidana](../../topics/lintas/hubungan-perdata-pidana.md). Pasal 1872 memiliki ringkasan dan kontrol tambahan pada 1917–1920; keduanya bukan norma berbeda. 
+Penerapan: [pembuktian](../../topics/acara-perdata/pembuktian.md), [hubungan perdata–pidana](../../topics/lintas/hubungan-perdata-pidana.md). Pasal 1872: [parafrasa HTML](#pasal-1867-1873) dan [kontrol PDF](#pasal-1917-1920) merupakan dua representasi norma yang sama, bukan dua dasar independen. 
 
 ## pasal-1865-1866
 PDF 335. Pasal 1865: pihak yang mendasarkan hak atau bantahan atas peristiwa menanggung pembuktiannya. Pasal 1866: tulisan, saksi, persangkaan, pengakuan, sumpah, masing-masing tunduk pada aturan jenisnya. [HIR 163](hir.md#pasal-163), [164](hir.md#pasal-164-teks). Daftar klasik tidak meniadakan perluasan bukti oleh UU khusus.
 
 ## pasal-1915-1921
-PDF 342–343. 1915–1916: inferensi hukum atau hakim dari peristiwa yang diketahui, dibedakan persangkaan UU dan non-UU; dasar legal berupa ketentuan tertentu. 1917: kekuatan putusan tetap terbatas pada kesamaan objek tuntutan, alasan, pihak dan kapasitas/hubungan. 1921: penerima manfaat persangkaan legal bebas pembuktian lanjut; pembuktian lawan dibatasi menurut jenis ketentuan, termasuk pengecualian yang diizinkan UU. Tidak otomatis semua praduga tak terbantahkan. Lihat kontrol Pasal 1917–1920 di bawah.
+PDF 342–343. 1915–1916: inferensi hukum atau hakim dari peristiwa yang diketahui, dibedakan persangkaan UU dan non-UU; dasar legal berupa ketentuan tertentu. 1917: kekuatan putusan tetap terbatas pada kesamaan objek tuntutan, alasan, pihak dan kapasitas/hubungan. 1921: penerima manfaat persangkaan legal bebas pembuktian lanjut; pembuktian lawan dibatasi menurut jenis ketentuan, termasuk pengecualian yang diizinkan UU. Tidak otomatis semua praduga tak terbantahkan. Untuk efek putusan pidana, status dan batas res judicata, gunakan [kontrol 1917–1920](#pasal-1917-1920).
 
 ## pasal-1922
 PDF 343–344 vs HTML Kemenkeu Pasal 1922. **Perbedaan redaksi edisi:** PDF MA hlm. 344 berhenti pada larangan memperhatikan persangkaan lain tanpa menyertakan kriteria yang seharusnya mengikutinya. HTML ejaan lama memuat frasa “penting, teliti dan tertentu, dan sesuai satu sama lain”. Kriteria sejalan dengan [HIR 173](hir.md#pasal-173-teks). Pasal 1922 mengaitkan persangkaan hakim dengan perkara yang mengizinkan saksi atau bantahan atas itikad buruk/penipuan. Jangan merekonstruksi PDF sebagai teks asli yang lengkap; kutipan kriteria di atas dari HTML, bukan PDF. Naskah Belanda asli belum diperiksa.

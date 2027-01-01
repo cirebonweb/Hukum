@@ -9,7 +9,7 @@ related: [pemanggilan](../../topics/acara-perdata/pemanggilan.md).
 aliases: HIR; RIB; IR; Herzien Inlandsch Reglement; S. 1941-44; hukum acara perdata Jawa/Madura.
 
 ## retrieval-map
-Peta editorial AI (bukan norma baru). Gunakan ringkasan untuk retrieval; jika perlu kutipan literal, pilih heading `-teks` yang tersedia dan baca catatan edisi. Parafrasa tidak menggantikan redaksi autentik.
+Peta editorial AI (bukan norma baru). Jalur ringkasan = parafrasa/kontrol; jalur `-teks` = transkripsi edisi lokal, bukan naskah Belanda atau konsolidasi hukum berlaku. Untuk kutipan literal ambil pasal/ayat dan locator edisi terkait, baca [batas-edisi](#batas-edisi) serta [catatan kolasi](#catatan-kolasi-pelengkap) bila redaksi material; kejanggalan cetak tidak boleh dinormalisasi diam-diam. Petikan 145–152 berasal dari lapisan teks, bukan kolasi visual.
 
 | Isu/pasal | Ringkasan atau kontrol | Transkripsi/petikan yang tersedia |
 |---|---|---|

@@ -21,7 +21,7 @@ Pasal 6: ketika ada persyaratan tertulis/asli selain pengecualian yang diatur, i
 ## pasal-11-15
 Pasal 11: tanda tangan elektronik berkekuatan hukum bila data pembuatan terkait dan berada dalam kuasa penandatangan saat penandatanganan, perubahan tanda tangan maupun informasi setelah penandatanganan dapat diketahui, ada cara identifikasi dan persetujuan. Pasal 12: pengamanan tanda tangan. Pasal 15: kewajiban penyelenggara sistem elektronik menyelenggarakan secara andal, aman dan bertanggung jawab, dengan pengecualian sesuai ayat (3). Uji ketentuan pelaksana PP 71/2019 untuk persoalan teknis khusus.
 ## pasal-30-31
-Akses tanpa hak dan intersepsi tanpa hak merupakan kategori tersendiri; unsur masing-masing dan pengecualian penegakan hukum harus diuji. Jangan menyamakan setiap rekaman percakapan atau tangkapan layar dengan intersepsi, atau menganggap semua rekaman sah hanya karena perekam ikut percakapan.
+Status: historis untuk pasal 30 dan 31(1)–(2); sejak 2 Januari 2026 gunakan [peta pencabutan/pengacuan](#peralihan-2026), dengan lex mitior untuk perbuatan lama. Akses tanpa hak dan intersepsi tanpa hak merupakan kategori tersendiri; unsur masing-masing dan pengecualian penegakan hukum harus diuji. Jangan menyamakan setiap rekaman percakapan atau tangkapan layar dengan intersepsi, atau menganggap semua rekaman sah hanya karena perekam ikut percakapan.
 related: [MK 20/2016](../../decisions/mk/20-puu-xiv-2016.md); [Bukti elektronik](../../topics/acara-perdata/bukti-elektronik.md).
 
 ## manipulasi-dokumen

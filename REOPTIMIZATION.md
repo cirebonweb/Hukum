@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.c.1 — inventory source families and optimize high-impact reglemen (HIR/BW) and temporal UU clusters first; preserve extracts, exact quotations, provenance and authority; then remaining source families. Topic stage 2.b complete (targeted review).
+checkpoint: 2.c.2 — remaining UU families (civil/PA/MA, hierarchy, marriage, child, special laws), PP and KHI; then 2.c.3 PERMA/SEMA/SK/pedoman/literatur/surat. Reglemen and seven temporal criminal-law UU sources reviewed in 2.c.1.
 
 ## Execution boundary
 
@@ -60,3 +60,6 @@ Reviewed five family topics and local SEMA 1/2022, 3/2023, PERMA 1/2016 Art31 an
 
 ## Closure 2.b.4 — lintas
 Reviewed five cross-domain topics (prior full reads), checked local KUHAP361, LPSK application, KUHP137–139, MK118 amar, BW1917–1920 and UU MA66–69. Explicitly separated substantive tempus/lex mitior, procedural transition, protection application date and civil remedy triggers. Retained separate limitation/complaint clocks, old cumulative forgery trigger vs new use trigger, reset vs pause, and protection transition. KDRT duration exception references canonical family rule while retaining independent d/f vs c, proof and protection. Clarified identity/materiality for criminal judgment and PK, unknown finality wording. Existing distinction between HIR138 mandatory conditional suspension and discretionary criminal postponement retained. No new research or legal expansion; targeted semantic review only. Topic stage 2.b complete; independent reasoning regression and global link audit remain 5–6.
+
+## Closure 2.c.1 — reglemen and temporal UU
+Inventory at 52be9c9: 61 source blobs, 11 families; reglemen 5, UU 20, PERMA 10, SEMA 13, SK KMA 4, PP 2, surat-pan 2, literatur 2, KHI/inpres/pedoman 1 each. Examined HIR retrieval map, priority transcription, transcription headings, edition/visual controls, 129, costs/proof; BW, historical KUHP, RBg, Rv full extracts; seven temporal UU (1/2023,1/2026,20/2025,8/1981,3/2026,ITE,23/2004). Preserve parallel paraphrase and transcription where distinct function/provenance; HIR map clarifies edition and literal retrieval, BW distinguishes HTML vs PDF corroboration, ITE historical locator now self-contained temporal warning, KUHP137–139 explicitly routes amended136 duration. No rewrite of transcriptions, quotations or archive metadata; no external revalidation. Other inspected sources retained as sufficient for targeted review. Next remaining UU/PP/KHI then judicial instrument families. Global regression and anchor audit remain later stages.
