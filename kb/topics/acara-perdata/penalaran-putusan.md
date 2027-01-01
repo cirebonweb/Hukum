@@ -45,3 +45,16 @@ Kontrol pemilihan pembanding: utamakan kesamaan unsur dan tahap, kemudian rezim 
 
 ## kontrol-kasasi
 Hasil audit banding dapat menjadi bahan kasasi hanya jika kesalahan dapat dirumuskan sebagai penyimpangan kaidah/prosedur material atau dasar kewenangan; urutkan bukti berkas dan temuan hakim, jangan meminta penilaian fakta ketiga. Gunakan [matriks audit kasasi](kasasi.md#audit-putusan-banding) dan [blok memori/kontra](kasasi.md#memori-dan-kontra-template). UU MA 30 dan 51 mengendalikan dasar/amar, Pasal 52 memberi MA ruang memakai dasar hukum lain; UU PA 60A/62 mengendalikan alasan yang wajib.
+
+## teknik-advokasi
+
+Observasi teknik dari dua sampel naskah pihak (bukan putusan atau otoritas norma): [PN Surabaya 416/2023, memori](https://www.surabaya.go.id/uploads/attachments/2023/12/81050/Lindawati.pdf?1702442153=) dan [PN Surabaya 328/2023, memori](https://surabaya.go.id/uploads/images/surabaya/media/files/relaas_arman_arifin_328_memori_6755_0.pdf). Analisis dari seleksi transkripsi, bukan kolasi ulang PDF. Atribusi yurisprudensi dan hasil upaya hukum pada naskah tersebut tidak divalidasi di sini.
+
+- Mulai dari amar yang ingin diubah dan ratio yang menopangnya. Pertahankan bagian menguntungkan; periksa apakah dasar alternatif dapat menopang amar yang sama. Kesalahan paling mencolok belum tentu yang menentukan hasil.
+- Serangan presisi: kutip seperlunya proposisi hakim dan locator asli, tampilkan fakta/alat bukti pembanding, jelaskan kesalahan norma atau inferensi, lalu akibat terhadap unsur dan amar. Kontras dua kutipan dari putusan yang sama efektif bila keduanya mengukur proposisi identik; jangan menyebut kontradiksi hanya karena objek atau periode berbeda.
+- Pisahkan tujuan setiap alat bukti. Jika bukti A mendukung proposisi X, kritik penolakan atas ukuran Y hanya ketika X material. Kaitkan bukti lintas kelompok untuk menguji ratio, bukan menuntut semua bukti diterima secara mutlak.
+- Gunakan pengakuan dan bagian temuan hakim yang menguntungkan sebagai titik berangkat; pertahankan kualifikasinya. Jangan mengubah absensi/diam menjadi pengakuan sempurna atau menganggap transaksi tunggal membuktikan seluruh kewajiban.
+- Rangkuman keberatan harus menyatukan kesalahan independen menjadi satu rantai menuju petitum, bukan menghitung ulang serangan turunan. Rujukan silang hemat pengulangan. Dahulukan argumen yang dapat mengubah amar; tempatkan cacat redaksi, keluhan prosedur tanpa akibat, dan alternatif bersyarat secara proporsional.
+- Banding: hubungkan bukti dengan temuan fakta yang dimohonkan. Kasasi: setelah putusan banding, identifikasi kaidah yang dilanggar, alasan material, dan akibat; jangan sekadar mengganti judul memori banding. Hindari tuduhan personal, retorika keadilan tanpa demonstrasi kesalahan, dan katalog yurisprudensi tak terverifikasi.
+
+Uji hasil: bila seluruh kritik prosedur dikabulkan tetapi bukti asal masih cukup menurut dasar materiil alternatif, apakah petitum tetap tercapai? Jika tidak, pusatkan advokasi pada unsur yang menentukan; jangan menyamakan keberhasilan argumen dengan keberhasilan tuntutan.
