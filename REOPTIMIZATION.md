@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 1.a — assess residual architecture friction and establish representative baseline; then execute 1.b or advance to 2.a if sufficient.
+checkpoint: 2.a — semantic pilot across topic/source/decision; compare compact natural language, mixed notation and structured representation for material equivalence and context cost. Start with temporal divorce rule, HIR 129 and MA 495 K/Ag/2000; use sections already identified in 1.a.
 
 ## Execution boundary
 
@@ -15,9 +15,9 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 
 | Unit | Work / outcome | State |
 |---|---|---|
-| 1.a | Architecture: inspect current routing, operational/context overhead and representative baseline; reuse prior acceptance | active |
-| 1.b | Resolve residual architecture friction only where material; stable canonical placement and load-on-demand | pending |
-| 2.a | Semantic optimization pilot: compare compact natural language, mixed language, logical notation/structured representation on representative topics/sources/decisions; preserve qualifications | pending |
+| 1.a | Architecture: inspect current routing, operational/context overhead and representative baseline; reuse prior acceptance | done |
+| 1.b | Resolve residual architecture friction only where material; stable canonical placement and load-on-demand | done |
+| 2.a | Semantic optimization pilot: compare compact natural language, mixed language, logical notation/structured representation on representative topics/sources/decisions; preserve qualifications | active |
 | 2.b | Topics: improve semantic density and canonical propositions per cluster (acara-perdata, keluarga, lintas); split batches further as needed | pending |
 | 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | pending |
 | 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | pending |
@@ -35,3 +35,7 @@ Units are outcomes, not a mandatory procedure. Combine, subdivide (e.g. 2.b.1), 
 ## Continuation and exit
 
 From HEAD, execute the active unit, commit verified changes and update this checkpoint in the same commit where possible; readback, proceed autonomously within session capacity. If interrupted, preserve one concrete next unit, remaining scope and material blocker here. README only points to this file; Git stores history; TESTS stores durable validation results, not a parallel roadmap. No need for user approval per unit. Do not resume deferred work before 6.b is committed and verified, unless user explicitly changes mandate. Once complete, delete this file; no permanent optimization backlog or routine audit obligation. Do not delete until acceptance is supported.
+
+## Baseline 1.a–1.b
+
+2027-01-01; snapshot 69b5e420968aab225ff1f189fc95ad58932774c3. Existing canonical architecture adequate; no new graph/database/index required. GitHub fetch_file supports inclusive 1-based start_line/end_line; actual readback 4/4 section matches and same blob SHA. Character counts full → section (not tokens, not total retrieval cost): HIR #pasal-129 lines 46–54 39823→830; alasan-perceraian #separation-and-temporal-rule lines 16–17 7776→1210; MA495 #ratio lines 7–8 3186→577; kasasi #legal-grounds lines 6–7 15603→868. Aggregate 66388→3485 (−94.75% section payload only). Full reads were needed in test to discover ranges; not a measured end-to-end gain. Header/scope/provenance/related limits remain necessary where material, especially decisions. INDEX 13999 chars, REGISTER 4404, AGENTS 6158; avoid loading routing already resolved. AGENTS/FORMAT clarify bypass, snapshot-bound range and fallback, one active checkpoint. No substantive corpus changes or external research. Prior acceptance inherited. Next: 2.a pilot before corpus changes.
