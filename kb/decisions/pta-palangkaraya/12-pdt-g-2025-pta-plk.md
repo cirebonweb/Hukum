@@ -9,9 +9,5 @@ Analisis: penolakan karena unsur pokok gagal terbukti, bukan NO permohonan bandi
 related: [Banding](../../topics/acara-perdata/banding.md), [Verzet](../../topics/acara-perdata/verzet.md), [Alasan perceraian](../../topics/keluarga/alasan-perceraian.md), [Kesaksian](../../topics/acara-perdata/kesaksian.md).
 
 ## retrieval-control-3
-Peta retrieval dan analisis AI; bukan kutipan atau penambahan fakta putusan.
-- Identitas: banding cerai gugat setelah verzet, 1 Juli 2025, RBg. [Material](#material), hlm. 1–4: riwayat verstek dikabulkan, verzet mempertahankan putusan, banding diterima formil; jangan menisbatkan temuan PTA kepada PA.
-- Hlm. 5–8: perselisihan tidak kontinu, pisah 4 bulan 24 hari sampai pendaftaran, konteks bekerja, transfer/tiket/percakapan dan pengetahuan saksi tidak langsung. Pisahkan dalil, bukti lawan dan penilaian judex facti; satu indikator tidak menentukan sendiri hasil.
-- Hlm. 10–11: kedua putusan PA dibatalkan, PTA mengadili sendiri menolak gugatan; rekonvensi asuh bersyarat tidak perlu dipertimbangkan menurut pertimbangan tersimpan, biaya dipisahkan. Bukan NO banding atau putusan atas sahnya relaas asal. Status kasasi/inkracht belum diketahui.
-- Analisis AI: [ratio dan batas](#ratio-and-limits); titik hitung dan fungsi pembayaran kontekstual, diam bukan otomatis pengakuan yudisial, rujukan MA 986 K/Sip/1971 belum primer. Anomali PERMA/SEMA bukan perubahan norma. Jangan mengimpor nomor RBg ke HIR atau menganggap posita menutup setiap fakta KDRT baru.
-Validasi tahap 3: audit struktur/locator dan batas inferensi atas materi lokal; provenance dan tingkat pemeriksaan sebelumnya tetap, tanpa autentikasi primer baru.
+[Material](#material) hlm. 1–4: riwayat dan banding formil, bukan temuan PA; 5–8: unsur, pisah, bukti lawan, saksi; 10–11: pembatalan, penolakan pokok, rekonvensi bersyarat dan biaya. [Ratio dan batas](#ratio-and-limits): satu indikator bukan penentu sendiri; titik hitung/pembayaran kontekstual, diam ≠ pengakuan tegas, MA 986 K/Sip/1971 belum primer, anomali PERMA/SEMA bukan norma baru. Bukan NO/putusan sah relaas, bukan aturan menutup KDRT baru; RBg ≠ HIR, finalitas tidak diketahui.
+Audit tahap 3: struktur/locator dan batas inferensi atas materi lokal; validasi sebelumnya tetap, tanpa autentikasi primer baru.
