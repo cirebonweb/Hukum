@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.b.1 — continue acara-perdata topic optimization: verzet, then banding residual sections and related penalaran-putusan; inspect repeated controls and preserve unique qualifiers and stable anchors. Banding scope initial compression committed and read back.
+checkpoint: 2.b.2 — continue acara-perdata cluster: review remaining topics via INDEX, prioritize high-overlap verstek-verzet, pembuktian, electronic procedure and remedies; then keluarga and lintas. 2.b.1 targeted verzet/banding/penalaran review completed.
 
 ## Execution boundary
 
@@ -45,3 +45,6 @@ Snapshot 44666bd7ddcdb0fb96b5598fe2cc5c3e2469518b. Compared three draft represen
 
 ## Progress 2.b.1 — 2027-01-02
 Initial banding scope optimization at 15bdb416352dcf18a1b07120182944292fbbc117: 7624→7543 JS string characters; all nine section headings unchanged, exact content readback matched. Manual comparison retains fact/law review beyond memori, adoption/correction of reasons, material objections, distinction from changed factual basis/petitum, HIR 132a(2), and legal basis for new claims. Verzet inspected but unchanged; next examine redundancy and link/locator sufficiency, especially temporal-and-retrieval and proof controls. No independent regression or source revalidation yet. Continue 2.b.1.
+
+## Progress 2.b.1 — continuation
+Reviewed verzet, banding, penalaran-putusan, beban-pembuktian and upaya-hukum at bee431b. Preserve detailed verzet time branches, temporal conflicts, four-stage model, proof and hypothetical controls; these are not interchangeable repetitions. Added targeted cross-topic routes for burden, evidence, channel and document audit; condensed duplicated post-transmission rule only with canonical locator and retained practical limits; reconciled stale PTA Bandung candidate description with existing limited-validation decision (no new source validation). INDEX now directly routes verzet and banding subissues. Retain all headings. Same-session semantic checks: nonprivate verzet trigger, formal vs substantive result, SIP closure vs statutory submission, limited PTA Bandung provenance, and no automatic inference of missing court records. Independent regression deferred to 5.a. Next 2.b.2 remaining civil procedure topics.
