@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.c.3.b — review seven remaining PERMA and thirteen SEMA (20 sources), then 2.c.3.c historical Buku II, two surat-pan and two literatur. 2.c.3.a seven electronic procedure/SK sources reviewed and committed.
+checkpoint: 2.c.3.c — review historical Buku II PA 2013, two surat-pan and two literatur; then close 2.c and start 2.d decisions. 2.c.3.b twenty PERMA/SEMA sources reviewed.
 
 ## Execution boundary
 
@@ -69,3 +69,6 @@ Reviewed 13 remaining UU extracts in full, PP5/2019 and Inpres1/1991 in full, an
 
 ## Progress 2.c.3.a — electronic procedure and SK KMA
 Read three PERMA (1/2019,7/2022,6/2022) and four SK KMA (363/2022,207/2023,159/2026,275/2026) in full. Retain original/amendment separation and technical conflicts. Improved partial-retrieval controls for PERMA15/17 successor, electronic verstek conditions, PK answer right vs technical schedule, electronic dispatch vs physical receipt, and Buku II verzet nonpersonal notice branch. SK275 tariff version already sufficient; unchanged. No new law, PDF review or resolution of existing normative conflicts. Next remaining seven PERMA and thirteen SEMA, then five supporting sources. Independent regression and global integrity remain stages 5–6.
+
+## Closure 2.c.3.b — remaining PERMA and SEMA
+Reviewed seven remaining PERMA in preceding session and all thirteen SEMA at 57e0995. Existing authority, version and provenance controls generally sufficient; no wholesale rewrite. Corrected stale numeric syiqaq routing and exposed historical C.6/C.10/C.12 controls in SEMA3/2015 local coverage; reciprocal PERMA1/2016 mediation remedy route. Clarified old OR vs revised cumulative divorce rule, duration-only KDRT exception and no universal criminal judgment prerequisite. SEMA1/2023 editorial map now distinguishes Angka7 vs8 vs12d without editing full transcription. Retain other sources (including historical prejudicial, proof, powers of attorney, maintenance and PK) unchanged. Existing source validation inherited; no external research. Next five supporting sources. Global regression/integrity pending.
