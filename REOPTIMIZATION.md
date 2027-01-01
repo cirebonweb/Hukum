@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.c.3 — judicial instruments (10 PERMA, 13 SEMA, 4 SK KMA, 1 pedoman, 2 surat-pan, 2 literatur); prioritize conflicting procedural deadlines, authority and temporal version, then 2.d decisions. 2.c.2 targeted review complete.
+checkpoint: 2.c.3.b — review seven remaining PERMA and thirteen SEMA (20 sources), then 2.c.3.c historical Buku II, two surat-pan and two literatur. 2.c.3.a seven electronic procedure/SK sources reviewed and committed.
 
 ## Execution boundary
 
@@ -66,3 +66,6 @@ Inventory at 52be9c9: 61 source blobs, 11 families; reglemen 5, UU 20, PERMA 10,
 
 ## Closure 2.c.2 — remaining UU, PP, KHI and Inpres
 Reviewed 13 remaining UU extracts in full, PP5/2019 and Inpres1/1991 in full, and PP9/1975/KHI retrieval maps, edition controls and material sections (not exhaustive reread of all transcriptions). Kept separate base/amendment documents; clarified PA90 historical/current routing and 2009 insertion dates, MA30 amendment routing, marriage status vs grounds, and hierarchy cross-reference at Art7–8. PP9 map now covers previously omitted 24–25 and 45–49, direct literal locators 19b and Explanation27(4). KHI116 and141 partial reads now expose existing USU comparison and PP controlling distinction; no normalization of edition anomalies. Preserved source quotations, provenance, metadata and all existing headings; no new research or external revalidation. Other inspected sources sufficient for targeted review. Next 2.c.3 judicial instruments and supporting sources; independent regression/global integrity audit remain 5–6.
+
+## Progress 2.c.3.a — electronic procedure and SK KMA
+Read three PERMA (1/2019,7/2022,6/2022) and four SK KMA (363/2022,207/2023,159/2026,275/2026) in full. Retain original/amendment separation and technical conflicts. Improved partial-retrieval controls for PERMA15/17 successor, electronic verstek conditions, PK answer right vs technical schedule, electronic dispatch vs physical receipt, and Buku II verzet nonpersonal notice branch. SK275 tariff version already sufficient; unchanged. No new law, PDF review or resolution of existing normative conflicts. Next remaining seven PERMA and thirteen SEMA, then five supporting sources. Independent regression and global integrity remain stages 5–6.
