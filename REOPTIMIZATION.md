@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.b.4 — lintas perdata-pidana: audit five existing topics, focus temporal regime, evidence identity/materiality, remedies and protection; then 2.c sources. Family cluster targeted semantic review complete.
+checkpoint: 2.c.1 — inventory source families and optimize high-impact reglemen (HIR/BW) and temporal UU clusters first; preserve extracts, exact quotations, provenance and authority; then remaining source families. Topic stage 2.b complete (targeted review).
 
 ## Execution boundary
 
@@ -18,8 +18,8 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 | 1.a | Architecture: inspect current routing, operational/context overhead and representative baseline; reuse prior acceptance | done |
 | 1.b | Resolve residual architecture friction only where material; stable canonical placement and load-on-demand | done |
 | 2.a | Semantic optimization pilot: compare compact natural language, mixed language, logical notation/structured representation on representative topics/sources/decisions; preserve qualifications | done |
-| 2.b | Topics: improve semantic density and canonical propositions per cluster (acara-perdata, keluarga, lintas); split batches further as needed | active |
-| 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | pending |
+| 2.b | Topics: improve semantic density and canonical propositions per cluster (acara-perdata, keluarga, lintas); split batches further as needed | done |
+| 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | active |
 | 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | pending |
 | 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | pending |
 | 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | pending |
@@ -57,3 +57,6 @@ Combined with prior sessions, reviewed civil procedure inventory (23 topics), se
 
 ## Closure 2.b.3 — keluarga
 Reviewed five family topics and local SEMA 1/2022, 3/2023, PERMA 1/2016 Art31 and UU PA 66–70/76–81 extracts. Applied mixed OR/AND notation only to temporal divorce rules, retaining duration-only KDRT exception, proof, temporal uncertainty, temporary visits, authority and distinct thresholds. Consolidated repeated Art31 in mediasi via its canonical section; retained contract validity, amendment, independent claims and verzet distinctions. Hadhanah retains parental duty and access independence while routing detailed maintenance to nafkah. Perceraian map now distinguishes inkracht, ikrar, akta and contested BHT. Nafkah unchanged: separate right, amount, due date and enforcement already sufficient. Same-session semantic comparison, not independent benchmark or fresh external validation. Proceed 2.b.4.
+
+## Closure 2.b.4 — lintas
+Reviewed five cross-domain topics (prior full reads), checked local KUHAP361, LPSK application, KUHP137–139, MK118 amar, BW1917–1920 and UU MA66–69. Explicitly separated substantive tempus/lex mitior, procedural transition, protection application date and civil remedy triggers. Retained separate limitation/complaint clocks, old cumulative forgery trigger vs new use trigger, reset vs pause, and protection transition. KDRT duration exception references canonical family rule while retaining independent d/f vs c, proof and protection. Clarified identity/materiality for criminal judgment and PK, unknown finality wording. Existing distinction between HIR138 mandatory conditional suspension and discretionary criminal postponement retained. No new research or legal expansion; targeted semantic review only. Topic stage 2.b complete; independent reasoning regression and global link audit remain 5–6.
