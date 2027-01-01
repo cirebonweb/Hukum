@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.c.3.c — review historical Buku II PA 2013, two surat-pan and two literatur; then close 2.c and start 2.d decisions. 2.c.3.b twenty PERMA/SEMA sources reviewed.
+checkpoint: 2.d — review existing decisions by court and provenance, refine only residual semantic/retrieval friction; then 3.a legal relations. Source stage 2.c complete (61 source files, targeted review).
 
 ## Execution boundary
 
@@ -19,8 +19,8 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 | 1.b | Resolve residual architecture friction only where material; stable canonical placement and load-on-demand | done |
 | 2.a | Semantic optimization pilot: compare compact natural language, mixed language, logical notation/structured representation on representative topics/sources/decisions; preserve qualifications | done |
 | 2.b | Topics: improve semantic density and canonical propositions per cluster (acara-perdata, keluarga, lintas); split batches further as needed | done |
-| 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | active |
-| 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | pending |
+| 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | done |
+| 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | active |
 | 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | pending |
 | 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | pending |
 | 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | pending |
@@ -72,3 +72,6 @@ Read three PERMA (1/2019,7/2022,6/2022) and four SK KMA (363/2022,207/2023,159/2
 
 ## Closure 2.c.3.b — remaining PERMA and SEMA
 Reviewed seven remaining PERMA in preceding session and all thirteen SEMA at 57e0995. Existing authority, version and provenance controls generally sufficient; no wholesale rewrite. Corrected stale numeric syiqaq routing and exposed historical C.6/C.10/C.12 controls in SEMA3/2015 local coverage; reciprocal PERMA1/2016 mediation remedy route. Clarified old OR vs revised cumulative divorce rule, duration-only KDRT exception and no universal criminal judgment prerequisite. SEMA1/2023 editorial map now distinguishes Angka7 vs8 vs12d without editing full transcription. Retain other sources (including historical prejudicial, proof, powers of attorney, maintenance and PK) unchanged. Existing source validation inherited; no external research. Next five supporting sources. Global regression/integrity pending.
+
+## Closure 2.c.3.c and 2.c — supporting sources
+Prior full reads at e8de6ff: Buku II PA 2013, Surat Panitera 735/2024 and 835/2025, de-auditu-ma and fotokopi-ma. Existing historical version, reproduction anomaly, formal/substantive PK distinction, independent knowledge/false-evidence triggers, oath vs merits, and secondary attribution controls sufficient; no forced edits. Inventory confirmed 61 source blobs at this HEAD; all covered by targeted source review across 2.c.1–3, not exhaustive revalidation of original instruments. Source stage closed; preserve previous validations and unresolved material conflicts; global anchor/integrity and independent reasoning checks remain 5–6. Next 2.d: existing decision inventory (15 blobs), inspect actual contexts, ratio/amar, provenance, appeal status and limits; no new decisions.
