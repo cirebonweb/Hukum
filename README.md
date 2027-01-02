@@ -1,7 +1,7 @@
 # Hukum — AI Only
 
 purpose: basis pengetahuan hukum Indonesia mandiri untuk AI; penalaran dan penerapan langsung dari pengetahuan lokal yang cukup.
-state: maintenance; AI-native reoptimization accepted within local scope ([TESTS](kb/TESTS.md#ai-native-reoptimization-integration-2027-01-02)); prior legal coverage and integration validation retained. Latest targeted maintenance: [selective source boundaries](kb/TESTS.md#selective-source-boundary-adoption-2027-01-03).
+state: maintenance; AI-native reoptimization accepted within local scope ([TESTS](kb/TESTS.md#ai-native-reoptimization-integration-2027-01-02)); prior legal coverage and integration validation retained. Latest targeted maintenance: [proposition-level answer adoption](kb/TESTS.md#proposition-level-answer-adoption-2027-01-03), following [selective source boundaries](kb/TESTS.md#selective-source-boundary-adoption-2027-01-03).
 active_task: tidak ada audit wajib; gunakan/pelihara pengetahuan secara proporsional sesuai kebutuhan material, bukan perluasan atau validasi ulang rutin.
 next_optional: [pelengkapan hukum keluarga](kb/BACKLOG.md#family-law-extension-low-priority), prioritas rendah; bukan syarat penerimaan optimasi.
 
