@@ -97,7 +97,7 @@ PDF 4.
 Jika penggugat tidak datang menghadap pengadilan negeri pada halri yang ditentukan itu, meskipun ia dipanggil dengan sah, pula tidak menyurub orang lain menghadap sebagai wakilnya, maka tuntutannya dianggap gugur dan ia dihukum membayar biaya perkara; tetapi ia berhak mengajukan gugatannya sekali lagi, sesudah membayar biaya tersebut. (RV. 77; IR. 85, 102, 122 dst,, 126.)
 
 ### pasal-129-teks
-PDF 5.
+PDF 5; transkripsi edisi lokal, bukan naskah Belanda. [Batas edisi](#batas-edisi).
 (1) Tergugat yang dihukum dengan keputusan tanpa kehadiran dan tidak menerima keputusan itu, boleh mengajukan perlawanan.
 
 (2) Jika keputusan hakim itu diberitahukan kepada orang yang kalah itu sendiri, maka perlawanan itu hanya boleh diterima dalam empat belas hari sesudah pemberitahuan itu. Jika keputusan hakim itu diberitahukan bukan kepada orang yang kalah itu sendiri, maka perlawanan itu boleh diterima sampai pada hari kedelapan sesudah teguran tersebut pada pasal 196, atau dalam hal ia tidak menghadap sesudah dipanggil dengan patut, sampai pada hari kedelapan sesudah dijalankan surat perintah ketua tersebut pada pasal 197. (RV. 83.)
