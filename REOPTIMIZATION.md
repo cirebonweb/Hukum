@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 4.a — measure actual retrieval paths and connector support on representative issues/identities; then 4.b residual catalog improvements. Stage 3 complete.
+checkpoint: 5.a — reasoning regression on representative combined issues, then 5.b repair and 6 integration. Stage 4 complete.
 
 ## Execution boundary
 
@@ -23,9 +23,9 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 | 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | done |
 | 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | done |
 | 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | done |
-| 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | active |
-| 4.b | Improve INDEX/REGISTER/topic routing or alternative structures only where retrieval improves; avoid parallel knowledge copies | pending |
-| 5.a | Reasoning regression: representative legal questions, temporal/hierarchy conflicts, exceptions, proof, remedies, counterarguments, uncertainty; compare before/after where practicable | pending |
+| 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | done |
+| 4.b | Improve INDEX/REGISTER/topic routing or alternative structures only where retrieval improves; avoid parallel knowledge copies | done |
+| 5.a | Reasoning regression: representative legal questions, temporal/hierarchy conflicts, exceptions, proof, remedies, counterarguments, uncertainty; compare before/after where practicable | active |
 | 5.b | Repair material failures; verify accuracy, sufficiency, retrieval, context efficiency and reasoning effectiveness; report measurement limitations | pending |
 | 6.a | Integration: verify changed content, inbound/outbound links/anchors, catalog, privacy, regression evidence and preservation of unique knowledge | pending |
 | 6.b | Close: record durable material results in TESTS, permanent conventions only if needed in AGENTS/FORMAT, restore README maintenance, delete this file in same commit; verify main/readback and absence of this file | pending |
@@ -87,3 +87,6 @@ Reuse prior session's selected review at d05246a of verzet, banding, kasasi, buk
 
 ## Closure 3.b.2 / 3
 Reuse earlier review of kesaksian and bukti-surat-pengakuan; judgment router already separates fact, law, remedy and materiality. Add direct contrasting KDRT and cassation comparator routes to existing judgment synthesis; retain historic/partial validation and avoid copying ratio. Correct INDEX hierarchy locator, historical ITE routing and obsolete numeric proof route. No new law or source validation. Stage 3 closed as targeted relation review. Next 4.a actual retrieval checks.
+
+## Closure 4.a–4.b — measured retrieval
+2027-01-02, snapshot 4bd6627b1d08a80e4cd6200dbeafdba49cc6ea22. Six actual fetch_file full/section comparisons, inclusive lines, same blob SHA and content (trim trailing whitespace): akta-cerai #jalur-dan-tenggang 16180→3653 (22–35); pelaporan #daluwarsa 5055→1385 (9–10); PK #pilihan-alasan-dan-pemicu 7016→1420 (7–17); MK22 #ratio 1538→705 (4–6); hadhanah #ex-officio 4357→753 (8–9); banding #channel-after-transmission 7594→713 (17–19). Total 41740→8629 characters (79.33% less section payload; not tokens or end-to-end savings; full reads discovered ranges; scope/provenance/adjacent exceptions still required). Actual search top5 for 'akta cerai relaas cacat', 'daluwarsa pemalsuan', 'tipu muslihat PK', '22-puu-xx-2022', 'hadhanah ex officio', 'kontra memori banding': expected target ranks 1,1,5,absent,1,1; search URLs pointed to d05246a, older than HEAD. REGISTER contained exact MK22 target. Search is discovery, not snapshot authority; AGENTS now requires ref-bound fetch and catalog/tree fallback. No extra index or duplicated corpus needed; prior INDEX improvements retained. Proceed 5.a. No independent reasoning benchmark yet.
