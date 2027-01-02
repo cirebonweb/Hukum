@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 3.a — explicit legal relations; inspect existing topic/source links for material authority, hierarchy, amendment, temporal applicability, exceptions and unresolved conflicts; do not duplicate canonical propositions. Decision stage 2.d complete (15 files, local review).
+checkpoint: 3.a.2 — remaining civil/family relations: inspect verzet/banding/kasasi triggers, electronic proof authority and family status/mediation/maintenance exceptions; then 3.b. Initial 3.a.1 cross-domain temporal and procedural relations reviewed.
 
 ## Execution boundary
 
@@ -78,3 +78,6 @@ Prior full reads at e8de6ff: Buku II PA 2013, Surat Panitera 735/2024 and 835/20
 
 ## Closure 2.d — decisions
 Reviewed all 15 decision files in full at 7efa3ab (MA 5, MK 3, PA 5, PTA 2). Existing controls distinguish ratio, party allegations, disposition, provenance, temporal/jurisdictional scope and unknown finality; retain earlier compact representations. Added limited-validation PTA Bandung locator, and routes to later electronic-conclusion and evidence/memori sections in PA Probolinggo 63 and PTA Palangka Raya 12. No change to existing legal propositions, quotations, source validation or status of appeals. Retain MA266 incomplete amar, MA7 official summary, Ruteng extraction anomaly, MK22 rejection vs conditional interpretation, and NO vs merits distinctions. Targeted local editorial review, not independent regression or source reauthentication. Proceed 3.a.
+
+## Progress 3.a.1 — authority and temporal relations
+At 3a5cd94 reviewed existing civil call hierarchy (pemanggilan and pemilihan-sarana-panggilan), PK conflicts, cross-domain router, reporting/limitation, falsity and prejudicial relations against local UU1/2023, UU1/2026, ITE and Surat835. Prior family divorce temporal control remains sufficient. Added direct routes distinguishing amended 136 from 137–139, ITE repeal/reference vs retained manipulation, concrete lex mitior, PK statutory alternatives vs administrative risk; corrected ambiguous router wording implying two PK triggers across a/b rather than within a, separate from b. Preserve unresolved PP/HIR vs SEMA recipient conflict, PK administrative conflict and KUHAP transition. No external research or new legal material. Next 3.a.2 remaining civil/family relations, then 3.b; targeted review, regression pending.
