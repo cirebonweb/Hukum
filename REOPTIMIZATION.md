@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 6.a — changed-link audit batch 1/8 done (13/143 unique anchor targets); next sorted target files 9–16, then remaining groups, preservation and privacy. Use fixed audit snapshot 3f0b753 and baseline 877740b for stable target ordering.
+checkpoint: 6.a — changed-link audit batches 1–2/8 done (50/143 unique anchor targets); next sorted target files 17–24, then remaining groups, preservation and privacy. Fixed audit snapshot 3f0b753 and baseline 877740b.
 
 ## Execution boundary
 
@@ -96,3 +96,5 @@ Eight local combined scenario assessments at 1c1b898, 8/8 qualitative controls; 
 
 ## Progress 6.a — integration batch 1
 At 3f0b753 prior tree comparison found 118 blobs vs 116 baseline, no baseline deletions, 48 modified and 2 added (temporary plan and limited PTA Bandung comparator); 61 sources, 15 decisions, 33 topics all catalogued. Prior path checks 784/784 valid, limited to eight routing/operational files and first 12 civil topics. Compare API added-line Markdown links excluding temporary plan: 252 occurrences, 179 unique path/fragment pairs, 143 unique nonempty fragments across 59 target files. Sort target paths lexicographically, validate eight files per batch at fixed 3f0b753. Batch 1 (files 1–8: BACKLOG, MA266, MA495, MK118, MK22, PA Probolinggo63, PTA Bandung104, PTA Palangka Raya12): 13/13 fragments matched heading-derived slugs. No corrections. Remaining batches and preservation/privacy review pending. This is changed-link audit, not exhaustive all historical links.
+
+Batch 2 (sorted files 9–16: KHI, Buku II 2013, PERMA1/2016,1/2019,7/2022, PP9/1975, HIR, KUHP lama): 37/37 anchor matches. Cumulative 50/143, no failures. Fixed snapshot unchanged.
