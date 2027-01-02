@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 3.b.2 — inspect residual links from judgment reasoning and evidence to remedies and contrasting decisions, then 4.a retrieval. 3.a complete; 3.b.1 proof/remedy/cross-domain routing reviewed.
+checkpoint: 4.a — measure actual retrieval paths and connector support on representative issues/identities; then 4.b residual catalog improvements. Stage 3 complete.
 
 ## Execution boundary
 
@@ -22,8 +22,8 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 | 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | done |
 | 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | done |
 | 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | done |
-| 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | active |
-| 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | pending |
+| 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | done |
+| 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | active |
 | 4.b | Improve INDEX/REGISTER/topic routing or alternative structures only where retrieval improves; avoid parallel knowledge copies | pending |
 | 5.a | Reasoning regression: representative legal questions, temporal/hierarchy conflicts, exceptions, proof, remedies, counterarguments, uncertainty; compare before/after where practicable | pending |
 | 5.b | Repair material failures; verify accuracy, sufficiency, retrieval, context efficiency and reasoning effectiveness; report measurement limitations | pending |
@@ -84,3 +84,6 @@ At 3a5cd94 reviewed existing civil call hierarchy (pemanggilan and pemilihan-sar
 
 ## Closure 3.a.2 / 3.a; progress 3.b.1
 Reuse prior session's selected review at d05246a of verzet, banding, kasasi, bukti-elektronik, perceraian, mediasi and nafkah (no repeated validation). Existing triggers, hierarchy conflicts and status/payment exceptions sufficient. Additional review of hadhanah, KDRT, burden, proof and remedy routers and akta-cerai special branch. Explicit historic/current hadhanah relation and PKDRT amendment locator; retain scope limits. Added proof-to-falsity/penal judgment and remedy-to-parallel-process routes, with independent materiality and deadline controls, no new legal propositions. Existing three gates of verzet, proof per proposition and BHT vs administrative records retained. Stage 3.a closed as targeted review, not exhaustive legal audit. Next 3.b.2 judgment reasoning, evidence and comparator routes; regression and global link checks pending.
+
+## Closure 3.b.2 / 3
+Reuse earlier review of kesaksian and bukti-surat-pengakuan; judgment router already separates fact, law, remedy and materiality. Add direct contrasting KDRT and cassation comparator routes to existing judgment synthesis; retain historic/partial validation and avoid copying ratio. Correct INDEX hierarchy locator, historical ITE routing and obsolete numeric proof route. No new law or source validation. Stage 3 closed as targeted relation review. Next 4.a actual retrieval checks.
