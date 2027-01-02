@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 6.a — changed-link audit batches 1–3/8 done (63/143 unique anchor targets); next sorted target files 25–32, then remaining groups, preservation and privacy. Fixed audit snapshot 3f0b753 and baseline 877740b.
+checkpoint: 6.a — changed-link audit batches 1–4/8 done (81/143 unique anchor targets); next sorted target files 33–40, then remaining groups, preservation and privacy. Fixed audit snapshot 3f0b753 and baseline 877740b.
 
 ## Execution boundary
 
@@ -100,3 +100,5 @@ At 3f0b753 prior tree comparison found 118 blobs vs 116 baseline, no baseline de
 Batch 2 (sorted files 9–16: KHI, Buku II 2013, PERMA1/2016,1/2019,7/2022, PP9/1975, HIR, KUHP lama): 37/37 anchor matches. Cumulative 50/143, no failures. Fixed snapshot unchanged.
 
 Batch 3 (sorted files 17–24: KUHPerdata, SEMA1/2017,1/2022,1/2025,3/2015,3/2023, SK KMA159/2026,207/2023): 13/13 anchor matches. Cumulative 63/143, no failures. Fixed snapshot unchanged.
+
+Batch 4 (sorted files 25–32: SK KMA363/2022, UU1/2023,1/2026,12/2011,14/1985,20/2025,3/2006,3/2009): 18/18 anchor matches. Cumulative 81/143, no failures. Fixed snapshot unchanged.
