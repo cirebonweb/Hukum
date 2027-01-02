@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 6.a — changed-link audit batches 1–5/8 done (99/143 unique anchor targets); next sorted target files 41–48, then remaining groups, preservation and privacy. Fixed audit snapshot 3f0b753 and baseline 877740b.
+checkpoint: 6.a — changed-link audit batches 1–8/8 done (143/143 unique anchor targets); next preservation/privacy audit of changed corpus, including INDEX wording for ITE. Fixed audit snapshot 3f0b753 and baseline 877740b.
 
 ## Execution boundary
 
@@ -104,3 +104,11 @@ Batch 3 (sorted files 17–24: KUHPerdata, SEMA1/2017,1/2022,1/2025,3/2015,3/202
 Batch 4 (sorted files 25–32: SK KMA363/2022, UU1/2023,1/2026,12/2011,14/1985,20/2025,3/2006,3/2009): 18/18 anchor matches. Cumulative 81/143, no failures. Fixed snapshot unchanged.
 
 Batch 5 (sorted files 33–40: UU5/2004,50/2009,7/1989,ITE, akta-cerai-setelah-verstek, banding, beban-pembuktian, bukti-elektronik): 18/18 anchor matches. Cumulative 99/143, no failures. Fixed snapshot unchanged. ITE source distinguishes repeal of 30 and 31(1)–(2) from retained proof rules 5–7; review INDEX wording during preservation audit to avoid blanket historical characterization.
+
+Batch 6 (sorted files 41–48: kasasi, kesaksian, pemanggilan, pembuktian, penalaran-putusan, pencabutan-gugatan, peninjauan-kembali, persidangan-elektronik): 19/19 anchor matches. Cumulative 118/143, no failures. Fixed snapshot unchanged.
+
+Batch 7 (sorted files 49–56: surat-tercatat, upaya-hukum, verstek, verzet, alasan-perceraian, mediasi, nafkah-akibat-perceraian, hubungan-perdata-pidana): 20/20 anchor matches. Cumulative 138/143, no failures. Fixed snapshot unchanged.
+
+Batch 8 (sorted files 57–59: kdrt-perceraian, kesaksian-palsu-dan-pemalsuan-bukti, pelaporan-daluwarsa-perlindungan): 5/5 anchor matches. Cumulative 143/143, no failures. Fixed snapshot unchanged.
+
+Changed-link anchor audit complete: reconstructed the same added-line link set from the fixed compare (252 occurrences, 179 unique path/fragment pairs, 143 unique nonempty fragments across 59 files); validated only remaining 44 fragments in this session. Heading-derived slug check, not an exhaustive historical link or legal validation. Next: preservation/privacy review of changed lines and ITE INDEX wording.
