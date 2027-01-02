@@ -3,7 +3,7 @@
 objective: maximize GPT's legal reasoning from local canonical knowledge; human interface = consultation with AI; language/representation agnostic.
 state: active; exclusive repository development task.
 baseline: 877740bce2f8aebf38a1c2dfe633cc5feb6a3c86; prior integration accepted within scope, evidence in [TESTS](kb/TESTS.md#ai-only-integration-acceptance-2027-01-01). Do not repeat completed source research, validation or architecture work without a material reason.
-checkpoint: 2.d — review existing decisions by court and provenance, refine only residual semantic/retrieval friction; then 3.a legal relations. Source stage 2.c complete (61 source files, targeted review).
+checkpoint: 3.a — explicit legal relations; inspect existing topic/source links for material authority, hierarchy, amendment, temporal applicability, exceptions and unresolved conflicts; do not duplicate canonical propositions. Decision stage 2.d complete (15 files, local review).
 
 ## Execution boundary
 
@@ -20,8 +20,8 @@ AI may choose English, Indonesian, mixed language, familiar logical notation, Ma
 | 2.a | Semantic optimization pilot: compare compact natural language, mixed language, logical notation/structured representation on representative topics/sources/decisions; preserve qualifications | done |
 | 2.b | Topics: improve semantic density and canonical propositions per cluster (acara-perdata, keluarga, lintas); split batches further as needed | done |
 | 2.c | Sources: improve representation/locator by source family, preserving extracts, provenance, authority and version; split batches as needed | done |
-| 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | active |
-| 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | pending |
+| 2.d | Decisions: reuse previous compression; refine only demonstrable residual friction, retain ratio/amar/relevance/limits | done |
+| 3.a | Explicit legal relations: authority, hierarchy, amendment, temporal applicability, exceptions, special/general norms and unresolved conflicts | active |
 | 3.b | Cross-domain relations: elements, proof, procedural status, legal consequence, remedies, precedential distinctions; add links/semantic notation only where useful | pending |
 | 4.a | Retrieval: issue/alias/identity routing, targeted locator, minimum sufficient context, gaps and fallback; compare actual connector capabilities | pending |
 | 4.b | Improve INDEX/REGISTER/topic routing or alternative structures only where retrieval improves; avoid parallel knowledge copies | pending |
@@ -75,3 +75,6 @@ Reviewed seven remaining PERMA in preceding session and all thirteen SEMA at 57e
 
 ## Closure 2.c.3.c and 2.c — supporting sources
 Prior full reads at e8de6ff: Buku II PA 2013, Surat Panitera 735/2024 and 835/2025, de-auditu-ma and fotokopi-ma. Existing historical version, reproduction anomaly, formal/substantive PK distinction, independent knowledge/false-evidence triggers, oath vs merits, and secondary attribution controls sufficient; no forced edits. Inventory confirmed 61 source blobs at this HEAD; all covered by targeted source review across 2.c.1–3, not exhaustive revalidation of original instruments. Source stage closed; preserve previous validations and unresolved material conflicts; global anchor/integrity and independent reasoning checks remain 5–6. Next 2.d: existing decision inventory (15 blobs), inspect actual contexts, ratio/amar, provenance, appeal status and limits; no new decisions.
+
+## Closure 2.d — decisions
+Reviewed all 15 decision files in full at 7efa3ab (MA 5, MK 3, PA 5, PTA 2). Existing controls distinguish ratio, party allegations, disposition, provenance, temporal/jurisdictional scope and unknown finality; retain earlier compact representations. Added limited-validation PTA Bandung locator, and routes to later electronic-conclusion and evidence/memori sections in PA Probolinggo 63 and PTA Palangka Raya 12. No change to existing legal propositions, quotations, source validation or status of appeals. Retain MA266 incomplete amar, MA7 official summary, Ruteng extraction anomaly, MK22 rejection vs conditional interpretation, and NO vs merits distinctions. Targeted local editorial review, not independent regression or source reauthentication. Proceed 3.a.

@@ -9,7 +9,7 @@ Analisis: penolakan karena unsur pokok gagal terbukti, bukan NO permohonan bandi
 related: [Banding](../../topics/acara-perdata/banding.md), [Verzet](../../topics/acara-perdata/verzet.md), [Alasan perceraian](../../topics/keluarga/alasan-perceraian.md), [Kesaksian](../../topics/acara-perdata/kesaksian.md).
 
 ## retrieval-control-3
-[Material](#material) hlm. 1–4: riwayat dan banding formil, bukan temuan PA; 5–8: unsur, pisah, bukti lawan, saksi; 10–11: pembatalan, penolakan pokok, rekonvensi bersyarat dan biaya. [Ratio dan batas](#ratio-and-limits): satu indikator bukan penentu sendiri; titik hitung/pembayaran kontekstual, diam ≠ pengakuan tegas, MA 986 K/Sip/1971 belum primer, anomali PERMA/SEMA bukan norma baru. Bukan NO/putusan sah relaas, bukan aturan menutup KDRT baru; RBg ≠ HIR, finalitas tidak diketahui.
+[Material](#material) hlm. 1–4: riwayat dan banding formil, bukan temuan PA; 5–8: unsur, pisah, bukti lawan, saksi; 10–11: pembatalan, penolakan pokok, rekonvensi bersyarat dan biaya. [Ratio dan batas](#ratio-and-limits): satu indikator bukan penentu sendiri; titik hitung/pembayaran kontekstual, diam ≠ pengakuan tegas, MA 986 K/Sip/1971 belum primer, anomali PERMA/SEMA bukan norma baru. Bukan NO/putusan sah relaas, bukan aturan menutup KDRT baru; RBg ≠ HIR, finalitas tidak diketahui. [Fungsi bukti dan batas memori](#fungsi-bukti-dan-batas-memori): bukti surat tanpa saksi pembanding, batas rekonstruksi naskah asal.
 Audit tahap 3: struktur/locator dan batas inferensi atas materi lokal; validasi sebelumnya tetap, tanpa autentikasi primer baru.
 
 ## fungsi-bukti-dan-batas-memori

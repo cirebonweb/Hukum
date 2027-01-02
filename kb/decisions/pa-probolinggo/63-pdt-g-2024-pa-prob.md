@@ -13,7 +13,7 @@ Hlm. 19–20: hakim menilai alasan cerai tidak memenuhi dasar hukum; gugatan bal
 Penolakan persetujuan setelah jawaban mencegah pencabutan dalam perkara ini. Hasil pokok bukan akibat langsung penolakan pencabutan, melainkan pemeriksaan alasan cerai. NO rekonvensi didasarkan pada sifat tuntutan yang bergantung pada perceraian; bukan penerapan kaidah konvensi berhasil dicabut. Nilai persuasif sebagai pembanding faktual 2024; bukan putusan mengikat umum atau preseden khusus pencabutan saat verzet. Jangan menisbatkan aturan 2026 kepada hakim 2024. [Rv](../../sources/reglemen/rv.md), [pencabutan](../../topics/acara-perdata/pencabutan-gugatan.md).
 
 ## retrieval-control-3
-[Material](#material) hlm. 16–17: permintaan/penolakan pihak ≠ putusan; Rv 271 pelengkap HIR. 19–20: pokok ditolak, rekonvensi NO, UU PA 89(1). [Ratio dan batas](#ratio-and-limits): penolakan pencabutan ≠ penolakan pokok ≠ NO tuntutan akibat cerai; jangan generalisasi terhadap rekonvensi mandiri, pencabutan berhasil atau verzet; pedoman 2026 bukan dasar 2024.
+[Material](#material) hlm. 16–17: permintaan/penolakan pihak ≠ putusan; Rv 271 pelengkap HIR. 19–20: pokok ditolak, rekonvensi NO, UU PA 89(1). [Ratio dan batas](#ratio-and-limits): penolakan pencabutan ≠ penolakan pokok ≠ NO tuntutan akibat cerai; jangan generalisasi terhadap rekonvensi mandiri, pencabutan berhasil atau verzet; pedoman 2026 bukan dasar 2024. [Kesimpulan elektronik](#kesimpulan-elektronik): tidak unggah kesimpulan ≠ sanksi otomatis penolakan pokok.
 Audit tahap 3: struktur/locator dan batas inferensi atas materi lokal; validasi sebelumnya tetap, tanpa autentikasi primer baru.
 
 ## kesimpulan-elektronik
